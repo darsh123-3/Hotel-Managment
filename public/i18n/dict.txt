@@ -1,0 +1,2379 @@
+# English|Hindi|Marathi. One phrase per line.
+# {n} {m} {k} = numbers, {x} {y} = dates, {a} to {e} = anything. The translation may use them in any order.
+
+# Menu, header and search
+Today|आज|आज
+Rooms|कमरे|खोल्या
+Calendar|कैलेंडर|कॅलेंडर
+Bookings|बुकिंग|बुकिंग
+Guests|मेहमान|पाहुणे
+Housekeeping|साफ़-सफ़ाई|साफसफाई
+Restaurant|रेस्टोरेंट|रेस्टॉरंट
+Kitchen screen|किचन स्क्रीन|किचन स्क्रीन
+Kitchen|किचन|किचन
+Bar|बार|बार
+Events|कार्यक्रम|कार्यक्रम
+Stock|स्टॉक|स्टॉक
+Rates and channels|रेट और चैनल|दर आणि चॅनेल
+Enquiries|पूछताछ|चौकशी
+Cash and accounts|कैश और हिसाब|रोख आणि हिशोब
+Night audit|नाइट ऑडिट|नाइट ऑडिट
+Reports|रिपोर्ट|अहवाल
+Settings|सेटिंग|सेटिंग
+Front desk|रिसेप्शन|रिसेप्शन
+Operations|रोज़ का काम|रोजचे काम
+Business|कारोबार|व्यवसाय
+Owner|मालिक|मालक
+Manager|मैनेजर|मॅनेजर
+Accounts|अकाउंट्स|अकाउंट्स
+Main|मुख्य मेनू|मुख्य मेनू
+Menu|मेनू|मेनू
+More|और|आणखी
+Language|भाषा|भाषा
+Use light theme|हल्का रंग चुनें|फिकट रंग वापरा
+Use dark theme|गहरा रंग चुनें|गडद रंग वापरा
+Sign out|साइन आउट|साइन आउट
+Night audit pending|नाइट ऑडिट बाकी है|नाइट ऑडिट बाकी आहे
+Find guest, room, bill|मेहमान, कमरा, बिल खोजें|पाहुणे, खोली, बिल शोधा
+Search|खोजें|शोधा
+Find|खोजें|शोधा
+Open page|पेज खोलें|पान उघडा
+staying in {a}|कमरा {a} में हैं|खोली {a} मध्ये आहेत
+Guest name, phone, room number, booking or bill number|मेहमान का नाम, फ़ोन, कमरा, बुकिंग या बिल नंबर|पाहुण्यांचे नाव, फोन, खोली, बुकिंग किंवा बिल नंबर
+Nothing matches “{a}”.|“{a}” से कुछ नहीं मिला।|“{a}” साठी काहीच सापडले नाही.
+Close|बंद करें|बंद करा
+Something went wrong|कुछ गड़बड़ हो गई|काहीतरी चूक झाली
+Reason (saved in the activity log)|कारण (रिकॉर्ड में सेव होगा)|कारण (नोंदीत सेव्ह होईल)
+Keep it|रहने दें|राहू द्या
+Point at a bar for the exact figure|सही आँकड़े के लिए बार छुएँ|अचूक आकड्यासाठी बारवर टॅप करा
+All {n} days: {m}|कुल {n} दिन: {m}|एकूण {n} दिवस: {m}
+
+# Help
+Help|मदद|मदत
+How do I do this?|यह कैसे करें?|हे कसे करायचे?
+Pick a job to see the steps.|काम चुनें और तरीका देखें।|काम निवडा आणि पायऱ्या पाहा.
+Take me there|वहाँ ले चलें|तिथे घेऊन चला
+All help|सारी मदद|सर्व मदत
+Check in a guest|मेहमान का चेक-इन|पाहुण्यांचे चेक-इन
+Open Today and find the guest under Arriving.|“आज” खोलें और “आने वाले” में मेहमान ढूँढें।|“आज” उघडा आणि “येणारे” मध्ये पाहुणे शोधा.
+Tap Check in, then enter the ID number and take a signature.|“चेक-इन” दबाएँ, आईडी नंबर भरें और दस्तख़त लें।|“चेक-इन” दाबा, ओळखपत्र क्रमांक भरा आणि सही घ्या.
+Tap Check in again to finish. The room turns teal.|पूरा करने के लिए फिर “चेक-इन” दबाएँ। कमरा हरे-नीले रंग का हो जाएगा।|पूर्ण करण्यासाठी पुन्हा “चेक-इन” दाबा. खोली निळसर हिरवी होईल.
+Take a booking|बुकिंग लेना|बुकिंग घेणे
+Tap New booking at the top.|ऊपर “नई बुकिंग” दबाएँ।|वर “नवीन बुकिंग” दाबा.
+Enter the phone number, name and dates, then pick a room type.|फ़ोन नंबर, नाम और तारीख़ भरें, फिर कमरे का प्रकार चुनें।|फोन नंबर, नाव आणि तारखा भरा, मग खोलीचा प्रकार निवडा.
+Enter any advance and tap Save booking.|एडवांस मिला हो तो भरें और “बुकिंग सेव करें” दबाएँ।|ॲडव्हान्स मिळाला असेल तर भरा आणि “बुकिंग सेव्ह करा” दाबा.
+Check out and give the bill|चेक-आउट और बिल देना|चेक-आउट आणि बिल देणे
+Open the guest from Today or Rooms.|“आज” या “कमरे” से मेहमान को खोलें।|“आज” किंवा “खोल्या” मधून पाहुणे उघडा.
+Tap Check out, confirm the room check and choose how they paid.|“चेक-आउट” दबाएँ, कमरे की जाँच पक्की करें और पेमेंट का तरीका चुनें।|“चेक-आउट” दाबा, खोली तपासल्याची खात्री करा आणि पेमेंटचा प्रकार निवडा.
+Print the bill, or send it on WhatsApp.|बिल प्रिंट करें या WhatsApp पर भेजें।|बिल प्रिंट करा किंवा WhatsApp वर पाठवा.
+Take a food order|खाने का ऑर्डर लेना|जेवणाची ऑर्डर घेणे
+Open Restaurant and tap a table, Room service or Takeaway.|“रेस्टोरेंट” खोलें और टेबल, “रूम सर्विस” या “पार्सल” दबाएँ।|“रेस्टॉरंट” उघडा आणि टेबल, “रूम सर्व्हिस” किंवा “पार्सल” दाबा.
+Tap the dishes, then tap Send to kitchen.|डिश चुनें, फिर “किचन में भेजें” दबाएँ।|डिश निवडा, मग “किचनला पाठवा” दाबा.
+After the meal, tap Take payment or Add to room.|खाने के बाद “पेमेंट लें” या “कमरे में जोड़ें” दबाएँ।|जेवणानंतर “पेमेंट घ्या” किंवा “खोलीत जोडा” दाबा.
+Clean a room|कमरा साफ़ करना|खोली साफ करणे
+Open Housekeeping. Rooms with a guest arriving today come first.|“साफ़-सफ़ाई” खोलें। जिन कमरों में आज मेहमान आएँगे, वे पहले दिखेंगे।|“साफसफाई” उघडा. आज पाहुणे येणाऱ्या खोल्या आधी दिसतात.
+Tap Start when you begin and Finished when you are done.|शुरू करते समय “शुरू करें” और ख़त्म होने पर “पूरा हुआ” दबाएँ।|सुरू करताना “सुरू करा” आणि संपल्यावर “झाले” दाबा.
+A supervisor taps Looks good, and the room is ready to give.|सुपरवाइज़र “ठीक है” दबाएगा और कमरा देने के लिए तैयार होगा।|सुपरवायझर “ठीक आहे” दाबतील आणि खोली देण्यासाठी तयार होईल.
+Connect a Bluetooth printer|ब्लूटूथ प्रिंटर जोड़ना|ब्लूटूथ प्रिंटर जोडणे
+Switch on the printer and keep it close.|प्रिंटर चालू करें और पास रखें।|प्रिंटर चालू करा आणि जवळ ठेवा.
+Open Settings, then Printer, and tap Connect Bluetooth printer.|“सेटिंग” में “प्रिंटर” खोलें और “ब्लूटूथ प्रिंटर जोड़ें” दबाएँ।|“सेटिंग” मध्ये “प्रिंटर” उघडा आणि “ब्लूटूथ प्रिंटर जोडा” दाबा.
+Pick your printer from the list and tap Print a test.|सूची से अपना प्रिंटर चुनें और “टेस्ट प्रिंट” दबाएँ।|यादीतून तुमचा प्रिंटर निवडा आणि “टेस्ट प्रिंट” दाबा.
+Change a room price|कमरे का रेट बदलना|खोलीचा दर बदलणे
+Open Rates and channels and tap a day.|“रेट और चैनल” खोलें और दिन चुनें।|“दर आणि चॅनेल” उघडा आणि दिवस निवडा.
+Enter the new price, or tap the suggested one.|नया रेट भरें या सुझाया हुआ रेट चुनें।|नवीन दर भरा किंवा सुचवलेला दर निवडा.
+Choose how many nights it applies to and save.|कितनी रातों पर लागू हो, यह चुनें और सेव करें।|किती रात्रींसाठी लागू करायचा ते निवडा आणि सेव्ह करा.
+Close the day|दिन बंद करना|दिवस बंद करणे
+After 8 pm, open Night audit.|रात 8 बजे के बाद “नाइट ऑडिट” खोलें।|रात्री 8 नंतर “नाइट ऑडिट” उघडा.
+Settle open food orders and check the guests who have not arrived.|खुले खाने के ऑर्डर बंद करें और जो मेहमान नहीं आए उन्हें देखें।|उघड्या जेवणाच्या ऑर्डर बंद करा आणि न आलेले पाहुणे तपासा.
+Tap Close. Tonight’s rooms are charged and the date moves on.|“बंद करें” दबाएँ। आज रात का कमरे का चार्ज लगेगा और तारीख़ आगे बढ़ेगी।|“बंद करा” दाबा. आज रात्रीचे खोलीचे शुल्क लागेल आणि तारीख पुढे जाईल.
+
+# Today
+Hello, {a}|नमस्ते, {a}|नमस्कार, {a}
+What do you want to do?|आप क्या करना चाहते हैं?|तुम्हाला काय करायचे आहे?
+Find a guest or bill|मेहमान या बिल खोजें|पाहुणे किंवा बिल शोधा
+Food order|खाने का ऑर्डर|जेवणाची ऑर्डर
+Clean rooms|कमरे साफ़ करें|खोल्या साफ करा
+{n} arriving, {m} leaving, {k} rooms occupied|{n} आने वाले, {m} जाने वाले, {k} कमरे भरे|{n} येणार, {m} जाणार, {k} खोल्या भरलेल्या
+{n} arriving|{n} आने वाले|{n} येणार
+{n} leaving|{n} जाने वाले|{n} जाणार
+{n} to clean|{n} साफ़ करने हैं|{n} साफ करायच्या
+{n} open|{n} खुले|{n} चालू
+Occupied now|अभी भरे|सध्या भरलेल्या
+{n} of {m} rooms|{m} में से {n} कमरे|{m} पैकी {n} खोल्या
+Free to sell tonight|आज रात ख़ाली|आज रात्री रिकाम्या
+after checkouts|चेक-आउट के बाद|चेक-आउटनंतर
+Collected today|आज की वसूली|आज जमा
+Average room rate|औसत कमरा रेट|सरासरी खोली दर
+last night|कल रात|काल रात्री
+last night, all rooms|कल रात, सभी कमरे|काल रात्री, सर्व खोल्या
+at {a}|{a} बजे|{a} वाजता
+room not clean|कमरा साफ़ नहीं|खोली साफ नाही
+No one left to arrive|अब कोई आने वाला नहीं|आता कोणी यायचे बाकी नाही
+Arriving|आने वाले|येणारे
+was due {x}|{x} को जाना था|{x} ला जायचे होते
+since {x}|{x} से|{x} पासून
+No checkouts left today|आज कोई चेक-आउट बाकी नहीं|आज चेक-आउट बाकी नाही
+Guest asked {a}|मेहमान ने माँगा: {a}|पाहुण्यांनी मागितले: {a}
+No unpaid balances, missing IDs or delays.|कोई बकाया, आईडी की कमी या देरी नहीं।|थकबाकी, ओळखपत्र किंवा उशीर काहीही नाही.
+All clear|सब ठीक है|सर्व ठीक आहे
+Needs attention|इन पर ध्यान दें|याकडे लक्ष द्या
+Revenue, last 14 days|कमाई, पिछले 14 दिन|उत्पन्न, मागील 14 दिवस
+{a}, {n} rooms|{a}, {n} कमरे|{a}, {n} खोल्या
+Rooms sold, last 14 days|बिके कमरे, पिछले 14 दिन|विकलेल्या खोल्या, मागील 14 दिवस
+{n} due|{n} बाकी|{n} बाकी
+just now|अभी|आत्ताच
+{n} min|{n} मिनट|{n} मिनिटे
+{n} min ago|{n} मिनट पहले|{n} मिनिटांपूर्वी
+{n} h {m} min|{n} घंटे {m} मिनट|{n} तास {m} मिनिटे
+{n} h {m} min ago|{n} घंटे {m} मिनट पहले|{n} तास {m} मिनिटांपूर्वी
+{n} d|{n} दिन|{n} दिवस
+{n} d ago|{n} दिन पहले|{n} दिवसांपूर्वी
+{n} rooms|{n} कमरे|{n} खोल्या
+{n} room|{n} कमरा|{n} खोली
+{n} nights|{n} रातें|{n} रात्री
+{n} night|{n} रात|{n} रात्र
+{n} guests|{n} मेहमान|{n} पाहुणे
+{n} guest|{n} मेहमान|{n} पाहुणे
+{n} people|{n} लोग|{n} लोक
+{n} adults|{n} बड़े|{n} प्रौढ
+{n} adult|{n} बड़ा|{n} प्रौढ
+{n} adults, {m} child|{n} बड़े, {m} बच्चे|{n} प्रौढ, {m} मुले
+{n} adult, {m} child|{n} बड़ा, {m} बच्चे|{n} प्रौढ, {m} मुले
+{n} items|{n} आइटम|{n} वस्तू
+{n} days|{n} दिन|{n} दिवस
+{x} to {y}|{x} से {y}|{x} ते {y}
+{x} to {y} ({a})|{x} से {y} ({a})|{x} ते {y} ({a})
+
+# Alerts and price suggestions
+almost full|लगभग भर गया|जवळजवळ भरले
+filling fast|तेज़ी से भर रहा है|वेगाने भरत आहे
+empty and close|ख़ाली है और तारीख़ पास है|रिकामे आणि तारीख जवळ
+weekend|वीकेंड|वीकेंड
+normal demand|सामान्य माँग|नेहमीची मागणी
+No advance paid|एडवांस नहीं मिला|ॲडव्हान्स मिळाला नाही
+Booked through {a}|{a} से बुक|{a} वरून बुक
+Booked more than 2 weeks ahead|2 हफ़्ते से ज़्यादा पहले बुक|2 आठवड्यांपेक्षा आधी बुक
+No phone number|फ़ोन नंबर नहीं|फोन नंबर नाही
+Did not turn up before|पहले भी नहीं आए थे|आधीही आले नव्हते
+Room {a} is in use but not checked in|कमरा {a} में कोई है पर चेक-इन नहीं हुआ|खोली {a} वापरात आहे पण चेक-इन नाही
+Housekeeping saw someone there. Check for an unbilled guest.|सफ़ाई कर्मचारी ने वहाँ किसी को देखा। बिना बिल के मेहमान तो नहीं, जाँचें।|सफाई कर्मचाऱ्यांनी तिथे कोणी पाहिले. बिल नसलेले पाहुणे आहेत का तपासा.
+Room {a} has overstayed|कमरा {a} तय समय से ज़्यादा रुका है|खोली {a} मुदतीपेक्षा जास्त राहिली
+{a} was due out {x}. Extend or check out.|{a} को {x} को जाना था। दिन बढ़ाएँ या चेक-आउट करें।|{a} यांना {x} ला जायचे होते. मुक्काम वाढवा किंवा चेक-आउट करा.
+Room {a} owes {n}|कमरा {a} पर {n} बाकी|खोली {a} कडे {n} बाकी
+Over the {n} limit. Ask for a part payment.|{n} की सीमा पार। थोड़ा पेमेंट माँगें।|{n} ची मर्यादा ओलांडली. काही पेमेंट मागा.
+No ID on file for room {a}|कमरा {a} की आईडी नहीं है|खोली {a} चे ओळखपत्र नाही
+{a} is staying without ID proof recorded.|{a} की आईडी दर्ज नहीं है।|{a} यांचे ओळखपत्र नोंदवलेले नाही.
+Room {a} is not ready for arrival|कमरा {a} आने वाले मेहमान के लिए तैयार नहीं|येणाऱ्या पाहुण्यांसाठी खोली {a} तयार नाही
+{a} arrives today.|{a} आज आएँगे।|{a} आज येणार.
+{a} expected at {b}.|{a} {b} बजे आएँगे।|{a} {b} वाजता येणार.
+Order {a} open for over 3 hours|ऑर्डर {a} 3 घंटे से खुला है|ऑर्डर {a} 3 तासांपासून चालू आहे
+Bill it or post it to the room.|बिल बनाएँ या कमरे में जोड़ें।|बिल करा किंवा खोलीत जोडा.
+{n} stock item running low|{n} सामान कम हो रहा है|{n} वस्तू कमी होत आहे
+{n} stock items running low|{n} सामान कम हो रहे हैं|{n} वस्तू कमी होत आहेत
+
+# Login
+That PIN is not right. Try again.|पिन सही नहीं है। फिर कोशिश करें।|पिन बरोबर नाही. पुन्हा प्रयत्न करा.
+Every room, bill and guest request, on one board.|हर कमरा, बिल और मेहमान की ज़रूरत, एक ही जगह।|प्रत्येक खोली, बिल आणि पाहुण्यांची मागणी, एकाच ठिकाणी.
+Choose your name and enter your PIN.|अपना नाम चुनें और पिन डालें।|तुमचे नाव निवडा आणि पिन टाका.
+Staff member|कर्मचारी|कर्मचारी
+PIN|पिन|पिन
+Sign in|साइन इन|साइन इन
+Demo hotel: the PIN for {a} is {n}.|डेमो होटल: {a} का पिन {n} है।|डेमो हॉटेल: {a} यांचा पिन {n} आहे.
+
+# Rooms
+Needs cleaning|सफ़ाई चाहिए|साफ करायची
+Being cleaned|सफ़ाई हो रही है|साफ होत आहे
+Check needed|जाँच बाकी|तपासणी बाकी
+Blocked|बंद|बंद
+Occupied|भरे|भरलेल्या
+All|सभी|सर्व
+Arriving today|आज आने वाले|आज येणारे
+Staying|रुके हुए|राहत आहेत
+Leaves today|आज जाएँगे|आज जाणार
+Overstayed|ज़्यादा रुके|जास्त राहिले
+Ready|तैयार|तयार
+Being cleaned or checked|सफ़ाई या जाँच में|साफ किंवा तपासणी सुरू
+Floor {n}|मंज़िल {n}|मजला {n}
+Tap a room to check in, open the bill or change its status.|चेक-इन, बिल या स्थिति बदलने के लिए कमरा दबाएँ।|चेक-इन, बिल किंवा स्थिती बदलण्यासाठी खोलीवर टॅप करा.
+Until {x}|{x} तक|{x} पर्यंत
+Paid up|पूरा चुकाया|सर्व भरले
+Seen in use|कोई अंदर दिखा|कोणी दिसले
+Free|ख़ाली|रिकामे
+Room {a}|कमरा {a}|खोली {a}
+Room {a}: {b}|कमरा {a}: {b}|खोली {a}: {b}
+Room {a}, {b}|कमरा {a}, {b}|खोली {a}, {b}
+Open bill|बिल खोलें|बिल उघडा
+Room service|रूम सर्विस|रूम सर्व्हिस
+{n} a night. {a}.|{n} प्रति रात। {a}।|{n} प्रति रात्र. {a}.
+{n} a night|{n} प्रति रात|{n} प्रति रात्र
+Check in {a}|{a} का चेक-इन|{a} यांचे चेक-इन
+Next: {a}, {x}|अगला: {a}, {x}|पुढील: {a}, {x}
+Housekeeping saw this room in use.|सफ़ाई कर्मचारी ने इस कमरे में किसी को देखा।|सफाई कर्मचाऱ्यांनी या खोलीत कोणी पाहिले.
+Checked, clear it|देख लिया, हटाएँ|तपासले, काढा
+Room status|कमरे की स्थिति|खोलीची स्थिती
+Unblock this room|कमरा चालू करें|खोली सुरू करा
+Reason, such as painting|कारण, जैसे पेंटिंग|कारण, जसे रंगकाम
+Take out of service|कमरा बंद रखें|खोली बंद ठेवा
+Block room|कमरा बंद करें|खोली बंद करा
+Standard|स्टैंडर्ड|स्टँडर्ड
+Deluxe|डीलक्स|डिलक्स
+Family|फ़ैमिली|फॅमिली
+Suite|सुइट|सुइट
+Queen bed|क्वीन बेड|क्वीन बेड
+King bed|किंग बेड|किंग बेड
+Two queen beds|दो क्वीन बेड|दोन क्वीन बेड
+TV|टीवी|टीव्ही
+AC|एसी|एसी
+Wi-Fi|वाई-फ़ाई|वाय-फाय
+Balcony|बालकनी|बाल्कनी
+Sofa|सोफ़ा|सोफा
+Living room|बैठक|हॉल
+Bathtub|बाथटब|बाथटब
+
+# Calendar
+Moved to room {a}|कमरा {a} में बदला|खोली {a} मध्ये हलवले
+Booked|बुक|बुक
+Checked out|चेक-आउट हुआ|चेक-आउट झाले
+{n} full|{n} भरा|{n} भरले
+No room yet ({n})|कमरा तय नहीं ({n})|खोली ठरलेली नाही ({n})
+Drag a booking to another room or date. Tap an empty day to book it.|बुकिंग को खींचकर दूसरे कमरे या तारीख़ पर ले जाएँ। बुक करने के लिए ख़ाली दिन दबाएँ।|बुकिंग ओढून दुसऱ्या खोलीत किंवा तारखेला न्या. बुक करण्यासाठी रिकामा दिवस दाबा.
+Earlier|पहले|आधी
+Later|बाद में|नंतर
+Go to date|तारीख़ पर जाएँ|तारखेवर जा
+Show 30 days|30 दिन दिखाएँ|30 दिवस दाखवा
+Show 14 days|14 दिन दिखाएँ|14 दिवस दाखवा
+Mon|सोम|सोम
+Tue|मंगल|मंगळ
+Wed|बुध|बुध
+Thu|गुरु|गुरु
+Fri|शुक्र|शुक्र
+Sat|शनि|शनि
+Sun|रवि|रवि
+Monday|सोमवार|सोमवार
+Tuesday|मंगलवार|मंगळवार
+Wednesday|बुधवार|बुधवार
+Thursday|गुरुवार|गुरुवार
+Friday|शुक्रवार|शुक्रवार
+Saturday|शनिवार|शनिवार
+Sunday|रविवार|रविवार
+
+# Bookings
+Upcoming {n}|आने वाली {n}|येणारी {n}
+Staying {n}|रुके हुए {n}|राहत असलेले {n}
+Past|पुरानी|जुनी
+Cancelled and no-show|रद्द और नहीं आए|रद्द आणि न आलेले
+Filter by name, phone, room|नाम, फ़ोन, कमरे से खोजें|नाव, फोन, खोलीने शोधा
+Filter|छाँटें|गाळा
+Guest|मेहमान|पाहुणे
+Room|कमरा|खोली
+Dates|तारीख़|तारखा
+Rate|रेट|दर
+Status|स्थिति|स्थिती
+{n} low|{n} कम|{n} कमी
+{n} medium|{n} मध्यम|{n} मध्यम
+{n} high|{n} ज़्यादा|{n} जास्त
+group|ग्रुप|ग्रुप
+checked in online|ऑनलाइन चेक-इन हुआ|ऑनलाइन चेक-इन झाले
+Not assigned|तय नहीं|ठरलेली नाही
+Use New booking at the top to add one.|नई बुकिंग के लिए ऊपर “नई बुकिंग” दबाएँ।|नवीन जोडण्यासाठी वर “नवीन बुकिंग” दाबा.
+No bookings here|यहाँ कोई बुकिंग नहीं|इथे बुकिंग नाही
+Showing the first 150 of {n}. Filter to narrow down.|{n} में से पहले 150 दिख रहे हैं। कम करने के लिए खोजें।|{n} पैकी पहिले 150 दिसत आहेत. कमी करण्यासाठी शोधा.
+
+# New booking
+Walk-in|सीधे आए|थेट आलेले
+Phone|फ़ोन|फोन
+Website|वेबसाइट|वेबसाइट
+Corporate|कंपनी|कंपनी
+Travel agent|ट्रैवल एजेंट|ट्रॅव्हल एजंट
+Booking saved|बुकिंग सेव हुई|बुकिंग सेव्ह झाली
+up to {n} adults|{n} बड़ों तक|{n} प्रौढांपर्यंत
+Up to {n} adults|{n} बड़ों तक|{n} प्रौढांपर्यंत
+{n} left|{n} बाकी|{n} शिल्लक
+{n} a night, {m} left|{n} प्रति रात, {m} बाकी|{n} प्रति रात्र, {m} शिल्लक
+Full|भरा हुआ|पूर्ण भरले
+Room type|कमरे का प्रकार|खोलीचा प्रकार
+Children|बच्चे|मुले
+Adults|बड़े|प्रौढ
+Assign later|बाद में तय करें|नंतर ठरवा
+(not clean)|(साफ़ नहीं)|(साफ नाही)
+{a} (not clean)|{a} (साफ़ नहीं)|{a} (साफ नाही)
+Room number|कमरा नंबर|खोली क्रमांक
+Meal plan|खाने का प्लान|जेवणाचा प्लॅन
+Rate per night, before GST|प्रति रात रेट, GST से पहले|प्रति रात्र दर, GST शिवाय
+Suggested {n}: {a}.|सुझाव {n}: {a}।|सुचवलेला {n}: {a}.
+Suggested {n}|सुझाव {n}|सुचवलेला {n}
+Use it|यही रखें|हाच वापरा
+Guest name|मेहमान का नाम|पाहुण्यांचे नाव
+Stayed before?|पहले रुके हैं?|आधी राहिले आहेत?
+VIP|VIP|VIP
+Do not host|कमरा न दें|खोली देऊ नका
+{n} past stay|{n} बार रुके|{n} वेळा राहिले
+{n} past stays|{n} बार रुके|{n} वेळा राहिले
+Likes: {a}|पसंद: {a}|आवड: {a}
+City|शहर|शहर
+Email|ईमेल|ईमेल
+Booked through|कहाँ से बुक|कुठून बुक
+Arrival time|आने का समय|येण्याची वेळ
+None|कोई नहीं|काही नाही
+Company or agent|कंपनी या एजेंट|कंपनी किंवा एजंट
+{n} contract discount applied to the rate|रेट पर {n} कॉन्ट्रैक्ट छूट लगी|दरावर {n} करार सवलत लागू
+Advance received|एडवांस मिला|मिळालेला ॲडव्हान्स
+Notes|नोट|नोंद
+New booking|नई बुकिंग|नवीन बुकिंग
+{a}, includes {n} GST|{a}, {n} GST शामिल|{a}, {n} GST सह
+Choose valid dates|सही तारीख़ चुनें|योग्य तारखा निवडा
+Save and check in|सेव करके चेक-इन करें|सेव्ह करून चेक-इन करा
+Save booking|बुकिंग सेव करें|बुकिंग सेव्ह करा
+Room only (EP)|सिर्फ़ कमरा (EP)|फक्त खोली (EP)
+With breakfast (CP)|नाश्ते के साथ (CP)|नाश्त्यासह (CP)
+Breakfast and dinner (MAP)|नाश्ता और रात का खाना (MAP)|नाश्ता आणि रात्रीचे जेवण (MAP)
+All meals (AP)|सभी खाने (AP)|सर्व जेवण (AP)
+
+# Guest bill and stay
+Back to bookings|बुकिंग पर वापस|बुकिंगकडे परत
+Booking not found|बुकिंग नहीं मिली|बुकिंग सापडली नाही
+Check-in|चेक-इन|चेक-इन
+Checkout|चेक-आउट|चेक-आउट
+Check in|चेक-इन|चेक-इन
+Check out|चेक-आउट|चेक-आउट
+Available on the arrival date|आने के दिन उपलब्ध|येण्याच्या दिवशी उपलब्ध
+Arrival|आगमन|आगमन
+Departure|प्रस्थान|प्रस्थान
+Send booking confirmation|बुकिंग पक्की का मैसेज भेजें|बुकिंग पक्की झाल्याचा मेसेज पाठवा
+Ask for an advance|एडवांस माँगें|ॲडव्हान्स मागा
+Send balance reminder|बकाया याद दिलाएँ|थकबाकीची आठवण पाठवा
+Say thank you|धन्यवाद भेजें|धन्यवाद पाठवा
+Removed: {a}|हटाया: {a}|काढले: {a}
+Remove {a}|{a} हटाएँ|{a} काढा
+Room rate {n} a night. Charges start after check-in.|कमरे का रेट {n} प्रति रात। चार्ज चेक-इन के बाद शुरू होगा।|खोलीचा दर {n} प्रति रात्र. शुल्क चेक-इननंतर सुरू होईल.
+Room charges are added each night, or at checkout.|कमरे का चार्ज हर रात या चेक-आउट पर जुड़ता है।|खोलीचे शुल्क दररोज रात्री किंवा चेक-आउटला जोडले जाते.
+No charges yet|अभी कोई चार्ज नहीं|अजून शुल्क नाही
+CGST and SGST|CGST और SGST|CGST आणि SGST
+Before GST|GST से पहले|GST शिवाय
+With GST|GST के साथ|GST सह
+with GST|GST के साथ|GST सह
+Bill so far|अब तक का बिल|आतापर्यंतचे बिल
+Expected on {x}|{x} तक अनुमानित|{x} पर्यंत अंदाजे
+Charges|चार्ज|शुल्क
+Add charge|चार्ज जोड़ें|शुल्क जोडा
+Add a charge|चार्ज जोड़ें|शुल्क जोडा
+Discount|छूट|सवलत
+by {a}|{a} द्वारा|{a} यांनी
+{a} by {b}|{a}, {b} द्वारा|{a}, {b} यांनी
+Nothing paid yet.|अभी कुछ नहीं चुकाया।|अजून काही भरलेले नाही.
+Refund advance|एडवांस लौटाएँ|ॲडव्हान्स परत करा
+Payments|पेमेंट|पेमेंट
+Take payment|पेमेंट लें|पेमेंट घ्या
+To collect|लेना है|घ्यायचे आहे
+Balance due|बाकी रकम|बाकी रक्कम
+Paid in advance|एडवांस जमा|ॲडव्हान्स जमा
+Fully paid|पूरा चुकाया|पूर्ण भरले
+{n} received|{n} मिला|{n} मिळाले
+{a} received|{a} से मिला|{a} मधून मिळाले
+Left|गए|गेले
+Arrived|आए|आले
+Guest signature|मेहमान के दस्तख़त|पाहुण्यांची सही
+Change|बदलें|बदला
+Stay|ठहराव|मुक्काम
+Payment|पेमेंट|पेमेंट
+Ask for an advance to secure the room.|कमरा पक्का करने के लिए एडवांस माँगें।|खोली पक्की करण्यासाठी ॲडव्हान्स मागा.
+No phone|फ़ोन नहीं|फोन नाही
+No ID on file|आईडी नहीं है|ओळखपत्र नाही
+Online check-in link|ऑनलाइन चेक-इन लिंक|ऑनलाइन चेक-इन लिंक
+Guest room page|मेहमान का पेज|पाहुण्यांचे पान
+Message and share|मैसेज और शेयर|मेसेज आणि शेअर
+{n} of 5|5 में से {n}|5 पैकी {n}
+Feedback|राय|अभिप्राय
+no room yet|कमरा तय नहीं|खोली ठरलेली नाही
+Same group|वही ग्रुप|तोच ग्रुप
+Cancel booking|बुकिंग रद्द करें|बुकिंग रद्द करा
+Mark no-show|“नहीं आए” दर्ज करें|“आले नाहीत” नोंदवा
+Cancel this booking?|यह बुकिंग रद्द करें?|ही बुकिंग रद्द करायची?
+{n} was paid in advance. You can refund it after cancelling.|{n} एडवांस मिला था। रद्द करने के बाद लौटा सकते हैं।|{n} ॲडव्हान्स मिळाला होता. रद्द केल्यानंतर परत करू शकता.
+Guest cancelled|मेहमान ने रद्द किया|पाहुण्यांनी रद्द केले
+Duplicate booking|दोहरी बुकिंग|दुहेरी बुकिंग
+Payment not received|पेमेंट नहीं मिला|पेमेंट मिळाले नाही
+Booking cancelled|बुकिंग रद्द हुई|बुकिंग रद्द झाली
+Mark as no-show?|“नहीं आए” दर्ज करें?|“आले नाहीत” नोंदवायचे?
+The room is released for sale.|कमरा फिर से बेचने के लिए खुल जाएगा।|खोली पुन्हा विक्रीसाठी उपलब्ध होईल.
+Did not arrive|नहीं आए|आले नाहीत
+Phone not answered|फ़ोन नहीं उठाया|फोन उचलला नाही
+Marked as no-show|“नहीं आए” दर्ज हुआ|“आले नाहीत” नोंदवले
+The guest fills in ID details and signs before arriving.|मेहमान आने से पहले आईडी भरकर दस्तख़त कर देते हैं।|पाहुणे येण्याआधी ओळखपत्र भरून सही करतात.
+The guest sees the bill, orders food and asks for service.|मेहमान बिल देख सकते हैं, खाना मँगा सकते हैं और मदद माँग सकते हैं।|पाहुणे बिल पाहू शकतात, जेवण मागवू शकतात आणि सेवा मागू शकतात.
+Works on this computer for now. Guests’ own phones can open it once the backend is connected.|अभी यह इसी कंप्यूटर पर चलता है। बैकएंड जुड़ने पर मेहमान अपने फ़ोन पर खोल सकेंगे।|सध्या हे याच संगणकावर चालते. बॅकएंड जोडल्यावर पाहुणे त्यांच्या फोनवर उघडू शकतील.
+Remove this charge?|यह चार्ज हटाएँ?|हे शुल्क काढायचे?
+Remove charge|चार्ज हटाएँ|शुल्क काढा
+Entered by mistake|ग़लती से डाला|चुकून टाकले
+Guest complaint|मेहमान की शिकायत|पाहुण्यांची तक्रार
+Manager approved|मैनेजर ने मंज़ूर किया|मॅनेजरने मंजूर केले
+Charge removed|चार्ज हटा|शुल्क काढले
+{a}, room {b}, {x} to {y} ({c})|{a}, कमरा {b}, {x} से {y} ({c})|{a}, खोली {b}, {x} ते {y} ({c})
+{a}, no room yet, {x} to {y} ({c})|{a}, कमरा तय नहीं, {x} से {y} ({c})|{a}, खोली ठरलेली नाही, {x} ते {y} ({c})
+room {a}|कमरा {a}|खोली {a}
+The guest filled this in online. Match it with the ID card.|मेहमान ने यह ऑनलाइन भरा है। आईडी कार्ड से मिलाएँ।|पाहुण्यांनी हे ऑनलाइन भरले आहे. ओळखपत्राशी जुळवा.
+Room {a} is not ready. A ready room is suggested below.|कमरा {a} तैयार नहीं है। नीचे एक तैयार कमरा सुझाया है।|खोली {a} तयार नाही. खाली तयार खोली सुचवली आहे.
+{a} (different type, same rate)|{a} (दूसरा प्रकार, वही रेट)|{a} (वेगळा प्रकार, तोच दर)
+No clean, free room right now. Ask housekeeping to finish one.|अभी कोई साफ़ ख़ाली कमरा नहीं। सफ़ाई वालों से एक तैयार करवाएँ।|सध्या साफ रिकामी खोली नाही. एक तयार करायला सांगा.
+ID type|आईडी का प्रकार|ओळखपत्राचा प्रकार
+ID number|आईडी नंबर|ओळखपत्र क्रमांक
+Only the last 4 digits are saved|सिर्फ़ आख़िरी 4 अंक सेव होते हैं|फक्त शेवटचे 4 अंक सेव्ह होतात
+Nationality|राष्ट्रीयता|राष्ट्रीयत्व
+India|भारत|भारत
+Coming from|कहाँ से आ रहे हैं|कुठून येत आहात
+Foreign guest: Form C must be filed with the FRRO within 24 hours. This stay is marked in the police register report.|विदेशी मेहमान: 24 घंटे में FRRO को फ़ॉर्म C देना ज़रूरी है। यह पुलिस रजिस्टर रिपोर्ट में दर्ज है।|परदेशी पाहुणे: 24 तासांत FRRO कडे फॉर्म C भरणे आवश्यक आहे. हे पोलीस रजिस्टर अहवालात नोंदवले आहे.
+Signature|दस्तख़त|सही
+Sign again|फिर से दस्तख़त करें|पुन्हा सही करा
+Clear signature|दस्तख़त मिटाएँ|सही पुसा
+Not now|अभी नहीं|आत्ता नको
+{a} is checked in|{a} का चेक-इन हो गया|{a} यांचे चेक-इन झाले
+Laundry|लॉन्ड्री|लॉन्ड्री
+Airport drop|एयरपोर्ट छोड़ना|विमानतळ सोडणे
+Extra bed|अतिरिक्त बेड|जादा बेड
+Minibar|मिनीबार|मिनीबार
+Late checkout|देर से चेक-आउट|उशिरा चेक-आउट
+Damage|नुक़सान|नुकसान
+Other|अन्य|इतर
+Description|विवरण|वर्णन
+Amount|रकम|रक्कम
+Quantity|संख्या|संख्या
+Price each|एक का दाम|एकाची किंमत
+Charge added|चार्ज जुड़ा|शुल्क जोडले
+UPI or card reference|UPI या कार्ड रेफ़रेंस|UPI किंवा कार्ड संदर्भ
+Reference (optional)|रेफ़रेंस (ज़रूरी नहीं)|संदर्भ (ऐच्छिक)
+Record refund|रिफ़ंड दर्ज करें|परतावा नोंदवा
+Save payment {n}|{n} का पेमेंट सेव करें|{n} चे पेमेंट सेव्ह करा
+Save payment|पेमेंट सेव करें|पेमेंट सेव्ह करा
+Refund|रिफ़ंड|परतावा
+Advance|एडवांस|ॲडव्हान्स
+Part payment|थोड़ा पेमेंट|अंशतः पेमेंट
+Settlement|पूरा हिसाब|पूर्ण हिशोब
+Refund recorded|रिफ़ंड दर्ज हुआ|परतावा नोंदवला
+Payment saved|पेमेंट सेव हुआ|पेमेंट सेव्ह झाले
+Payment method|पेमेंट का तरीका|पेमेंटचा प्रकार
+Percent off room charges|कमरे के चार्ज पर छूट %|खोलीच्या शुल्कावर सवलत %
+Applies to nights charged so far. For coming nights, change the rate instead. GST is worked out again on the lower price.|यह अब तक लगी रातों पर लागू होगी। आगे की रातों के लिए रेट बदलें। GST कम दाम पर फिर से गिना जाएगा।|हे आतापर्यंत लागलेल्या रात्रींना लागू होईल. पुढील रात्रींसाठी दर बदला. कमी किमतीवर GST पुन्हा मोजला जाईल.
+Discounts of {n} or more are highlighted to the owner.|{n} या ज़्यादा छूट मालिक को दिखाई जाती है।|{n} किंवा जास्त सवलत मालकांना दाखवली जाते.
+Room discount|कमरे पर छूट|खोली सवलत
+Apply {n}|{n} लगाएँ|{n} लागू करा
+Apply|लागू करें|लागू करा
+{n} discount applied|{n} छूट लगी|{n} सवलत लागू झाली
+Changes saved|बदलाव सेव हुए|बदल सेव्ह झाले
+Rate per night|प्रति रात रेट|प्रति रात्र दर
+Applies from the next night|अगली रात से लागू|पुढील रात्रीपासून लागू
+Change stay|ठहराव बदलें|मुक्काम बदला
+Save changes|बदलाव सेव करें|बदल सेव्ह करा
+{a} and extras|{a} और अन्य चार्ज|{a} आणि इतर शुल्क
+Room charge|कमरे का चार्ज|खोलीचे शुल्क
+Room charge, {a} plan|कमरे का चार्ज, {a} प्लान|खोलीचे शुल्क, {a} प्लॅन
+Already paid|पहले चुकाया|आधी भरलेले
+Food order {a} is still open for this room.|इस कमरे का खाने का ऑर्डर {a} अभी खुला है।|या खोलीची जेवणाची ऑर्डर {a} अजून चालू आहे.
+Open it|खोलें|उघडा
+Room checked: key returned, minibar and items fine|कमरा जाँचा: चाबी मिली, मिनीबार और सामान ठीक|खोली तपासली: चावी मिळाली, मिनीबार आणि वस्तू ठीक
+Take {n} and check out|{n} लेकर चेक-आउट करें|{n} घेऊन चेक-आउट करा
+Refund {n} and check out|{n} लौटाकर चेक-आउट करें|{n} परत करून चेक-आउट करा
+Cancelled|रद्द|रद्द
+No-show|नहीं आए|आले नाहीत
+no-show|नहीं आए|आले नाहीत
+Aadhaar|आधार|आधार
+Driving licence|ड्राइविंग लाइसेंस|ड्रायव्हिंग लायसन्स
+Voter ID|वोटर आईडी|मतदार ओळखपत्र
+Passport|पासपोर्ट|पासपोर्ट
+PAN card|पैन कार्ड|पॅन कार्ड
+Aadhaar {a}|आधार {a}|आधार {a}
+
+# Bills and printing
+UPI|UPI|UPI
+Cash|कैश|रोख
+Card|कार्ड|कार्ड
+Bank transfer|बैंक ट्रांसफ़र|बँक ट्रान्सफर
+Paid to OTA|OTA को दिया|OTA ला दिले
+Bill to company|कंपनी के नाम बिल|कंपनीच्या नावे बिल
+Tax invoice|टैक्स इनवॉइस|टॅक्स इनव्हॉइस
+Tax invoice {a}|टैक्स इनवॉइस {a}|टॅक्स इनव्हॉइस {a}
+Provisional bill|कच्चा बिल|कच्चे बिल
+Provisional bill {a}|कच्चा बिल {a}|कच्चे बिल {a}
+Bill|बिल|बिल
+Bill {a}|बिल {a}|बिल {a}
+Print|प्रिंट|प्रिंट
+QR code|QR कोड|QR कोड
+Disconnect|हटाएँ|काढा
+Connecting…|जुड़ रहा है…|जोडत आहे…
+Connect Bluetooth printer|ब्लूटूथ प्रिंटर जोड़ें|ब्लूटूथ प्रिंटर जोडा
+USB or paired printer|USB या पेयर किया प्रिंटर|USB किंवा पेअर केलेला प्रिंटर
+USB / paired printer|USB / पेयर किया प्रिंटर|USB / पेअर केलेला प्रिंटर
+Bluetooth printer|ब्लूटूथ प्रिंटर|ब्लूटूथ प्रिंटर
+Sent to printer|प्रिंटर को भेजा|प्रिंटरला पाठवले
+Printer did not answer. Opening normal print instead.|प्रिंटर से जवाब नहीं मिला। सामान्य प्रिंट खुल रहा है।|प्रिंटरकडून प्रतिसाद नाही. नेहमीचे प्रिंट उघडत आहे.
+Print on receipt printer|रसीद प्रिंटर पर छापें|पावती प्रिंटरवर छापा
+Print {n} mm receipt|{n} mm रसीद छापें|{n} mm पावती छापा
+Open A4 bill|A4 बिल खोलें|A4 बिल उघडा
+Allow pop-ups to open the A4 bill, or download the PDF|A4 बिल के लिए पॉप-अप चालू करें या PDF डाउनलोड करें|A4 बिलासाठी पॉप-अप सुरू करा किंवा PDF डाउनलोड करा
+The printer went out of reach. Connect it again to print without the print window.|प्रिंटर दूर चला गया। सीधे छापने के लिए फिर जोड़ें।|प्रिंटर दूर गेला. थेट छापण्यासाठी पुन्हा जोडा.
+Connect a receipt printer to print in one tap.|एक टैप में छापने के लिए रसीद प्रिंटर जोड़ें।|एका टॅपमध्ये छापण्यासाठी पावती प्रिंटर जोडा.
+Send a digital bill|डिजिटल बिल भेजें|डिजिटल बिल पाठवा
+WhatsApp|WhatsApp|WhatsApp
+Share PDF|PDF शेयर करें|PDF शेअर करा
+Download PDF|PDF डाउनलोड|PDF डाउनलोड
+PDF saved|PDF सेव हुआ|PDF सेव्ह झाली
+Sharing files is not supported here. Download the PDF instead.|यहाँ फ़ाइल शेयर नहीं हो सकती। PDF डाउनलोड करें।|इथे फाइल शेअर होत नाही. PDF डाउनलोड करा.
+No phone number on this bill, so WhatsApp is off.|इस बिल पर फ़ोन नंबर नहीं है, इसलिए WhatsApp बंद है।|या बिलावर फोन नंबर नाही, म्हणून WhatsApp बंद आहे.
+Add your UPI ID in Settings to print a scan-to-pay code on bills with a balance.|बाकी वाले बिल पर स्कैन कोड छापने के लिए सेटिंग में अपनी UPI ID डालें।|बाकी असलेल्या बिलावर स्कॅन कोड छापण्यासाठी सेटिंगमध्ये तुमचा UPI ID टाका.
+This device connected but does not accept print data. Pick your printer, or use "USB or paired printer".|यह डिवाइस जुड़ा पर प्रिंट नहीं करता। अपना प्रिंटर चुनें या “USB या पेयर किया प्रिंटर” आज़माएँ।|हे डिव्हाइस जोडले पण प्रिंट करत नाही. तुमचा प्रिंटर निवडा किंवा “USB किंवा पेअर केलेला प्रिंटर” वापरा.
+This browser has no Bluetooth support. Use Chrome or Edge.|इस ब्राउज़र में ब्लूटूथ नहीं चलता। Chrome या Edge इस्तेमाल करें।|या ब्राउझरमध्ये ब्लूटूथ चालत नाही. Chrome किंवा Edge वापरा.
+This browser cannot open COM ports. Use Chrome or Edge on a computer.|यह ब्राउज़र COM पोर्ट नहीं खोल सकता। कंप्यूटर पर Chrome या Edge इस्तेमाल करें।|हा ब्राउझर COM पोर्ट उघडू शकत नाही. संगणकावर Chrome किंवा Edge वापरा.
+No printer connected|कोई प्रिंटर नहीं जुड़ा|प्रिंटर जोडलेला नाही
+
+# Housekeeping
+To clean|साफ़ करना है|साफ करायचे
+Cleaning now|सफ़ाई चालू|साफसफाई सुरू
+To check|जाँच बाकी|तपासणी बाकी
+Start|शुरू करें|सुरू करा
+Finished|पूरा हुआ|झाले
+Looks good|ठीक है|ठीक आहे
+Clean again|फिर साफ़ करें|पुन्हा साफ करा
+Guest arriving today|आज मेहमान आएँगे|आज पाहुणे येणार
+Guest staying|मेहमान रुके हैं|पाहुणे राहत आहेत
+Guest left|मेहमान जा चुके|पाहुणे गेले
+Nothing here|कुछ नहीं|काही नाही
+{n} of {m} ready|{m} में से {n} तैयार|{m} पैकी {n} तयार
+{a}: reported to the front desk|{a}: रिसेप्शन को बताया|{a}: रिसेप्शनला कळवले
+Repairs {n}|मरम्मत {n}|दुरुस्ती {n}
+Repairs|मरम्मत|दुरुस्ती
+Lost and found|खोया-पाया|हरवले-सापडले
+Guests are asking for|मेहमानों की माँग|पाहुण्यांची मागणी
+What is wrong?|क्या ख़राब है?|काय बिघडले आहे?
+Common area|सबकी जगह|सामाईक जागा
+Where|कहाँ|कुठे
+Can wait|रुक सकता है|थांबू शकते
+Normal|सामान्य|सामान्य
+Urgent|तुरंत|तातडीचे
+How urgent|कितना ज़रूरी|किती तातडीचे
+Add repair|मरम्मत जोड़ें|दुरुस्ती जोडा
+Repair added|मरम्मत दर्ज हुई|दुरुस्ती नोंदवली
+Report a problem|ख़राबी बताएँ|बिघाड कळवा
+Problem|ख़राबी|बिघाड
+Done|हो गया|झाले
+Done, {n}|हो गया, {n}|झाले, {n}
+In progress|काम चालू|काम सुरू
+Open|खुला|चालू
+Mark done|पूरा करें|पूर्ण करा
+Nothing to repair|मरम्मत के लिए कुछ नहीं|दुरुस्तीसाठी काही नाही
+Cost|ख़र्च|खर्च
+Leave at 0 if there was none. Otherwise it is added to expenses as cash.|ख़र्च न हुआ हो तो 0 रखें। वरना यह कैश ख़र्च में जुड़ेगा।|खर्च नसेल तर 0 ठेवा. नाहीतर तो रोख खर्चात जोडला जाईल.
+Repair finished|मरम्मत पूरी|दुरुस्ती पूर्ण
+Save|सेव करें|सेव्ह करा
+Item|सामान|वस्तू
+Found where|कहाँ मिला|कुठे सापडले
+Save item|सेव करें|सेव्ह करा
+Item saved|सेव हुआ|सेव्ह झाले
+Add a found item|मिला हुआ सामान जोड़ें|सापडलेली वस्तू जोडा
+{a}, {x}, found by {b}|{a}, {x}, {b} को मिला|{a}, {x}, {b} यांना सापडले
+Returned to guest|मेहमान को लौटाया|पाहुण्यांना परत दिले
+Returned|लौटाया|परत दिले
+No items held|कोई सामान नहीं|वस्तू नाहीत
+AC compressor being replaced|एसी का कंप्रेसर बदल रहा है|एसीचा कॉम्प्रेसर बदलत आहेत
+Deep clean bathroom|बाथरूम अच्छे से साफ़ करें|बाथरूम नीट स्वच्छ करा
+
+# Kitchen and restaurant
+New orders show up here as soon as they are sent.|नए ऑर्डर भेजते ही यहाँ दिखेंगे।|नवीन ऑर्डर पाठवताच इथे दिसतील.
+No orders waiting|कोई ऑर्डर बाकी नहीं|ऑर्डर बाकी नाहीत
+New|नया|नवीन
+Cooking|बन रहा है|बनत आहे
+Start cooking|बनाना शुरू करें|बनवायला सुरू करा
+Food ready|खाना तैयार|जेवण तयार
+food ready|खाना तैयार|जेवण तयार
+{a}, food ready|{a}, खाना तैयार|{a}, जेवण तयार
+Served|परोसा|वाढले
+{n} tickets waiting. Oldest first.|{n} ऑर्डर बाकी। सबसे पुराना पहले।|{n} ऑर्डर बाकी. सर्वात जुनी आधी.
+{n} open orders|{n} खुले ऑर्डर|{n} चालू ऑर्डर
+Reserve table|टेबल बुक करें|टेबल बुक करा
+Takeaway|पार्सल|पार्सल
+Room service and takeaway|रूम सर्विस और पार्सल|रूम सर्व्हिस आणि पार्सल
+New from guest|मेहमान से नया|पाहुण्यांकडून नवीन
+{n} seats|{n} सीट|{n} सीट
+Dining hall|डाइनिंग हॉल|डायनिंग हॉल
+Garden|गार्डन|गार्डन
+No guests are staying now|अभी कोई मेहमान नहीं है|सध्या पाहुणे नाहीत
+Room service for|किसके लिए रूम सर्विस|कोणासाठी रूम सर्व्हिस
+KOT {n} sent to the kitchen screen|KOT {n} किचन स्क्रीन पर भेजा|KOT {n} किचन स्क्रीनवर पाठवला
+Bill settled|बिल चुकाया|बिल पूर्ण झाले
+Tables|टेबल|टेबल
+Order {a}|ऑर्डर {a}|ऑर्डर {a}
+Find a dish|डिश खोजें|डिश शोधा
+Veg only|सिर्फ़ वेज|फक्त व्हेज
+No dish matches.|कोई डिश नहीं मिली।|डिश सापडली नाही.
+Tap dishes to add them|जोड़ने के लिए डिश दबाएँ|जोडण्यासाठी डिशवर टॅप करा
+Note for {a}|{a} के लिए नोट|{a} साठी नोंद
+Sent to kitchen|किचन में भेजा|किचनला पाठवले
+Print KOT|KOT छापें|KOT छापा
+Waiting|इंतज़ार|प्रतीक्षा
+Cancel {a}|{a} रद्द करें|{a} रद्द करा
+Food|खाना|जेवण
+Food ({n} off)|खाना ({n} छूट)|जेवण ({n} सवलत)
+GST {n}|GST {n}|GST {n}
+Total|कुल|एकूण
+Send to kitchen|किचन में भेजें|किचनला पाठवा
+Add to room|कमरे में जोड़ें|खोलीत जोडा
+Added to the room bill|कमरे के बिल में जुड़ा|खोलीच्या बिलात जोडले
+No charge|मुफ़्त|मोफत
+Cancel order|ऑर्डर रद्द करें|ऑर्डर रद्द करा
+Payment {n}|पेमेंट {n}|पेमेंट {n}
+Settle {n}|{n} लें और बंद करें|{n} घ्या आणि पूर्ण करा
+Add to which room?|किस कमरे में जोड़ें?|कोणत्या खोलीत जोडायचे?
+Percent off|छूट %|सवलत %
+Make this order free?|यह ऑर्डर मुफ़्त करें?|ही ऑर्डर मोफत करायची?
+Cancel this order?|यह ऑर्डर रद्द करें?|ही ऑर्डर रद्द करायची?
+The owner sees this in the activity log.|मालिक को यह रिकॉर्ड में दिखेगा।|मालकांना हे नोंदीत दिसेल.
+Make it free|मुफ़्त करें|मोफत करा
+Staff meal|कर्मचारी का खाना|कर्मचाऱ्यांचे जेवण
+Owner’s guest|मालिक के मेहमान|मालकांचे पाहुणे
+Complaint|शिकायत|तक्रार
+Wrong order|ग़लत ऑर्डर|चुकीची ऑर्डर
+Order closed|ऑर्डर बंद हुआ|ऑर्डर बंद झाली
+Cancel this dish?|यह डिश रद्द करें?|ही डिश रद्द करायची?
+It was already sent to the kitchen.|यह किचन में जा चुकी है।|ही किचनला गेली आहे.
+Cancel dish|डिश रद्द करें|डिश रद्द करा
+Guest changed mind|मेहमान ने मन बदला|पाहुण्यांनी मन बदलले
+Wrong dish|ग़लत डिश|चुकीची डिश
+Not available|उपलब्ध नहीं|उपलब्ध नाही
+Dish cancelled|डिश रद्द हुई|डिश रद्द झाली
+Less spicy|कम तीखा|कमी तिखट
+Extra spicy|ज़्यादा तीखा|जास्त तिखट
+No onion or garlic|बिना प्याज़-लहसुन|कांदा-लसूण नको
+Jain|जैन|जैन
+Less oil|कम तेल|कमी तेल
+No ice|बिना बर्फ़|बर्फ नको
+Note for the kitchen|किचन के लिए नोट|किचनसाठी नोंद
+Save note|नोट सेव करें|नोंद सेव्ह करा
+Vegetarian|शाकाहारी|शाकाहारी
+Non-vegetarian|मांसाहारी|मांसाहारी
+Any|कोई भी|कोणतेही
+{a} ({n} seats)|{a} ({n} सीट)|{a} ({n} सीट)
+Table|टेबल|टेबल
+Time|समय|वेळ
+Cancel|रद्द करें|रद्द करा
+Coming up|आगे|पुढील
+Reserve a table|टेबल बुक करें|टेबल बुक करा
+Reserve|बुक करें|बुक करा
+Table reserved|टेबल बुक हुआ|टेबल बुक झाले
+One less|एक कम|एक कमी
+One more|एक और|आणखी एक
+Breakfast|नाश्ता|नाश्ता
+Starters|स्टार्टर|स्टार्टर
+Main course|मेन कोर्स|मेन कोर्स
+Rice and bread|चावल और रोटी|भात आणि पोळी
+Desserts|मीठा|गोड पदार्थ
+Thali|थाली|थाळी
+Drinks|पेय|पेये
+Poha|पोहा|पोहे
+Masala dosa|मसाला डोसा|मसाला डोसा
+Idli sambar|इडली सांभर|इडली सांबार
+Omelette and toast|ऑमलेट और टोस्ट|ऑम्लेट आणि टोस्ट
+Aloo paratha|आलू पराठा|आलू पराठा
+Veg pakora|वेज पकौड़ा|व्हेज भजी
+Paneer tikka|पनीर टिक्का|पनीर टिक्का
+Chicken 65|चिकन 65|चिकन 65
+Veg Manchurian|वेज मंचूरियन|व्हेज मंचुरियन
+Dal tadka|दाल तड़का|डाळ तडका
+Paneer butter masala|पनीर बटर मसाला|पनीर बटर मसाला
+Mix veg|मिक्स वेज|मिक्स व्हेज
+Butter chicken|बटर चिकन|बटर चिकन
+Chicken curry|चिकन करी|चिकन रस्सा
+Veg biryani|वेज बिरयानी|व्हेज बिर्याणी
+Chicken biryani|चिकन बिरयानी|चिकन बिर्याणी
+Jeera rice|जीरा राइस|जिरा राईस
+Tandoori roti|तंदूरी रोटी|तंदुरी रोटी
+Butter naan|बटर नान|बटर नान
+Gulab jamun|गुलाब जामुन|गुलाबजाम
+Ice cream|आइसक्रीम|आईस्क्रीम
+Veg thali|वेज थाली|व्हेज थाळी
+Chicken thali|चिकन थाली|चिकन थाळी
+Masala chai|मसाला चाय|मसाला चहा
+Filter coffee|फ़िल्टर कॉफ़ी|फिल्टर कॉफी
+Fresh lime soda|नींबू सोडा|लिंबू सोडा
+Soft drink|कोल्ड ड्रिंक|कोल्ड ड्रिंक
+Mineral water|मिनरल वाटर|मिनरल वॉटर
+
+# Cash and accounts
+Counter sale|काउंटर बिक्री|काउंटर विक्री
+Add expense|ख़र्च जोड़ें|खर्च जोडा
+Close shift|शिफ़्ट बंद करें|शिफ्ट बंद करा
+Open shift|शिफ़्ट शुरू करें|शिफ्ट सुरू करा
+opened the shift {a}|ने शिफ़्ट शुरू की: {a}|यांनी शिफ्ट सुरू केली: {a}
+Cash that should be in the drawer:|दराज़ में इतना कैश होना चाहिए:|ड्रॉवरमध्ये इतकी रोख असावी:
+Day book|रोज़नामचा|रोजकीर्द
+Expenses|ख़र्च|खर्च
+Shifts|शिफ़्ट|शिफ्ट
+Profit|मुनाफ़ा|नफा
+Day|दिन|दिवस
+For|किसके लिए|कशासाठी
+Method|तरीका|प्रकार
+In|आया|जमा
+Out|गया|खर्च
+Date|तारीख़|तारीख
+By|किसने|कोणी
+Staff|कर्मचारी|कर्मचारी
+Opened|शुरू|सुरू
+Closed|बंद|बंद
+Expected|होना चाहिए|असायला हवे
+Counted|गिना|मोजले
+Difference|अंतर|फरक
+Matches|बराबर|जुळते
+Nothing recorded on this day|इस दिन कुछ दर्ज नहीं|या दिवशी काही नोंद नाही
+No expenses yet|अभी कोई ख़र्च नहीं|अजून खर्च नाही
+Food and drinks|खाना और पेय|जेवण आणि पेये
+Other services|अन्य सेवाएँ|इतर सेवा
+From|से|पासून
+To|तक|पर्यंत
+Total income|कुल आमदनी|एकूण उत्पन्न
+Income before GST|GST से पहले आमदनी|GST शिवाय उत्पन्न
+Total expenses|कुल ख़र्च|एकूण खर्च
+Income less recorded expenses. It leaves out OTA commission, unpaid supplier bills and anything not entered here.|आमदनी में से दर्ज ख़र्च घटाकर। इसमें OTA कमीशन, सप्लायर के बाकी बिल और जो यहाँ दर्ज नहीं, वह शामिल नहीं।|उत्पन्नातून नोंदवलेला खर्च वजा करून. यात OTA कमिशन, पुरवठादारांची बाकी बिले आणि इथे न नोंदवलेले धरलेले नाही.
+What is left|क्या बचा|काय शिल्लक
+Paid by|कैसे चुकाया|कसे भरले
+Note|नोट|नोंद
+Save expense|ख़र्च सेव करें|खर्च सेव्ह करा
+Expense saved|ख़र्च सेव हुआ|खर्च सेव्ह झाला
+Cash in the drawer now|दराज़ में अभी कैश|ड्रॉवरमधील सध्याची रोख
+Last shift closed with {n}|पिछली शिफ़्ट {n} पर बंद हुई|मागील शिफ्ट {n} वर बंद झाली
+Shift opened|शिफ़्ट शुरू हुई|शिफ्ट सुरू झाली
+Shift closed|शिफ़्ट बंद हुई|शिफ्ट बंद झाली
+Coins|सिक्के|नाणी
+Extra|ज़्यादा|जास्त
+Short|कम|कमी
+Extra {n}|{n} ज़्यादा|{n} जास्त
+Short {n}|{n} कम|{n} कमी
+Explain the difference|अंतर का कारण लिखें|फरकाचे कारण लिहा
+Note for the next shift|अगली शिफ़्ट के लिए नोट|पुढील शिफ्टसाठी नोंद
+Count cash and close|कैश गिनकर बंद करें|रोख मोजून बंद करा
+Close and print slip|बंद करें और पर्ची छापें|बंद करा आणि पावती छापा
+For anyone not staying: pool pass, parking, day use of a room.|जो यहाँ रुके नहीं हैं: पूल पास, पार्किंग, दिन भर का कमरा।|जे इथे राहत नाहीत: पूल पास, पार्किंग, दिवसापुरती खोली.
+What was sold|क्या बेचा|काय विकले
+SAC or HSN code|SAC या HSN कोड|SAC किंवा HSN कोड
+Customer name|ग्राहक का नाम|ग्राहकाचे नाव
+Sale saved|बिक्री सेव हुई|विक्री सेव्ह झाली
+Vegetables|सब्ज़ी|भाजीपाला
+Diesel|डीज़ल|डिझेल
+Electricity|बिजली|वीज
+Salaries|वेतन|पगार
+Staff meals|कर्मचारियों का खाना|कर्मचाऱ्यांचे जेवण
+Stationery|स्टेशनरी|स्टेशनरी
+Marketing|प्रचार|जाहिरात
+Supplies|सामान|साहित्य
+
+# Public booking page
+Enter a 10-digit phone number|10 अंकों का फ़ोन नंबर डालें|10 अंकी फोन नंबर टाका
+Book directly with us. No booking fees, and you pay at the hotel.|सीधे हमसे बुक करें। कोई बुकिंग फ़ीस नहीं, पेमेंट होटल पर।|थेट आमच्याकडे बुक करा. बुकिंग फी नाही, पेमेंट हॉटेलवर.
+Your room is booked|आपका कमरा बुक हो गया|तुमची खोली बुक झाली
+Booking number|बुकिंग नंबर|बुकिंग क्रमांक
+. {x} to {y}.|। {x} से {y}।|. {x} ते {y}.
+Check-in starts at {a}. Bring an ID card for each adult.|चेक-इन {a} बजे से। हर बड़े व्यक्ति का आईडी कार्ड लाएँ।|चेक-इन {a} पासून. प्रत्येक प्रौढाचे ओळखपत्र आणा.
+Check in online and skip the queue|ऑनलाइन चेक-इन करें, लाइन से बचें|ऑनलाइन चेक-इन करा, रांग टाळा
+{a} room|{a} कमरा|{a} खोली
+{a}. Up to {n} adults.|{a}। {n} बड़ों तक।|{a}. {n} प्रौढांपर्यंत.
+Only {n} left for these dates|इन तारीख़ों पर सिर्फ़ {n} बाकी|या तारखांना फक्त {n} शिल्लक
+{a}, GST included|{a}, GST शामिल|{a}, GST सह
+Sold out|सब बिक गए|सर्व बुक झाले
+Too small|छोटा है|लहान आहे
+Selected|चुना हुआ|निवडले
+Choose|चुनें|निवडा
+Your details|आपकी जानकारी|तुमची माहिती
+Full name|पूरा नाम|पूर्ण नाव
+Mobile number|मोबाइल नंबर|मोबाइल नंबर
+Email (optional)|ईमेल (ज़रूरी नहीं)|ईमेल (ऐच्छिक)
+Arrival time (optional)|आने का समय (ज़रूरी नहीं)|येण्याची वेळ (ऐच्छिक)
+Anything we should know?|कुछ और बताना है?|आणखी काही सांगायचे आहे?
+Book for {n}|{n} में बुक करें|{n} मध्ये बुक करा
+
+# Guest page
+Extra towels|अतिरिक्त तौलिए|जादा टॉवेल
+Clean my room|मेरा कमरा साफ़ करें|माझी खोली साफ करा
+Drinking water|पीने का पानी|पिण्याचे पाणी
+Extra pillow|अतिरिक्त तकिया|जादा उशी
+Something is broken|कुछ ख़राब है|काहीतरी बिघडले आहे
+Wake-up call|जगाने का कॉल|उठवण्याचा कॉल
+Call a taxi|टैक्सी बुलाएँ|टॅक्सी बोलवा
+Collect laundry|कपड़े धोने ले जाएँ|धुण्याचे कपडे घ्या
+This link is not active|यह लिंक चालू नहीं है|ही लिंक सुरू नाही
+Please call the hotel on {a}.|कृपया होटल को {a} पर फ़ोन करें।|कृपया हॉटेलला {a} वर फोन करा.
+Welcome, {a}|स्वागत है, {a}|स्वागत आहे, {a}
+You are all set|सब तैयार है|सर्व तयार आहे
+Show your ID card at the desk and collect your key. Rooms are ready from {a}.|रिसेप्शन पर आईडी दिखाकर चाबी लें। कमरे {a} बजे से तैयार हैं।|रिसेप्शनवर ओळखपत्र दाखवून चावी घ्या. खोल्या {a} पासून तयार असतात.
+Takes a minute, and saves you the form at the desk.|एक मिनट लगेगा, रिसेप्शन पर फ़ॉर्म नहीं भरना पड़ेगा।|एक मिनिट लागेल, रिसेप्शनवर फॉर्म भरावा लागणार नाही.
+We keep only the last 4 digits|हम सिर्फ़ आख़िरी 4 अंक रखते हैं|आम्ही फक्त शेवटचे 4 अंक ठेवतो
+Email for your bill|बिल के लिए ईमेल|बिलासाठी ईमेल
+Sign here|यहाँ दस्तख़त करें|इथे सही करा
+Finish check-in|चेक-इन पूरा करें|चेक-इन पूर्ण करा
+Thank you, see you soon|धन्यवाद, जल्द मिलेंगे|धन्यवाद, लवकरच भेटू
+Check in online|ऑनलाइन चेक-इन|ऑनलाइन चेक-इन
+Sent to our team|हमारी टीम को भेजा|आमच्या टीमला पाठवले
+Order sent. We will confirm it shortly.|ऑर्डर भेजा। हम जल्द पक्का करेंगे।|ऑर्डर पाठवली. आम्ही लवकरच कळवू.
+Wi-Fi: {a}|वाई-फ़ाई: {a}|वाय-फाय: {a}
+Wi-Fi:|वाई-फ़ाई:|वाय-फाय:
+Checkout by {a}|{a} तक चेक-आउट|{a} पर्यंत चेक-आउट
+Ask for something|कुछ मँगाएँ|काही मागवा
+Order food|खाना मँगाएँ|जेवण मागवा
+My bill|मेरा बिल|माझे बिल
+Something else|कुछ और|दुसरे काही
+Send|भेजें|पाठवा
+Sent {a}|भेजा: {a}|पाठवले: {a}
+Your requests|आपकी माँगें|तुमच्या मागण्या
+Add|जोड़ें|जोडा
+Add {a}|{a} जोड़ें|{a} जोडा
+Order {n} items, {m} plus GST|{n} आइटम मँगाएँ, {m} + GST|{n} पदार्थ मागवा, {m} + GST
+Total so far|अब तक कुल|आतापर्यंत एकूण
+Credit|जमा|जमा
+To pay|देना है|द्यायचे आहे
+Paid|चुकाया|भरले
+Pay {n} by UPI|UPI से {n} दें|UPI ने {n} द्या
+Pay|दें|द्या
+The desk confirms your payment before it shows here.|रिसेप्शन के पक्का करने के बाद पेमेंट यहाँ दिखेगा।|रिसेप्शनने खात्री केल्यावर पेमेंट इथे दिसेल.
+Thank you for telling us|बताने के लिए धन्यवाद|कळवल्याबद्दल धन्यवाद
+Book directly next time for our best price.|अगली बार सबसे अच्छे दाम के लिए सीधे बुक करें।|पुढच्या वेळी सर्वोत्तम दरासाठी थेट बुक करा.
+Book again|फिर बुक करें|पुन्हा बुक करा
+{n} stars|{n} स्टार|{n} स्टार
+Rating|रेटिंग|रेटिंग
+What should we keep or fix?|क्या अच्छा लगा, क्या सुधारें?|काय आवडले, काय सुधारावे?
+Send feedback|राय भेजें|अभिप्राय पाठवा
+How was your stay?|आपका ठहराव कैसा रहा?|तुमचा मुक्काम कसा झाला?
+
+# Enquiries
+Price sent|रेट भेजा|दर पाठवला
+Won|मिला|मिळाले
+Lost|नहीं मिला|गेले
+Call today|आज फ़ोन करें|आज फोन करा
+Call {x}|{x} को फ़ोन|{x} ला फोन
+WhatsApp {a}|{a} को WhatsApp|{a} यांना WhatsApp
+Name|नाम|नाव
+What they need|क्या चाहिए|काय हवे आहे
+Expected value|अनुमानित रकम|अंदाजे रक्कम
+Call back on|कब फ़ोन करना है|पुन्हा फोन कधी
+Stage|स्थिति|टप्पा
+Handled by|कौन देख रहा है|कोण पाहत आहे
+New enquiry|नई पूछताछ|नवीन चौकशी
+Save enquiry|पूछताछ सेव करें|चौकशी सेव्ह करा
+Enquiry saved|पूछताछ सेव हुई|चौकशी सेव्ह झाली
+{n} to call back today|आज {n} को फ़ोन करना है|आज {n} जणांना फोन करायचा आहे
+No calls pending today|आज कोई फ़ोन बाकी नहीं|आज फोन बाकी नाहीत
+Add enquiry|पूछताछ जोड़ें|चौकशी जोडा
+
+# Events
+Enquiry|पूछताछ|चौकशी
+Quoted|कोटेशन दिया|कोटेशन दिले
+Confirmed|पक्का|पक्के
+Completed|पूरा|पूर्ण
+Hall|हॉल|हॉल
+Main event|मुख्य कार्यक्रम|मुख्य कार्यक्रम
+Morning|सुबह|सकाळ
+Evening|शाम|संध्याकाळ
+Full day|पूरा दिन|पूर्ण दिवस
+Wedding|शादी|लग्न
+Event|कार्यक्रम|कार्यक्रम
+When and where|कब और कहाँ|कधी आणि कुठे
+Balance|बाकी|बाकी
+Quotation|कोटेशन|कोटेशन
+Final bill|अंतिम बिल|अंतिम बिल
+Final bill created|अंतिम बिल बना|अंतिम बिल तयार झाले
+No events yet|अभी कोई कार्यक्रम नहीं|अजून कार्यक्रम नाहीत
+up to {n}|{n} तक|{n} पर्यंत
+Weddings, meetings and parties, from enquiry to final bill.|शादी, मीटिंग और पार्टी, पूछताछ से अंतिम बिल तक।|लग्न, मीटिंग आणि पार्टी, चौकशीपासून अंतिम बिलापर्यंत.
+List|सूची|यादी
+Hall calendar|हॉल कैलेंडर|हॉल कॅलेंडर
+New event|नया कार्यक्रम|नवीन कार्यक्रम
+Payment for {a}|{a} का पेमेंट|{a} चे पेमेंट
+Event name|कार्यक्रम का नाम|कार्यक्रमाचे नाव
+Birthday|जन्मदिन|वाढदिवस
+Social|पारिवारिक|कौटुंबिक
+Type|प्रकार|प्रकार
+Contact person|संपर्क व्यक्ति|संपर्क व्यक्ती
+Functions|कार्यक्रम के हिस्से|कार्यक्रमाचे भाग
+Add function|हिस्सा जोड़ें|भाग जोडा
+Function|हिस्सा|भाग
+Time of day|दिन का समय|दिवसाची वेळ
+People|लोग|लोक
+Price per plate|प्रति प्लेट दाम|प्रति प्लेट दर
+Hall charge|हॉल का चार्ज|हॉलचे शुल्क
+Remove function|हिस्सा हटाएँ|भाग काढा
+Extras|अन्य चीज़ें|इतर गोष्टी
+Add extra|और जोड़ें|आणखी जोडा
+Decoration|सजावट|सजावट
+Remove extra|हटाएँ|काढा
+Discount in rupees|छूट (रुपये)|सवलत (रुपये)
+Save event|कार्यक्रम सेव करें|कार्यक्रम सेव्ह करा
+Event saved|कार्यक्रम सेव हुआ|कार्यक्रम सेव्ह झाला
+
+# Guests and companies
+Guests and companies|मेहमान और कंपनियाँ|पाहुणे आणि कंपन्या
+Companies and agents|कंपनियाँ और एजेंट|कंपन्या आणि एजंट
+Name, phone or city|नाम, फ़ोन या शहर|नाव, फोन किंवा शहर
+Filter guests|मेहमान खोजें|पाहुणे शोधा
+Birthdays this week:|इस हफ़्ते जन्मदिन:|या आठवड्यातील वाढदिवस:
+Stays|ठहराव|मुक्काम
+Spent|ख़र्च किया|खर्च केला
+Last stay|पिछली बार|मागील मुक्काम
+No guests found|कोई मेहमान नहीं मिला|पाहुणे सापडले नाहीत
+Company|कंपनी|कंपनी
+Contact|संपर्क|संपर्क
+Owes you|आपको देना है|तुम्हाला देणे
+Credit limit|उधार सीमा|उधारी मर्यादा
+Receive payment|पेमेंट लें|पेमेंट घ्या
+Add companies that book often to give them credit and a fixed discount.|जो कंपनियाँ बार-बार बुक करती हैं उन्हें जोड़ें और उधार व तय छूट दें।|वारंवार बुक करणाऱ्या कंपन्या जोडा आणि त्यांना उधारी व ठरलेली सवलत द्या.
+No companies yet|अभी कोई कंपनी नहीं|अजून कंपनी नाही
+Add company|कंपनी जोड़ें|कंपनी जोडा
+Payment from {a}|{a} से पेमेंट|{a} कडून पेमेंट
+Room discount %|कमरे पर छूट %|खोली सवलत %
+New company|नई कंपनी|नवीन कंपनी
+Save company|कंपनी सेव करें|कंपनी सेव्ह करा
+Company saved|कंपनी सेव हुई|कंपनी सेव्ह झाली
+Address|पता|पत्ता
+High floor, Jain food|ऊपरी मंज़िल, जैन खाना|वरचा मजला, जैन जेवण
+Likes and needs|पसंद और ज़रूरतें|आवड आणि गरजा
+Private notes|निजी नोट|खासगी नोंद
+VIP guest|VIP मेहमान|VIP पाहुणे
+Do not host again|दोबारा कमरा न दें|पुन्हा खोली देऊ नका
+Stay history|पुराने ठहराव|मागील मुक्काम
+No stays yet.|अभी तक नहीं रुके।|अजून राहिले नाहीत.
+Total paid {n}|कुल चुकाया {n}|एकूण भरले {n}
+Save guest|मेहमान सेव करें|पाहुणे सेव्ह करा
+Guest saved|मेहमान सेव हुए|पाहुणे सेव्ह झाले
+
+# Night audit
+{n} food order still open. Close them first.|{n} खाने का ऑर्डर खुला है। पहले बंद करें।|{n} जेवणाची ऑर्डर चालू आहे. आधी बंद करा.
+{n} food orders still open. Close them first.|{n} खाने के ऑर्डर खुले हैं। पहले बंद करें।|{n} जेवणाच्या ऑर्डर चालू आहेत. आधी बंद करा.
+All food orders are closed|सभी खाने के ऑर्डर बंद हैं|सर्व जेवणाच्या ऑर्डर बंद आहेत
+{n} guest due out today still here. They will be charged one more night.|{n} मेहमान को आज जाना था पर अभी यहीं हैं। एक और रात का चार्ज लगेगा।|{n} पाहुणे आज जाणार होते पण अजून इथेच आहेत. आणखी एका रात्रीचे शुल्क लागेल.
+{n} guests due out today still here. They will be charged one more night.|{n} मेहमानों को आज जाना था पर अभी यहीं हैं। एक और रात का चार्ज लगेगा।|{n} पाहुणे आज जाणार होते पण अजून इथेच आहेत. आणखी एका रात्रीचे शुल्क लागेल.
+Everyone due out has checked out|जिन्हें जाना था, सब जा चुके|ज्यांना जायचे होते ते सर्व गेले
+{n} guest without ID on file|{n} मेहमान की आईडी नहीं है|{n} पाहुण्यांचे ओळखपत्र नाही
+{n} guests without ID on file|{n} मेहमानों की आईडी नहीं है|{n} पाहुण्यांचे ओळखपत्र नाही
+ID on file for every guest|हर मेहमान की आईडी है|सर्व पाहुण्यांचे ओळखपत्र आहे
+A cash shift is still open|कैश शिफ़्ट अभी खुली है|रोख शिफ्ट अजून सुरू आहे
+Cash shift closed|कैश शिफ़्ट बंद है|रोख शिफ्ट बंद आहे
+{x} is closed|{x} बंद हुआ|{x} बंद झाला
+Before you close|बंद करने से पहले|बंद करण्यापूर्वी
+Go there|वहाँ जाएँ|तिथे जा
+Ticked bookings are moved to tomorrow. The rest are marked no-show and their rooms released.|चुनी हुई बुकिंग कल पर जाएँगी। बाकी “नहीं आए” होंगी और कमरे खुल जाएँगे।|निवडलेल्या बुकिंग उद्यावर जातील. बाकी “आले नाहीत” होतील आणि खोल्या मोकळ्या होतील.
+Everyone expected has arrived.|जिन्हें आना था, सब आ गए।|येणारे सर्व आले.
+Not arrived yet ({n})|अभी नहीं आए ({n})|अजून आले नाहीत ({n})
+It is early to close today. Usually this is done after 8 pm, when arrivals are finished. It cannot be undone.|आज बंद करना अभी जल्दी है। आमतौर पर रात 8 बजे के बाद करते हैं, जब सब आ चुके हों। इसे वापस नहीं कर सकते।|आज बंद करायला अजून लवकर आहे. सहसा रात्री 8 नंतर, सर्व आल्यावर करतात. हे परत करता येत नाही.
+Close {x}: charge {a}|{x} बंद करें: {a} का चार्ज|{x} बंद करा: {a} शुल्क
+Day closed|दिन बंद हुआ|दिवस बंद झाला
+Earlier days|पिछले दिन|मागील दिवस
+Closed by|किसने बंद किया|कोणी बंद केले
+Rooms sold|बिके कमरे|विकलेल्या खोल्या
+Room revenue|कमरों की कमाई|खोल्यांचे उत्पन्न
+Other revenue|अन्य कमाई|इतर उत्पन्न
+Collected|वसूली|जमा
+{n} of {m}|{m} में से {n}|{m} पैकी {n}
+Closes {a}, charges tonight’s rooms and moves the hotel to {x}.|{a} बंद होगा, आज रात का चार्ज लगेगा और तारीख़ {x} होगी।|{a} बंद होईल, आज रात्रीचे शुल्क लागेल आणि तारीख {x} होईल.
+{a} charged|{a} का चार्ज लगा|{a} शुल्क लागले
+{n} no-show|{n} नहीं आए|{n} आले नाहीत
+{n} no-shows|{n} नहीं आए|{n} आले नाहीत
+
+# Rates and channels
+Tap a day to change its price or stop sales.|रेट बदलने या बिक्री रोकने के लिए दिन दबाएँ।|दर बदलण्यासाठी किंवा विक्री थांबवण्यासाठी दिवसावर टॅप करा.
+Use all {n} suggestions|सभी {n} सुझाव लगाएँ|सर्व {n} सूचना लागू करा
+Price you set|आपका तय किया रेट|तुम्ही ठरवलेला दर
+Suggested prices applied to days you had not set|जिन दिनों का रेट तय नहीं था, उन पर सुझाव लगे|दर न ठरवलेल्या दिवसांना सूचना लागू झाल्या
+usual {n}|सामान्य {n}|नेहमीचा {n}
+Suggestions use how full each room type is, weekends and how close the date is. New bookings and your booking page use the price shown here.|सुझाव इस पर बनते हैं कि कमरे कितने भरे हैं, वीकेंड है या नहीं और तारीख़ कितनी पास है। नई बुकिंग और आपके बुकिंग पेज पर यही रेट चलता है।|खोल्या किती भरल्या, वीकेंड आणि तारीख किती जवळ यावरून सूचना येतात. नवीन बुकिंग आणि तुमच्या बुकिंग पानावर हाच दर वापरला जातो.
+Channel|चैनल|चॅनेल
+Past stays|पुराने ठहराव|मागील मुक्काम
+Commission|कमीशन|कमिशन
+Price added|बढ़ाया रेट|वाढवलेला दर
+Active|चालू|सुरू
+{a} commission|{a} कमीशन|{a} कमिशन
+{a} markup|{a} बढ़ोतरी|{a} वाढ
+Not connected to live OTA accounts yet. Two-way sync needs the backend and a channel partner. Until then, enter OTA bookings by hand.|अभी लाइव OTA अकाउंट से नहीं जुड़ा। इसके लिए बैकएंड और चैनल पार्टनर चाहिए। तब तक OTA बुकिंग हाथ से डालें।|अजून लाइव्ह OTA खात्यांशी जोडलेले नाही. त्यासाठी बॅकएंड आणि चॅनेल पार्टनर लागतो. तोपर्यंत OTA बुकिंग हाताने टाका.
+Online travel agents|ऑनलाइन ट्रैवल एजेंट|ऑनलाइन ट्रॅव्हल एजंट
+commission on finished stays|पूरे हुए ठहराव पर कमीशन|पूर्ण झालेल्या मुक्कामावर कमिशन
+{n} stays came from your own booking page, with no commission.|{n} ठहराव आपके अपने बुकिंग पेज से आए, बिना कमीशन।|{n} मुक्काम तुमच्या स्वतःच्या बुकिंग पानावरून आले, कमिशन नाही.
+stays came from your own booking page, with no commission.|ठहराव आपके अपने बुकिंग पेज से आए, बिना कमीशन।|मुक्काम तुमच्या स्वतःच्या बुकिंग पानावरून आले, कमिशन नाही.
+Share the page on Google Maps, WhatsApp and Instagram to move guests to direct booking.|सीधी बुकिंग बढ़ाने के लिए पेज Google Maps, WhatsApp और Instagram पर शेयर करें।|थेट बुकिंग वाढवण्यासाठी पान Google Maps, WhatsApp आणि Instagram वर शेअर करा.
+What OTAs cost you|OTA पर आपका ख़र्च|OTA वर तुमचा खर्च
+Daily rates|रोज़ के रेट|रोजचे दर
+Booking channels|बुकिंग चैनल|बुकिंग चॅनेल
+See your booking page|अपना बुकिंग पेज देखें|तुमचे बुकिंग पान पाहा
+Price per night, before GST|प्रति रात रेट, GST से पहले|प्रति रात्र दर, GST शिवाय
+Use|लगाएँ|वापरा
+Use {n}|{n} लगाएँ|{n} वापरा
+Apply to how many nights|कितनी रातों पर लगाएँ|किती रात्रींना लागू
+Stop selling this room type|इस कमरे की बिक्री रोकें|या खोलीची विक्री थांबवा
+Back to usual rate|सामान्य रेट पर लौटें|नेहमीच्या दरावर परत
+
+# Reports
+Money|पैसा|पैसे
+GST|GST|GST
+Daily revenue|रोज़ की कमाई|रोजचे उत्पन्न
+Services|सेवाएँ|सेवा
+Collections by method|तरीके के हिसाब से वसूली|प्रकारानुसार वसुली
+“Bill to company” is credit given, not money received.|“कंपनी के नाम बिल” उधार है, मिला हुआ पैसा नहीं।|“कंपनीच्या नावे बिल” ही उधारी आहे, मिळालेले पैसे नाहीत.
+All bills|सभी बिल|सर्व बिले
+Unpaid balances|बकाया|थकबाकी
+Company credit|कंपनी उधार|कंपनी उधारी
+Owes|बाकी|बाकी
+As of now. Dates do not apply.|अभी की स्थिति। तारीख़ लागू नहीं।|सध्याची स्थिती. तारखा लागू नाहीत.
+GST summary|GST सारांश|GST सारांश
+With GSTIN (B2B)|GSTIN के साथ (B2B)|GSTIN सह (B2B)
+Without GSTIN (B2C)|बिना GSTIN (B2C)|GSTIN शिवाय (B2C)
+Customers|ग्राहक|ग्राहक
+Working paper for GSTR-1 and GSTR-3B. Check with your accountant before filing.|GSTR-1 और GSTR-3B के लिए काम का काग़ज़। भरने से पहले अकाउंटेंट से जाँचें।|GSTR-1 आणि GSTR-3B साठी कामाचा कागद. भरण्यापूर्वी अकाउंटंटकडून तपासा.
+Bills with GSTIN|GSTIN वाले बिल|GSTIN असलेली बिले
+Bill value|बिल की रकम|बिलाची रक्कम
+Rate %|दर %|दर %
+Taxable|कर योग्य|करपात्र
+Taxable value|कर योग्य रकम|करपात्र रक्कम
+By SAC code|SAC कोड से|SAC कोडनुसार
+Occupancy and rate|भराव और रेट|भरणा आणि दर
+Occupancy %|भराव %|भरणा %
+Average rate|औसत रेट|सरासरी दर
+Revenue per room|प्रति कमरा कमाई|प्रति खोली उत्पन्न
+Next 30 days|अगले 30 दिन|पुढील 30 दिवस
+Rooms booked|बुक कमरे|बुक खोल्या
+Expected room revenue|अनुमानित कमाई|अंदाजे उत्पन्न
+Based on bookings already made. Dates do not apply.|अब तक की बुकिंग पर आधारित। तारीख़ लागू नहीं।|आतापर्यंतच्या बुकिंगवर आधारित. तारखा लागू नाहीत.
+Where guests book|मेहमान कहाँ से बुक करते हैं|पाहुणे कुठून बुक करतात
+Source|स्रोत|स्रोत
+Nights|रातें|रात्री
+You keep|आपके पास|तुमच्याकडे
+By room type|कमरे के प्रकार से|खोलीच्या प्रकारानुसार
+Nights sold|बिकी रातें|विकलेल्या रात्री
+Revenue|कमाई|उत्पन्न
+Booking|बुकिंग|बुकिंग
+Reason|कारण|कारण
+Value lost|नुक़सान|नुकसान
+Police and guest register|पुलिस और मेहमान रजिस्टर|पोलीस आणि पाहुणे रजिस्टर
+Leaving|जाने वाले|जाणारे
+ID|आईडी|ओळखपत्र
+Form C|फ़ॉर्म C|फॉर्म C
+Missing|नहीं है|नाही
+Needed|ज़रूरी|आवश्यक
+Guests staying now|अभी रुके मेहमान|सध्या राहणारे पाहुणे
+Since|कब से|कधीपासून
+Until|कब तक|कधीपर्यंत
+As of now. Useful for the kitchen’s breakfast count and for emergencies.|अभी की स्थिति। नाश्ते की गिनती और आपातकाल के लिए उपयोगी।|सध्याची स्थिती. नाश्त्याची संख्या आणि आणीबाणीसाठी उपयोगी.
+Guest feedback|मेहमानों की राय|पाहुण्यांचा अभिप्राय
+Stars|स्टार|स्टार
+Comment|टिप्पणी|प्रतिक्रिया
+Average {n} of 5|औसत 5 में से {n}|सरासरी 5 पैकी {n}
+Dishes sold|बिकी डिश|विकलेल्या डिश
+Dish|डिश|डिश
+Sold|बिका|विकले
+Sales|बिक्री|विक्री
+{n} sold|{n} बिके|{n} विकले
+Orders|ऑर्डर|ऑर्डर
+Added to room|कमरे में जोड़ा|खोलीत जोडले
+Order|ऑर्डर|ऑर्डर
+Closed as|कैसे बंद हुआ|कसे बंद झाले
+Discount %|छूट %|सवलत %
+Discounts, removals and refunds|छूट, हटाए चार्ज और रिफ़ंड|सवलत, काढलेले शुल्क आणि परतावा
+When|कब|कधी
+Who|कौन|कोण
+What|क्या|काय
+Details|विवरण|तपशील
+Actions that reduce money. Check these weekly.|जिनसे पैसा कम होता है। हर हफ़्ते देखें।|ज्यामुळे पैसे कमी होतात. दर आठवड्याला पाहा.
+Activity log|काम का रिकॉर्ड|कामाची नोंद
+Last 7 days|पिछले 7 दिन|मागील 7 दिवस
+This month|इस महीने|या महिन्यात
+Last month|पिछले महीने|मागील महिन्यात
+{x} to {y}, {a}|{x} से {y}, {a}|{x} ते {y}, {a}
+Try a longer date range.|ज़्यादा दिन चुनें।|जास्त दिवस निवडा.
+Nothing in this period|इस समय में कुछ नहीं|या काळात काही नाही
+Download for Excel|Excel के लिए डाउनलोड|Excel साठी डाउनलोड
+No|नहीं|नाही
+Yes|हाँ|होय
+
+# Settings
+Settings saved|सेटिंग सेव हुई|सेटिंग सेव्ह झाली
+Hotel and tax|होटल और टैक्स|हॉटेल आणि कर
+Rooms and halls|कमरे और हॉल|खोल्या आणि हॉल
+Menu and tables|मेनू और टेबल|मेनू आणि टेबल
+Printer|प्रिंटर|प्रिंटर
+Backup|बैकअप|बॅकअप
+Hotel name|होटल का नाम|हॉटेलचे नाव
+Printed on every tax invoice|हर टैक्स इनवॉइस पर छपता है|प्रत्येक टॅक्स इनव्हॉइसवर छापले जाते
+UPI ID|UPI ID|UPI ID
+Adds a scan-to-pay code to bills|बिल पर स्कैन करके पेमेंट का कोड जोड़ता है|बिलावर स्कॅन करून पेमेंटचा कोड जोडतो
+Wi-Fi name|वाई-फ़ाई का नाम|वाय-फायचे नाव
+Shown on the guest room page|मेहमान के पेज पर दिखता है|पाहुण्यांच्या पानावर दिसते
+Check-in time|चेक-इन का समय|चेक-इनची वेळ
+Checkout time|चेक-आउट का समय|चेक-आउटची वेळ
+Line at the bottom of bills|बिल के नीचे की लाइन|बिलाखालील ओळ
+Hotel|होटल|हॉटेल
+Set to the hotel rates in force since 22 September 2025. Confirm with your accountant.|22 सितंबर 2025 से लागू होटल दरें भरी हैं। अपने अकाउंटेंट से पक्का करें।|22 सप्टेंबर 2025 पासून लागू हॉटेल दर भरले आहेत. तुमच्या अकाउंटंटकडून खात्री करा.
+Any higher price|इससे ज़्यादा कोई भी रेट|यापेक्षा जास्त कोणताही दर
+Rooms above that|उससे महँगे कमरे|त्यापेक्षा महाग खोल्या
+Rooms up to, per night|इस रेट तक के कमरे, प्रति रात|या दरापर्यंतच्या खोल्या, प्रति रात्र
+Restaurant %|रेस्टोरेंट %|रेस्टॉरंट %
+Events %|कार्यक्रम %|कार्यक्रम %
+Other services %|अन्य सेवाएँ %|इतर सेवा %
+GST rates|GST दरें|GST दर
+Bill prefix|बिल के शुरू के अक्षर|बिलाची सुरुवातीची अक्षरे
+Up to 4 letters|4 अक्षर तक|4 अक्षरांपर्यंत
+Warn if a guest owes over|इतना बाकी होने पर बताएँ|इतकी बाकी झाल्यास सांगा
+Flag discounts from %|इतनी छूट पर बताएँ %|इतक्या सवलतीवर सांगा %
+Only allow check-in to clean rooms|सिर्फ़ साफ़ कमरे में चेक-इन करने दें|फक्त साफ खोलीत चेक-इन करू द्या
+Rules|नियम|नियम
+Edit|बदलें|बदला
+Edit {a}|{a} बदलें|{a} बदला
+Room types|कमरों के प्रकार|खोल्यांचे प्रकार
+Add type|प्रकार जोड़ें|प्रकार जोडा
+Rooms ({n})|कमरे ({n})|खोल्या ({n})
+Add room|कमरा जोड़ें|खोली जोडा
+Event halls|कार्यक्रम हॉल|कार्यक्रम हॉल
+Add hall|हॉल जोड़ें|हॉल जोडा
+Hidden|छिपा हुआ|लपवलेले
+Menu ({n})|मेनू ({n})|मेनू ({n})
+Add dish|डिश जोड़ें|डिश जोडा
+Add table|टेबल जोड़ें|टेबल जोडा
+Off|बंद|बंद
+PINs decide which screens each person sees. They are a convenience on this computer, not strong security. Real logins come with the backend.|पिन से तय होता है कि कौन क्या देखेगा। यह सिर्फ़ सुविधा है, पक्की सुरक्षा नहीं। असली लॉगिन बैकएंड के साथ आएगा।|पिनवरून कोण काय पाहील ते ठरते. ही फक्त सोय आहे, पक्की सुरक्षा नाही. खरे लॉगिन बॅकएंडसोबत येईल.
+Add staff|कर्मचारी जोड़ें|कर्मचारी जोडा
+Paper width|काग़ज़ की चौड़ाई|कागदाची रुंदी
+58 mm (2 inch)|58 mm (2 इंच)|58 mm (2 इंच)
+80 mm (3 inch)|80 mm (3 इंच)|80 mm (3 इंच)
+Print kitchen tickets as soon as an order is sent|ऑर्डर भेजते ही किचन पर्ची छापें|ऑर्डर पाठवताच किचन पावती छापा
+Print restaurant bills as soon as they are paid|पेमेंट होते ही रेस्टोरेंट बिल छापें|पेमेंट होताच रेस्टॉरंट बिल छापा
+Print a test|टेस्ट प्रिंट|टेस्ट प्रिंट
+Which button to use|कौन सा बटन दबाएँ|कोणते बटण वापरायचे
+is for newer Bluetooth LE printers, on a computer or Android phone.|नए ब्लूटूथ LE प्रिंटर के लिए है, कंप्यूटर या Android फ़ोन पर।|नवीन ब्लूटूथ LE प्रिंटरसाठी आहे, संगणक किंवा Android फोनवर.
+is for USB printers and older Bluetooth ones. Pair it in Windows Bluetooth settings first, then pick its COM port.|USB और पुराने ब्लूटूथ प्रिंटर के लिए है। पहले Windows की ब्लूटूथ सेटिंग में पेयर करें, फिर उसका COM पोर्ट चुनें।|USB आणि जुन्या ब्लूटूथ प्रिंटरसाठी आहे. आधी Windows च्या ब्लूटूथ सेटिंगमध्ये पेअर करा, मग त्याचा COM पोर्ट निवडा.
+Both need Chrome or Edge. iPhones do not allow browser Bluetooth; use the normal print window there.|दोनों के लिए Chrome या Edge चाहिए। iPhone पर ब्राउज़र ब्लूटूथ नहीं चलता, वहाँ सामान्य प्रिंट इस्तेमाल करें।|दोन्हीसाठी Chrome किंवा Edge लागतो. iPhone वर ब्राउझर ब्लूटूथ चालत नाही, तिथे नेहमीचे प्रिंट वापरा.
+Receipt printer|रसीद प्रिंटर|पावती प्रिंटर
+Everything is stored in this browser on this computer. Clearing browser data erases it, so save a backup every day until the backend is connected.|सारा डेटा इसी कंप्यूटर के इस ब्राउज़र में है। ब्राउज़र डेटा मिटाने पर यह मिट जाएगा, इसलिए बैकएंड जुड़ने तक रोज़ बैकअप लें।|सर्व डेटा याच संगणकाच्या या ब्राउझरमध्ये आहे. ब्राउझर डेटा पुसल्यास तो जाईल, म्हणून बॅकएंड जोडेपर्यंत रोज बॅकअप घ्या.
+Save backup file|बैकअप फ़ाइल सेव करें|बॅकअप फाइल सेव्ह करा
+Restore from file|फ़ाइल से वापस लाएँ|फाइलमधून परत आणा
+Replace everything on this computer with this backup?|इस कंप्यूटर का सारा डेटा इस बैकअप से बदलें?|या संगणकावरील सर्व डेटा या बॅकअपने बदलायचा?
+Backup restored|बैकअप वापस आया|बॅकअप परत आला
+This is not a hotel backup file|यह होटल की बैकअप फ़ाइल नहीं है|ही हॉटेलची बॅकअप फाइल नाही
+Clears the demo guests, bookings, bills and suppliers. Keeps the rooms, menu, staff and settings so you can edit them.|डेमो मेहमान, बुकिंग, बिल और सप्लायर मिटाता है। कमरे, मेनू, कर्मचारी और सेटिंग रहते हैं ताकि आप उन्हें बदल सकें।|डेमो पाहुणे, बुकिंग, बिले आणि पुरवठादार पुसतो. खोल्या, मेनू, कर्मचारी आणि सेटिंग राहतात म्हणजे तुम्ही ते बदलू शकता.
+Clear demo records|डेमो रिकॉर्ड मिटाएँ|डेमो नोंदी पुसा
+Load demo hotel again|डेमो होटल फिर लाएँ|डेमो हॉटेल पुन्हा आणा
+Start using it for your hotel|अपने होटल के लिए शुरू करें|तुमच्या हॉटेलसाठी सुरू करा
+Every guest, booking, bill and payment on this computer is erased. This cannot be undone. Save a backup first if you may need them.|इस कंप्यूटर के सभी मेहमान, बुकिंग, बिल और पेमेंट मिट जाएँगे। इसे वापस नहीं कर सकते। ज़रूरत हो तो पहले बैकअप लें।|या संगणकावरील सर्व पाहुणे, बुकिंग, बिले आणि पेमेंट पुसले जातील. हे परत करता येत नाही. गरज असल्यास आधी बॅकअप घ्या.
+Clear all records?|सारे रिकॉर्ड मिटाएँ?|सर्व नोंदी पुसायच्या?
+Load the demo hotel?|डेमो होटल लाएँ?|डेमो हॉटेल आणायचे?
+Keep my data|मेरा डेटा रहने दें|माझा डेटा राहू द्या
+Clear records|रिकॉर्ड मिटाएँ|नोंदी पुसा
+Replace with demo|डेमो से बदलें|डेमोने बदला
+Undo changes|बदलाव वापस लें|बदल मागे घ्या
+Save settings|सेटिंग सेव करें|सेटिंग सेव्ह करा
+Enter the room number|कमरा नंबर डालें|खोली क्रमांक टाका
+Enter a name|नाम डालें|नाव टाका
+That room number is already used|यह कमरा नंबर पहले से है|हा खोली क्रमांक आधीच आहे
+The PIN must be 4 to 6 digits|पिन 4 से 6 अंकों का हो|पिन 4 ते 6 अंकी असावा
+Keep at least one active owner|कम से कम एक मालिक चालू रखें|किमान एक मालक सुरू ठेवा
+Saved|सेव हुआ|सेव्ह झाले
+Usual price per night|सामान्य रेट प्रति रात|नेहमीचा दर प्रति रात्र
+Adults allowed|कितने बड़े|किती प्रौढ
+Extra bed price|अतिरिक्त बेड का दाम|जादा बेडचा दर
+Features, separated by commas|सुविधाएँ, कॉमा से अलग करें|सुविधा, स्वल्पविरामाने वेगळ्या करा
+Floor|मंज़िल|मजला
+Price|दाम|किंमत
+Price before GST|GST से पहले दाम|GST शिवाय किंमत
+Section|भाग|विभाग
+Prepared at|कहाँ बनता है|कुठे बनते
+On the menu|मेनू में है|मेनूमध्ये आहे
+Stock used per plate|प्रति प्लेट सामान|प्रति प्लेट लागणारे साहित्य
+Stock item|सामान|साहित्य
+Remove|हटाएँ|काढा
+Add ingredient|सामग्री जोड़ें|साहित्य जोडा
+Seats|सीट|सीट
+Area|जगह|जागा
+Capacity|क्षमता|क्षमता
+Job|काम|काम
+PIN, 4 to 6 digits|पिन, 4 से 6 अंक|पिन, 4 ते 6 अंक
+Can sign in|साइन इन कर सकते हैं|साइन इन करू शकतात
+Delete|मिटाएँ|पुसा
+Deleted|मिटाया|पुसले
+
+# Stock
+Purchase|ख़रीद|खरेदी
+Used in food|खाने में लगा|जेवणात वापरले
+Given out|दिया|दिले
+Wasted|ख़राब हुआ|वाया गेले
+Count correction|गिनती ठीक की|मोजणी दुरुस्ती
+Stock value|स्टॉक की क़ीमत|स्टॉकची किंमत
+Running low|कम हो रहा|कमी होत आहे
+Owed to suppliers|सप्लायर को देना|पुरवठादारांना देणे
+Wasted so far|अब तक ख़राब|आतापर्यंत वाया
+Items|सामान|वस्तू
+Purchases|ख़रीद|खरेदी
+Movement|आना-जाना|हालचाल
+In stock|स्टॉक में|स्टॉकमध्ये
+Reorder at|कब मँगाएँ|कधी मागवायचे
+Value|क़ीमत|किंमत
+Low|कम|कमी
+Use or adjust|इस्तेमाल या बदलें|वापरा किंवा बदला
+Supplier|सप्लायर|पुरवठादार
+{x}, bill {a}|{x}, बिल {a}|{x}, बिल {a}
+No purchases yet|अभी कोई ख़रीद नहीं|अजून खरेदी नाही
+Food sales, purchases and wastage appear here.|खाने की बिक्री, ख़रीद और ख़राबी यहाँ दिखती है।|जेवणाची विक्री, खरेदी आणि नासाडी इथे दिसते.
+No movement yet|अभी कुछ नहीं|अजून हालचाल नाही
+New item|नया सामान|नवीन वस्तू
+Recorded as a cash expense|कैश ख़र्च में दर्ज होगा|रोख खर्च म्हणून नोंदवले जाईल
+Pay supplier|सप्लायर को दें|पुरवठादाराला द्या
+Pay {a}|{a} को दें|{a} ला द्या
+Unit|इकाई|एकक
+Maintenance|मरम्मत|देखभाल
+Office|ऑफ़िस|ऑफिस
+Used by|कौन इस्तेमाल करता है|कोण वापरते
+Cost per unit|एक का दाम|एकाची किंमत
+New stock item|नया सामान|नवीन वस्तू
+Give out|सामान दें|वस्तू द्या
+Correct count|गिनती ठीक करें|मोजणी दुरुस्त करा
+Counted quantity ({a})|गिनी हुई मात्रा ({a})|मोजलेले प्रमाण ({a})
+Quantity ({a})|मात्रा ({a})|प्रमाण ({a})
+{n} {a} in the system|सिस्टम में {n} {a}|सिस्टममध्ये {n} {a}
+Stock updated|स्टॉक बदला|स्टॉक बदलला
+Their bill number|उनका बिल नंबर|त्यांचा बिल क्रमांक
+Paid now in cash|अभी कैश दिया|आत्ता रोख दिले
+Cost each|एक का दाम|एकाची किंमत
+Add item|सामान जोड़ें|वस्तू जोडा
+Save purchase|ख़रीद सेव करें|खरेदी सेव्ह करा
+Purchase saved and stock updated|ख़रीद सेव हुई और स्टॉक बदला|खरेदी सेव्ह झाली आणि स्टॉक बदलला
+Cooking oil|खाने का तेल|खाद्यतेल
+Paneer|पनीर|पनीर
+Toilet roll|टॉयलेट रोल|टॉयलेट रोल
+Basmati rice|बासमती चावल|बासमती तांदूळ
+Bath towel|नहाने का तौलिया|आंघोळीचा टॉवेल
+Bedsheet, double|डबल चादर|डबल चादर
+Chicken|चिकन|चिकन
+Eggs|अंडे|अंडी
+Floor cleaner|फ़र्श क्लीनर|फरशी क्लीनर
+
+# Messages when something is refused
+{a} not found|{a} नहीं मिला|{a} सापडले नाही
+Room {a} is taken from {x} to {y} ({b})|कमरा {a} {x} से {y} तक भरा है ({b})|खोली {a} {x} ते {y} बुक आहे ({b})
+{a} has not checked out of room {b} yet|{a} ने कमरा {b} से अभी चेक-आउट नहीं किया|{a} यांनी खोली {b} मधून अजून चेक-आउट केलेले नाही
+This order is already closed|यह ऑर्डर पहले ही बंद है|ही ऑर्डर आधीच बंद आहे
+Enter the guest name|मेहमान का नाम डालें|पाहुण्यांचे नाव टाका
+Checkout must be after check-in|चेक-आउट चेक-इन के बाद हो|चेक-आउट चेक-इननंतर असावे
+Check-in cannot be before the current hotel date|चेक-इन आज की तारीख़ से पहले नहीं हो सकता|चेक-इन आजच्या तारखेच्या आधी असू शकत नाही
+Check the number of rooms and the rate|कमरों की संख्या और रेट जाँचें|खोल्यांची संख्या आणि दर तपासा
+Only {n} of this room type left for these dates|इन तारीख़ों पर इस प्रकार के सिर्फ़ {n} कमरे बाकी|या तारखांना या प्रकारच्या फक्त {n} खोल्या शिल्लक
+This room type is full for these dates|इन तारीख़ों पर यह प्रकार भरा है|या तारखांना हा प्रकार पूर्ण भरला आहे
+{a} is on the do-not-host list|{a} को कमरा न देने की सूची में रखा है|{a} यांना खोली न देण्याच्या यादीत ठेवले आहे
+Only current or upcoming stays can be moved|सिर्फ़ चालू या आने वाली बुकिंग बदल सकते हैं|फक्त चालू किंवा येणारी बुकिंग बदलता येते
+Room {a} is blocked|कमरा {a} बंद है|खोली {a} बंद आहे
+The guest has already checked in, so the arrival date is fixed. You can change the room.|मेहमान आ चुके हैं, इसलिए आने की तारीख़ नहीं बदलेगी। कमरा बदल सकते हैं।|पाहुणे आले आहेत, म्हणून येण्याची तारीख बदलणार नाही. खोली बदलू शकता.
+Cannot move a booking into the past|बुकिंग पुरानी तारीख़ पर नहीं जा सकती|बुकिंग मागील तारखेला नेता येत नाही
+Room {a} is not clean yet|कमरा {a} अभी साफ़ नहीं है|खोली {a} अजून साफ नाही
+Only upcoming bookings can be cancelled|सिर्फ़ आने वाली बुकिंग रद्द हो सकती है|फक्त येणारी बुकिंग रद्द करता येते
+This guest is already checked in|इनका चेक-इन हो चुका है|यांचे चेक-इन झाले आहे
+This booking starts on {x}. Move it to today first.|यह बुकिंग {x} से है। पहले इसे आज पर लाएँ।|ही बुकिंग {x} पासून आहे. आधी ती आजवर आणा.
+Room {a} is not ready|कमरा {a} तैयार नहीं है|खोली {a} तयार नाही
+Charges can only be added while the guest is staying|चार्ज सिर्फ़ मेहमान के रुके होने पर जुड़ सकता है|पाहुणे राहत असतानाच शुल्क जोडता येते
+Enter a quantity and price above zero|शून्य से ज़्यादा संख्या और दाम डालें|शून्यापेक्षा जास्त संख्या आणि किंमत टाका
+This bill is already closed|यह बिल बंद हो चुका है|हे बिल बंद झाले आहे
+Discounts can only be given while the guest is staying|छूट सिर्फ़ मेहमान के रुके होने पर दे सकते हैं|पाहुणे राहत असतानाच सवलत देता येते
+Discount must be between 0 and 100%|छूट 0 से 100% के बीच हो|सवलत 0 ते 100% दरम्यान असावी
+Enter an amount|रकम डालें|रक्कम टाका
+Company for this booking|इस बुकिंग की कंपनी|या बुकिंगची कंपनी
+{a} would go over its credit limit of {n}|{a} की उधार सीमा {n} पार हो जाएगी|{a} ची उधारी मर्यादा {n} ओलांडली जाईल
+Choose how the company paid|कंपनी ने कैसे दिया, चुनें|कंपनीने कसे भरले ते निवडा
+This guest is not checked in|इनका चेक-इन नहीं हुआ|यांचे चेक-इन झालेले नाही
+There is an open food order for this room. Post or close it first.|इस कमरे का खाने का ऑर्डर खुला है। पहले जोड़ें या बंद करें।|या खोलीची जेवणाची ऑर्डर चालू आहे. आधी जोडा किंवा बंद करा.
+{n} is still to be paid|{n} अभी बाकी है|{n} अजून बाकी आहे
+Refund {n} before checkout|चेक-आउट से पहले {n} लौटाएँ|चेक-आउट आधी {n} परत करा
+A guest is staying in this room|इस कमरे में मेहमान हैं|या खोलीत पाहुणे आहेत
+Nothing new to send|भेजने के लिए कुछ नया नहीं|पाठवण्यासाठी नवीन काही नाही
+Send or remove the new items first|पहले नए आइटम भेजें या हटाएँ|आधी नवीन पदार्थ पाठवा किंवा काढा
+The order is empty|ऑर्डर ख़ाली है|ऑर्डर रिकामी आहे
+That guest is not staying now|वह मेहमान अभी यहाँ नहीं हैं|ते पाहुणे सध्या इथे नाहीत
+Give the event a name|कार्यक्रम का नाम डालें|कार्यक्रमाला नाव द्या
+Add at least one function|कम से कम एक हिस्सा जोड़ें|किमान एक भाग जोडा
+{a} holds {n} people|{a} में {n} लोग आते हैं|{a} मध्ये {n} लोक बसतात
+{a} is already booked on {x} for {b}|{a} {x} को {b} के लिए बुक है|{a} {x} ला {b} साठी बुक आहे
+This event is already invoiced|इस कार्यक्रम का बिल बन चुका है|या कार्यक्रमाचे बिल झाले आहे
+Confirm the event first|पहले कार्यक्रम पक्का करें|आधी कार्यक्रम पक्का करा
+Enter what was sold, the quantity and the price|क्या बेचा, कितना और दाम डालें|काय विकले, किती आणि किंमत टाका
+Enter a quantity|संख्या डालें|संख्या टाका
+Only {n} {a} in stock|स्टॉक में सिर्फ़ {n} {a}|स्टॉकमध्ये फक्त {n} {a}
+Enter the supplier|सप्लायर का नाम डालें|पुरवठादाराचे नाव टाका
+Add at least one item|कम से कम एक सामान जोड़ें|किमान एक वस्तू जोडा
+Paid amount is more than the bill|दी गई रकम बिल से ज़्यादा है|भरलेली रक्कम बिलापेक्षा जास्त आहे
+Enter an amount up to the balance|बाकी रकम तक ही डालें|बाकी रकमेपर्यंतच टाका
+Describe the problem|ख़राबी बताएँ|बिघाड सांगा
+Describe the item|सामान के बारे में लिखें|वस्तूचे वर्णन करा
+A shift is already open|एक शिफ़्ट पहले से खुली है|एक शिफ्ट आधीच सुरू आहे
+Close all open food orders first|पहले सभी खाने के ऑर्डर बंद करें|आधी सर्व जेवणाच्या ऑर्डर बंद करा
+{a} did not arrive and was kept for the next day|{a} नहीं आए, बुकिंग अगले दिन रखी|{a} आले नाहीत, बुकिंग पुढच्या दिवशी ठेवली
+Room {a} overstayed and was extended by one night|कमरा {a} ज़्यादा रुका, एक रात बढ़ाई|खोली {a} जास्त राहिली, एक रात्र वाढवली
+This room has current or upcoming stays|इस कमरे में चालू या आने वाली बुकिंग है|या खोलीत चालू किंवा येणारी बुकिंग आहे
+This table has an open order|इस टेबल का ऑर्डर खुला है|या टेबलची ऑर्डर चालू आहे
+This hall has upcoming events|इस हॉल में आने वाले कार्यक्रम हैं|या हॉलमध्ये येणारे कार्यक्रम आहेत
+You are already checked in|आपका चेक-इन हो चुका है|तुमचे चेक-इन झाले आहे
+
+# Activity log
+Booking created|बुकिंग बनी|बुकिंग झाली
+Dates changed|तारीख़ बदली|तारीख बदलली
+Rate changed|रेट बदला|दर बदलला
+Booking moved|बुकिंग बदली|बुकिंग हलवली
+Room changed|कमरा बदला|खोली बदलली
+Marked no-show|“नहीं आए” दर्ज|“आले नाहीत” नोंद
+Checked in|चेक-इन हुआ|चेक-इन झाले
+Refund given|रिफ़ंड दिया|परतावा दिला
+Payment received|पेमेंट मिला|पेमेंट मिळाले
+Room seen in use|कमरे में कोई दिखा|खोलीत कोणी दिसले
+Room check cleared|कमरे की जाँच पूरी|खोली तपासणी पूर्ण
+Guest updated|मेहमान की जानकारी बदली|पाहुण्यांची माहिती बदलली
+Company updated|कंपनी की जानकारी बदली|कंपनीची माहिती बदलली
+Food item cancelled after KOT|KOT के बाद डिश रद्द|KOT नंतर डिश रद्द
+Food discount|खाने पर छूट|जेवणावर सवलत
+Food bill settled|खाने का बिल चुकाया|जेवणाचे बिल पूर्ण
+Food bill added to room|खाने का बिल कमरे में जोड़ा|जेवणाचे बिल खोलीत जोडले
+Free order|मुफ़्त ऑर्डर|मोफत ऑर्डर
+Order cancelled|ऑर्डर रद्द|ऑर्डर रद्द
+Event invoiced|कार्यक्रम का बिल बना|कार्यक्रमाचे बिल झाले
+Stock changed|स्टॉक बदला|स्टॉक बदलला
+Purchase recorded|ख़रीद दर्ज हुई|खरेदी नोंदवली
+Supplier paid|सप्लायर को दिया|पुरवठादाराला दिले
+Repair reported|ख़राबी बताई|बिघाड कळवला
+Expense|ख़र्च|खर्च
+Settings changed|सेटिंग बदली|सेटिंग बदलली
+Online check-in done|ऑनलाइन चेक-इन हुआ|ऑनलाइन चेक-इन झाले
+Restaurant order {a}|रेस्टोरेंट ऑर्डर {a}|रेस्टॉरंट ऑर्डर {a}
+Opening cash {n}|शुरुआती कैश {n}|सुरुवातीची रोख {n}
+Counted {n}, expected {m}|गिना {n}, होना था {m}|मोजले {n}, असायला हवे {m}
+{x} closed, {n} room nights posted|{x} बंद, {n} रातों का चार्ज लगा|{x} बंद, {n} रात्रींचे शुल्क लागले
+
+# Units, ID cards and small words
+{n} kg|{n} किलो|{n} किलो
+{n} pc|{n} नग|{n} नग
+{n} L|{n} लीटर|{n} लिटर
+kg|किलो|किलो
+pc|नग|नग
+L|लीटर|लिटर
+{n} stays|{n} ठहराव|{n} मुक्काम
+{n} stay|{n} ठहराव|{n} मुक्काम
+Driving licence {a}|ड्राइविंग लाइसेंस {a}|ड्रायव्हिंग लायसन्स {a}
+Voter ID {a}|वोटर आईडी {a}|मतदार ओळखपत्र {a}
+Passport {a}|पासपोर्ट {a}|पासपोर्ट {a}
+PAN card {a}|पैन कार्ड {a}|पॅन कार्ड {a}
+Quick menu|झटपट मेनू|झटपट मेनू
+United Kingdom|यूनाइटेड किंगडम|युनायटेड किंगडम
+Plan changed|योजना बदली|बेत बदलला
+AC compressor not cooling|एसी ठंडा नहीं कर रहा|एसी थंड करत नाही
+Bathroom tap leaking|बाथरूम का नल टपक रहा है|बाथरूमचा नळ गळत आहे
+Lobby light flickering|लॉबी की लाइट टिमटिमा रही है|लॉबीचा दिवा लुकलुकत आहे
+Black phone charger|काला फ़ोन चार्जर|काळा फोन चार्जर
+Milk|दूध|दूध
+Tea powder|चाय पत्ती|चहा पावडर
+Soap bar|साबुन|साबण
+Mineral water 1 L|मिनरल वाटर 1 लीटर|मिनरल वॉटर 1 लिटर
+Soft drink 300 ml|कोल्ड ड्रिंक 300 ml|कोल्ड ड्रिंक 300 ml
+Garden Lawn|गार्डन लॉन|गार्डन लॉन
+Board Room|बोर्ड रूम|बोर्ड रूम
+Mon {x}|सोम {x}|सोम {x}
+Tue {x}|मंगल {x}|मंगळ {x}
+Wed {x}|बुध {x}|बुध {x}
+Thu {x}|गुरु {x}|गुरु {x}
+Fri {x}|शुक्र {x}|शुक्र {x}
+Sat {x}|शनि {x}|शनि {x}
+Sun {x}|रवि {x}|रवि {x}
+bill {a}|बिल {a}|बिल {a}
+Suggested price|सुझाया रेट|सुचवलेला दर
+Account books|हिसाब की किताबें|हिशोबाची पुस्तके
+Send to Tally|Tally में भेजें|Tally मध्ये पाठवा
+Credit note|क्रेडिट नोट|क्रेडिट नोट
+New voucher|नया वाउचर|नवीन व्हाउचर
+Vouchers|वाउचर|व्हाउचर
+Profit and loss|नफ़ा-नुकसान|नफा-तोटा
+Balance sheet|बैलेंस शीट|ताळेबंद
+Credit notes|क्रेडिट नोट|क्रेडिट नोट
+Cash in hand|हाथ में नकद|हातातील रोख
+Bank account|बैंक खाता|बँक खाते
+UPI payments|UPI पेमेंट|UPI पेमेंट
+Card payments|कार्ड पेमेंट|कार्ड पेमेंट
+OTAs owe the hotel|OTA से लेना है|OTA कडून येणे
+Guest advances and balances|मेहमानों का एडवांस और बाकी|पाहुण्यांचे ॲडव्हान्स आणि बाकी
+CGST collected|जमा CGST|जमा CGST
+SGST collected|जमा SGST|जमा SGST
+Room income|कमरों की कमाई|खोल्यांचे उत्पन्न
+Food and drink income|खाने-पीने की कमाई|खाण्या-पिण्याचे उत्पन्न
+Event income|कार्यक्रमों की कमाई|कार्यक्रमांचे उत्पन्न
+Other service income|दूसरी सेवाओं की कमाई|इतर सेवांचे उत्पन्न
+Credit notes given|दिए गए क्रेडिट नोट|दिलेल्या क्रेडिट नोट
+Interest income|ब्याज की कमाई|व्याजाचे उत्पन्न
+Purchases of stock|स्टॉक की ख़रीद|स्टॉकची खरेदी
+OTA commission|OTA कमीशन|OTA कमिशन
+Rounding|राउंडिंग|राउंडिंग
+Bank charges|बैंक चार्ज|बँक शुल्क
+Owner’s capital|मालिक की पूँजी|मालकाचे भांडवल
+Owner’s drawings|मालिक ने निकाले|मालकाने काढलेले
+GST paid on purchases|ख़रीद पर दिया GST|खरेदीवर दिलेला GST
+TDS to deposit|जमा करना है TDS|भरायचा TDS
+Find an account|खाता खोजें|खाते शोधा
+Opening balances|शुरुआती बैलेंस|सुरुवातीची शिल्लक
+Opening balance|शुरुआती बैलेंस|सुरुवातीची शिल्लक
+Closing balance|आख़िरी बैलेंस|अखेरची शिल्लक
+Add account|खाता जोड़ें|खाते जोडा
+Books balance at {n}|हिसाब {n} पर बराबर है|हिशोब {n} वर जुळतो
+Out by {n}|{n} का फ़र्क|{n} चा फरक
+What the hotel has|होटल के पास क्या है|हॉटेलकडे काय आहे
+What the hotel owes|होटल को क्या देना है|हॉटेलला काय देणे आहे
+What the hotel owes, and the owner’s money|होटल को क्या देना है, और मालिक का पैसा|हॉटेलला काय देणे आहे, आणि मालकाचे पैसे
+Income|कमाई|उत्पन्न
+Owner’s money|मालिक का पैसा|मालकाचे पैसे
+See the same entries as a report|यही एंट्री रिपोर्ट में देखें|याच नोंदी अहवालात पहा
+Download file|फ़ाइल डाउनलोड करें|फाइल डाउनलोड करा
+Saves a file with every account, bill, payment and voucher for these dates. In Tally, open Import and choose this file. Try it on a test company first.|इन तारीखों के हर खाते, बिल, पेमेंट और वाउचर की फ़ाइल बनाता है। Tally में Import खोलें और यह फ़ाइल चुनें। पहले टेस्ट कंपनी पर आज़माएँ।|या तारखांची सर्व खाती, बिले, पेमेंट आणि व्हाउचर यांची फाइल बनवते. Tally मध्ये Import उघडा आणि ही फाइल निवडा. आधी टेस्ट कंपनीवर करून पहा.
+Bills, payments, purchases and expenses are entered here for you.|बिल, पेमेंट, ख़रीद और ख़र्च यहाँ अपने आप लिखे जाते हैं।|बिले, पेमेंट, खरेदी आणि खर्च इथे आपोआप नोंदले जातात.
+Money received that is not a guest or company payment, such as an OTA payout|वह पैसा जो मेहमान या कंपनी का पेमेंट नहीं है, जैसे OTA से आया पैसा|पाहुणे किंवा कंपनीचे पेमेंट नसलेले पैसे, जसे OTA कडून आलेले
+Money paid that is not an expense or supplier bill, such as a loan or GST|वह पैसा जो ख़र्च या सप्लायर का बिल नहीं है, जैसे लोन या GST|खर्च किंवा पुरवठादाराचे बिल नसलेले पैसे, जसे कर्ज किंवा GST
+Cash put in the bank, or taken out of it|बैंक में जमा या बैंक से निकाला नकद|बँकेत भरलेली किंवा काढलेली रोख
+Any other correction between two accounts|दो खातों के बीच कोई और सुधार|दोन खात्यांमधील इतर दुरुस्ती
+Money in|पैसा आया|पैसे आले
+Money out|पैसा गया|पैसे गेले
+Cash and bank|नकद और बैंक|रोख आणि बँक
+Journal|जर्नल|जर्नल
+Received from|किससे मिला|कोणाकडून मिळाले
+Received in|कहाँ आया|कुठे आले
+Commission they kept|उनका रखा कमीशन|त्यांनी ठेवलेले कमिशन
+Save voucher|वाउचर सहेजें|व्हाउचर जतन करा
+Voucher saved|वाउचर सहेजा गया|व्हाउचर जतन झाले
+Paid for|किसके लिए दिया|कशासाठी दिले
+Paid from|कहाँ से दिया|कुठून दिले
+Account|खाता|खाते
+Debit|डेबिट|डेबिट
+Add line|लाइन जोड़ें|ओळ जोडा
+What each account held on the day you started using this software. The difference goes to the owner’s capital.|यह सॉफ़्टवेयर शुरू करने के दिन हर खाते में कितना था। फ़र्क मालिक की पूँजी में जाता है।|हे सॉफ्टवेअर सुरू केले त्या दिवशी प्रत्येक खात्यात किती होते. फरक मालकाच्या भांडवलात जातो.
+Bank loan|बैंक लोन|बँक कर्ज
+Group|समूह|गट
+Back to accounts|खातों पर वापस|खात्यांकडे परत
+Balance now|अभी बैलेंस|आत्ताची शिल्लक
+Other account|दूसरा खाता|दुसरे खाते
+Receipt|रसीद|पावती
+Receipt {a}|रसीद {a}|पावती {a}
+Cash deposited|नकद जमा किया|रोख भरली
+Contra|कॉन्ट्रा|कॉन्ट्रा
+Contra {a}|कॉन्ट्रा {a}|कॉन्ट्रा {a}
+Journal {a}|जर्नल {a}|जर्नल {a}
+Voucher {a}|वाउचर {a}|व्हाउचर {a}
+Supplier payment|सप्लायर को पेमेंट|पुरवठादाराला पेमेंट
+Card machine rent|कार्ड मशीन का किराया|कार्ड मशीनचे भाडे
+Bank charges +{n}|बैंक चार्ज +{n}|बँक शुल्क +{n}
+Bank account +{n}|बैंक खाता +{n}|बँक खाते +{n}
+Bank account −{n}|बैंक खाता −{n}|बँक खाते −{n}
+Cash in hand +{n}|हाथ में नकद +{n}|हातातील रोख +{n}
+Cash in hand −{n}|हाथ में नकद −{n}|हातातील रोख −{n}
+OTA commission +{n}|OTA कमीशन +{n}|OTA कमिशन +{n}
+OTAs owe the hotel −{n}|OTA से लेना है −{n}|OTA कडून येणे −{n}
+Income counts when a bill is made. Stock counts as an expense when it is bought.|बिल बनने पर कमाई गिनी जाती है। स्टॉक ख़रीदते ही ख़र्च में गिना जाता है।|बिल झाल्यावर उत्पन्न मोजले जाते. स्टॉक खरेदी करताच खर्च धरला जातो.
+As on|इस तारीख तक|या तारखेपर्यंत
+Loss|नुकसान|तोटा
+Profit so far|अब तक का नफ़ा|आतापर्यंतचा नफा
+Both sides match on {x}.|{x} को दोनों तरफ़ बराबर हैं।|{x} रोजी दोन्ही बाजू जुळतात.
+The sides differ by {n}.|दोनों तरफ़ {n} का फ़र्क है।|दोन्ही बाजूंत {n} चा फरक आहे.
+Both sides match|दोनों तरफ़ बराबर|दोन्ही बाजू जुळतात
+They differ by {n}|{n} का फ़र्क है|{n} चा फरक आहे
+Dues by age|कितने दिन से बाकी|किती दिवसांपासून बाकी
+{n} to {m} days|{n} से {m} दिन|{n} ते {m} दिवस
+Over {n} days|{n} दिन से ज़्यादा|{n} दिवसांपेक्षा जास्त
+Companies owe the hotel|कंपनियों से लेना है|कंपन्यांकडून येणे
+The hotel owes suppliers|सप्लायरों को देना है|पुरवठादारांना देणे
+Nothing is owed|कुछ बाकी नहीं|काहीही बाकी नाही
+Hot water was not working|गरम पानी नहीं आ रहा था|गरम पाणी येत नव्हते
+Cold food|खाना ठंडा था|जेवण थंड होते
+Given back by|कैसे लौटाया|कसे परत दिले
+Amount before GST|GST से पहले की रकम|GST आधीची रक्कम
+Up to {n}|{n} तक|{n} पर्यंत
+Give back {n}|{n} लौटाएँ|{n} परत द्या
+Bill number or guest name|बिल नंबर या मेहमान का नाम|बिल नंबर किंवा पाहुण्याचे नाव
+For the part taxed at|किस टैक्स वाले हिस्से पर|कोणत्या कराच्या भागावर
+Credit note saved|क्रेडिट नोट सहेजा गया|क्रेडिट नोट जतन झाली
+No credit notes yet|अभी कोई क्रेडिट नोट नहीं|अजून क्रेडिट नोट नाही
+Use one to reduce a bill that was already given to a guest.|मेहमान को दिए जा चुके बिल को घटाने के लिए इसका उपयोग करें।|पाहुण्याला दिलेले बिल कमी करण्यासाठी हे वापरा.
+No vouchers yet|अभी कोई वाउचर नहीं|अजून व्हाउचर नाही
+Most entries are made for you. Use a voucher for bank deposits, OTA payouts, loans and corrections.|ज़्यादातर एंट्री अपने आप होती हैं। बैंक जमा, OTA से आए पैसे, लोन और सुधार के लिए वाउचर बनाएँ।|बहुतेक नोंदी आपोआप होतात. बँक भरणा, OTA चे पैसे, कर्ज आणि दुरुस्तीसाठी व्हाउचर करा.
+Opening balances saved|शुरुआती बैलेंस सहेजे गए|सुरुवातीची शिल्लक जतन झाली
+That account is already there|यह खाता पहले से है|हे खाते आधीच आहे
+This account is in use|यह खाता इस्तेमाल में है|हे खाते वापरात आहे
+Showing the first {n} entries. Pick a shorter time.|पहली {n} एंट्री दिख रही हैं। कम दिन चुनें।|पहिल्या {n} नोंदी दिसत आहेत. कमी दिवस निवडा.
+Counter sales|काउंटर बिक्री|काउंटर विक्री
+Goods returned|माल लौटाया|माल परत केला
+Other suppliers|दूसरे सप्लायर|इतर पुरवठादार
+Opening|शुरुआत|सुरुवात
+Balances when these books began|हिसाब शुरू होने के समय का बैलेंस|हिशोब सुरू झाले तेव्हाची शिल्लक
+Credit note {a}|क्रेडिट नोट {a}|क्रेडिट नोट {a}
+Refund for {a}|{a} का रिफ़ंड|{a} चा परतावा
+Enter an amount and two accounts|रकम और दो खाते भरें|रक्कम आणि दोन खाती भरा
+The two sides must match. They differ by {n}|दोनों तरफ़ बराबर होनी चाहिए। {n} का फ़र्क है|दोन्ही बाजू जुळल्या पाहिजेत. {n} चा फरक आहे
+A transfer is only between cash and bank accounts|ट्रांसफ़र सिर्फ़ नकद और बैंक खातों के बीच होता है|हस्तांतर फक्त रोख आणि बँक खात्यांत होते
+Choose two different accounts|दो अलग खाते चुनें|दोन वेगळी खाती निवडा
+The date cannot be in the future|तारीख आगे की नहीं हो सकती|तारीख पुढची असू शकत नाही
+Enter an amount up to {n}|{n} तक की रकम भरें|{n} पर्यंतची रक्कम भरा
+This bill was not on company credit|यह बिल कंपनी के उधार पर नहीं था|हे बिल कंपनीच्या उधारीवर नव्हते
+Staying now {n}|अभी ठहरे {n}|सध्या राहणारे {n}
+{n} people in {m} rooms|{m} कमरों में {n} लोग|{m} खोल्यांत {n} लोक
+{n} people have no name or ID saved yet. The police register needs them.|{n} लोगों का नाम या आईडी अभी दर्ज नहीं है। पुलिस रजिस्टर के लिए ज़रूरी है।|{n} लोकांचे नाव किंवा ओळखपत्र अजून नोंदलेले नाही. पोलीस नोंदवहीसाठी ते लागते.
+{n} more to add|{n} और जोड़ने हैं|आणखी {n} जोडायचे
+No ID|आईडी नहीं|ओळखपत्र नाही
+Name, room or booking|नाम, कमरा या बुकिंग|नाव, खोली किंवा बुकिंग
+Gender|लिंग|लिंग
+Not set|तय नहीं|ठरवले नाही
+Male|पुरुष|पुरुष
+Female|महिला|महिला
+Add guest|मेहमान जोड़ें|पाहुणा जोडा
+Save and add another|सहेजें और अगला जोड़ें|जतन करा आणि पुढचा जोडा
+Add guest to room {a}|कमरा {a} में मेहमान जोड़ें|खोली {a} मध्ये पाहुणा जोडा
+Guest added|मेहमान जुड़ गया|पाहुणा जोडला
+Others in the room|कमरे में बाकी लोग|खोलीतील इतर लोक
+Staying alone.|अकेले ठहरे हैं।|एकटेच राहत आहेत.
+{n} more staying. Add their names and IDs.|{n} और ठहरे हैं। उनके नाम और आईडी जोड़ें।|आणखी {n} राहत आहेत. त्यांची नावे आणि ओळखपत्रे जोडा.
+{a} is already in this room|{a} पहले से इस कमरे में हैं|{a} आधीच या खोलीत आहेत
+{n} stock item about to expire|{n} स्टॉक चीज़ जल्द ख़राब होगी|{n} स्टॉक वस्तू लवकरच खराब होईल
+{n} stock items about to expire|{n} स्टॉक चीज़ें जल्द ख़राब होंगी|{n} स्टॉक वस्तू लवकरच खराब होतील
+Booking {a} is on hold until today|बुकिंग {a} आज तक होल्ड पर है|बुकिंग {a} आजपर्यंत होल्डवर आहे
+Confirm it with {a}, or it is released at night audit.|{a} से पक्का करें, नहीं तो नाइट ऑडिट में छूट जाएगी।|{a} यांच्याकडून पक्के करा, नाहीतर नाइट ऑडिटमध्ये सुटेल.
+Call the guest and put it right.|मेहमान को फ़ोन करके ठीक करें।|पाहुण्याला फोन करून ठीक करा.
+All rooms|सभी कमरे|सर्व खोल्या
+Show rooms|कमरे दिखाएँ|खोल्या दाखवा
+Blank registration card|खाली रजिस्ट्रेशन कार्ड|कोरे नोंदणी कार्ड
+Registration card|रजिस्ट्रेशन कार्ड|नोंदणी कार्ड
+Electrical|बिजली|वीज
+Plumbing|प्लंबिंग|प्लंबिंग
+Furniture|फ़र्नीचर|फर्निचर
+Painting|पेंटिंग|रंगकाम
+Repainting|दोबारा पेंटिंग|पुन्हा रंगकाम
+Finish by|कब तक|कधीपर्यंत
+Finish by {x}|{x} तक पूरा करें|{x} पर्यंत पूर्ण करा
+Give to|किसे दें|कोणाला द्यायचे
+Anyone|कोई भी|कोणीही
+What was done|क्या किया गया|काय केले
+Given to|किसे दिया|कोणाला दिले
+Give back: {a}|लौटाएँ: {a}|परत द्या: {a}
+All outlets|सभी आउटलेट|सर्व आउटलेट
+Garden café|गार्डन कैफ़े|गार्डन कॅफे
+Steward|स्टीवर्ड|स्टुअर्ड
+Rajwada Hall ({n})|राजवाड़ा हॉल ({n})|राजवाडा हॉल ({n})
+Garden Lawn ({n})|गार्डन लॉन ({n})|गार्डन लॉन ({n})
+Board Room ({n})|बोर्ड रूम ({n})|बोर्ड रूम ({n})
+Rajwada Hall|राजवाड़ा हॉल|राजवाडा हॉल
+{n} Station Road|{n} स्टेशन रोड|{n} स्टेशन रोड
+Pune|पुणे|पुणे
+Free cancellation up to {n} hours before check-in.|चेक-इन से {n} घंटे पहले तक मुफ़्त रद्द।|चेक-इनच्या {n} तास आधीपर्यंत मोफत रद्द.
+Online booking is closed for now|ऑनलाइन बुकिंग अभी बंद है|ऑनलाइन बुकिंग सध्या बंद आहे
+Please call us on {a}.|कृपया हमें {a} पर फ़ोन करें।|कृपया आम्हाला {a} वर फोन करा.
+Pay an advance of {n} by UPI|UPI से {n} एडवांस दें|UPI ने {n} ॲडव्हान्स द्या
+The hotel confirms your payment.|होटल आपका पेमेंट पक्का करेगा।|हॉटेल तुमचे पेमेंट निश्चित करेल.
+Yearly corporate rate contract|सालाना कॉर्पोरेट रेट करार|वार्षिक कॉर्पोरेट दर करार
+More: guest type, hold, their booking no.|और: मेहमान का प्रकार, होल्ड, उनका बुकिंग नंबर|आणखी: पाहुण्याचा प्रकार, होल्ड, त्यांचा बुकिंग नंबर
+Guest type|मेहमान का प्रकार|पाहुण्याचा प्रकार
+Leisure|घूमने आए|पर्यटन
+Long stay|लंबा ठहराव|दीर्घ मुक्काम
+Their booking no.|उनका बुकिंग नंबर|त्यांचा बुकिंग नंबर
+From the travel site|ट्रैवल साइट से|ट्रॅव्हल साइटवरून
+Hold only, not confirmed yet|सिर्फ़ होल्ड, अभी पक्का नहीं|फक्त होल्ड, अजून पक्के नाही
+Hold until|कब तक होल्ड|कधीपर्यंत होल्ड
+On hold until {x}|{x} तक होल्ड|{x} पर्यंत होल्ड
+If nobody confirms it, the room is released that night.|किसी ने पक्का नहीं किया तो उसी रात कमरा छूट जाएगा।|कोणी पक्के केले नाही तर त्याच रात्री खोली सुटते.
+An advance confirms the booking, so it will not be on hold.|एडवांस से बुकिंग पक्की हो जाती है, इसलिए होल्ड नहीं रहेगी।|ॲडव्हान्समुळे बुकिंग पक्के होते, म्हणून होल्ड राहणार नाही.
+Confirm booking|बुकिंग पक्की करें|बुकिंग पक्के करा
+Booking confirmed|बुकिंग पक्की हुई|बुकिंग पक्के झाले
+Hold ended|होल्ड ख़त्म|होल्ड संपला
+Keep off sale on some dates|कुछ तारीखों पर न बेचें|काही तारखांना विक्री बंद
+Plan dates|तारीखें चुनें|तारखा निवडा
+Back on sale|फिर बिक्री कब से|पुन्हा विक्री कधी
+Save dates|तारीखें सहेजें|तारखा जतन करा
+Dates saved|तारीखें सहेजी गईं|तारखा जतन झाल्या
+The last date must be after the first|आख़िरी तारीख पहली के बाद होनी चाहिए|शेवटची तारीख पहिलीनंतर हवी
+Enter a reason|कारण भरें|कारण भरा
+This room is already kept off sale then|यह कमरा तब पहले से बंद है|ही खोली तेव्हा आधीच बंद आहे
+Set menus|तय मेनू|ठरलेले मेनू
+Silver|सिल्वर|सिल्व्हर
+Gold|गोल्ड|गोल्ड
+Royal|रॉयल|रॉयल
+Silver {n}|सिल्वर {n}|सिल्व्हर {n}
+Gold {n}|गोल्ड {n}|गोल्ड {n}
+Royal {n}|रॉयल {n}|रॉयल {n}
+Welcome drink|वेलकम ड्रिंक|वेलकम ड्रिंक
+Mocktails|मॉकटेल|मॉकटेल
+{n} starters|{n} स्टार्टर|{n} स्टार्टर
+{n} vegetables|{n} सब्ज़ियाँ|{n} भाज्या
+{n} sweet|{n} मिठाई|{n} गोड पदार्थ
+{n} sweets|{n} मिठाइयाँ|{n} गोड पदार्थ
+dal|दाल|डाळ
+rice|चावल|भात
+roti|रोटी|पोळी
+breads|रोटियाँ|रोट्या
+biryani|बिरयानी|बिर्याणी
+paneer dish|पनीर की डिश|पनीरची डिश
+paneer and chicken dishes|पनीर और चिकन की डिश|पनीर आणि चिकनच्या डिश
+live counter|लाइव काउंटर|लाइव्ह काउंटर
+ice cream|आइसक्रीम|आइस्क्रीम
+Review us on Google|Google पर रिव्यू दें|Google वर रिव्ह्यू द्या
+Review us on TripAdvisor|TripAdvisor पर रिव्यू दें|TripAdvisor वर रिव्ह्यू द्या
+Room and cleanliness|कमरा और सफ़ाई|खोली आणि स्वच्छता
+Billing|बिलिंग|बिलिंग
+Lists|सूचियाँ|याद्या
+Guest pages|मेहमानों के पेज|पाहुण्यांची पेजेस
+GST %|GST %|GST %
+{n}% GST|{n}% GST|{n}% GST
+SAC {a}|SAC {a}|SAC {a}
+{n} a plate|{n} प्रति प्लेट|{n} प्रति प्लेट
+Extra charges|अतिरिक्त चार्ज|जादा शुल्क
+{n} tables|{n} टेबल|{n} टेबल
+Purchases arrive here|ख़रीदा माल यहाँ आता है|खरेदीचा माल इथे येतो
+Dishes made in the kitchen use this stock first|रसोई की डिश पहले यह स्टॉक लेती हैं|स्वयंपाकघरातील पदार्थ आधी हा स्टॉक वापरतात
+Dishes made in the bar use this stock first|बार की चीज़ें पहले यह स्टॉक लेती हैं|बारमधील पदार्थ आधी हा स्टॉक वापरतात
+Gives out stock by hand|हाथ से स्टॉक दिया जाता है|हाताने स्टॉक दिला जातो
+Set menus for events|कार्यक्रमों के तय मेनू|कार्यक्रमांचे ठरलेले मेनू
+Restaurant outlets|रेस्टोरेंट के आउटलेट|रेस्टॉरंटचे आउटलेट
+Store rooms|स्टोर रूम|स्टोअर रूम
+Where bookings come from|बुकिंग कहाँ से आती है|बुकिंग कुठून येते
+For the report that shows who books most.|सबसे ज़्यादा कौन बुक करता है, उस रिपोर्ट के लिए।|सर्वात जास्त कोण बुक करते त्या अहवालासाठी.
+Guest types|मेहमानों के प्रकार|पाहुण्यांचे प्रकार
+Picked on each food order.|हर खाने के ऑर्डर पर चुने जाते हैं।|प्रत्येक जेवणाच्या ऑर्डरवर निवडले जातात.
+Stewards|स्टीवर्ड|स्टुअर्ड
+Reasons for a free order|मुफ़्त ऑर्डर के कारण|मोफत ऑर्डरची कारणे
+Event types|कार्यक्रम के प्रकार|कार्यक्रमांचे प्रकार
+Repair types|मरम्मत के प्रकार|दुरुस्तीचे प्रकार
+Add another|और जोड़ें|आणखी जोडा
+Transport|गाड़ी|वाहन
+Used by dishes made in|कहाँ बनी डिश के लिए|कुठे बनणाऱ्या पदार्थांसाठी
+What is served|क्या परोसा जाएगा|काय वाढले जाईल
+Price at {a}|{a} में रेट|{a} मधील दर
+{n} uses the usual price|{n} मतलब आम रेट|{n} म्हणजे नेहमीचा दर
+Outlet|आउटलेट|आउटलेट
+What each job can open|कौन क्या खोल सकता है|कोण काय उघडू शकतो
+The owner can always open everything.|मालिक हमेशा सब कुछ खोल सकता है।|मालक नेहमी सर्व उघडू शकतात.
+Back to usual|पहले जैसा करें|पूर्वीसारखे करा
+Bill numbers|बिल नंबर|बिल नंबर
+Leave a box empty to use {a} for it. Set these at the start of a financial year.|खाली छोड़ें तो {a} लगेगा। इन्हें वित्तीय साल की शुरुआत में तय करें।|रिकामे ठेवल्यास {a} लागेल. हे आर्थिक वर्षाच्या सुरुवातीला ठरवा.
+the bill prefix|बिल का शुरुआती अक्षर|बिलाचे सुरुवातीचे अक्षर
+Ways to pay|पेमेंट के तरीके|पेमेंटचे प्रकार
+Untick any you do not take.|जो नहीं लेते, उसका टिक हटाएँ।|जे घेत नाही त्याची खूण काढा.
+Foreign money|विदेशी पैसा|परदेशी चलन
+Shows guests from abroad what they owe in their money. Bills stay in rupees. Update the rates yourself.|विदेशी मेहमानों को उनके पैसे में बाकी दिखाता है। बिल रुपये में ही रहते हैं। रेट खुद बदलें।|परदेशी पाहुण्यांना त्यांच्या चलनात बाकी दाखवते. बिले रुपयांतच राहतात. दर स्वतः बदला.
+Code|कोड|कोड
+Rupees for one|एक के कितने रुपये|एकाचे किती रुपये
+Purchases and tables|ख़रीद और टेबल|खरेदी आणि टेबल
+We claim back GST paid on purchases|हम ख़रीद पर दिया GST वापस लेते हैं|आम्ही खरेदीवरील GST परत घेतो
+Hotels that charge {n}% usually cannot claim it. Ask your accountant.|{n}% लेने वाले होटल आम तौर पर यह वापस नहीं ले सकते। अपने अकाउंटेंट से पूछें।|{n}% आकारणारी हॉटेल सहसा हे परत घेऊ शकत नाहीत. तुमच्या अकाउंटंटला विचारा.
+Most table bookings in one hour|एक घंटे में ज़्यादा से ज़्यादा टेबल बुकिंग|एका तासात जास्तीत जास्त टेबल बुकिंग
+{n} means no limit|{n} मतलब कोई सीमा नहीं|{n} म्हणजे मर्यादा नाही
+Booking page|बुकिंग पेज|बुकिंग पेज
+Take bookings online|ऑनलाइन बुकिंग लें|ऑनलाइन बुकिंग घ्या
+About the hotel|होटल के बारे में|हॉटेलबद्दल
+Cancellation rules|रद्द करने के नियम|रद्द करण्याचे नियम
+Ask for an advance of %|कितना % एडवांस माँगें|किती % ॲडव्हान्स मागायचा
+Shows a UPI code after booking. Needs a UPI ID.|बुकिंग के बाद UPI कोड दिखाता है। UPI ID ज़रूरी है।|बुकिंगनंतर UPI कोड दाखवते. UPI ID लागतो.
+Feedback questions|फ़ीडबैक के सवाल|अभिप्रायाचे प्रश्न
+Guests give each one {n} to {m} stars after checkout.|चेक-आउट के बाद मेहमान हर सवाल को {n} से {m} स्टार देते हैं।|चेक-आउटनंतर पाहुणे प्रत्येक प्रश्नाला {n} ते {m} स्टार देतात.
+Reviews|रिव्यू|रिव्ह्यू
+Google review link|Google रिव्यू लिंक|Google रिव्ह्यू लिंक
+TripAdvisor link|TripAdvisor लिंक|TripAdvisor लिंक
+Warn me when stars are below|इतने से कम स्टार पर बताएँ|यापेक्षा कमी स्टार असल्यास सांगा
+Ask for stock|स्टॉक माँगें|स्टॉक मागा
+Orders {n}|ऑर्डर {n}|ऑर्डर {n}
+Requests|माँगें|मागण्या
+Requests {n}|माँगें {n}|मागण्या {n}
+Suppliers|सप्लायर|पुरवठादार
+Find an item|चीज़ खोजें|वस्तू शोधा
+All stores|सभी स्टोर|सर्व स्टोअर
+Store|स्टोर|स्टोअर
+Main store|मुख्य स्टोर|मुख्य स्टोअर
+Kitchen store|रसोई का स्टोर|स्वयंपाकघराचे स्टोअर
+Bar store|बार का स्टोर|बारचे स्टोअर
+Housekeeping store|हाउसकीपिंग का स्टोर|हाउसकीपिंगचे स्टोअर
+Move between stores|एक स्टोर से दूसरे में|एका स्टोअरमधून दुसऱ्यात
+From the main store to the kitchen, bar or housekeeping|मुख्य स्टोर से रसोई, बार या हाउसकीपिंग में|मुख्य स्टोअरमधून स्वयंपाकघर, बार किंवा हाउसकीपिंगकडे
+Make an item|चीज़ बनाएँ|वस्तू बनवा
+Turn raw stock into something you keep, such as masala or curd|कच्चे माल से कुछ बनाकर रखें, जैसे मसाला या दही|कच्च्या मालातून काही बनवून ठेवा, जसे मसाला किंवा दही
+Opening stock|शुरुआती स्टॉक|सुरुवातीचा स्टॉक
+Enter what you already have when you start|शुरू करते समय जो पहले से है, वह भरें|सुरुवातीला जे आधीच आहे ते भरा
+Add something you buy or keep|जो चीज़ ख़रीदते या रखते हैं, वह जोड़ें|खरेदी करता किंवा ठेवता ती वस्तू जोडा
+{n} {a} here|यहाँ {n} {a}|इथे {n} {a}
+Send request|माँग भेजें|मागणी पाठवा
+Request sent|माँग भेजी गई|मागणी पाठवली
+Request refused|माँग ठुकराई गई|मागणी नाकारली
+{n} items are running low.|{n} चीज़ें कम हो रही हैं।|{n} वस्तू कमी होत आहेत.
+Fill them in|इन्हें भरें|त्या भरा
+Save order|ऑर्डर सहेजें|ऑर्डर जतन करा
+Order saved|ऑर्डर सहेजा गया|ऑर्डर जतन झाली
+Use before (optional)|कब तक चलेगा (वैकल्पिक)|कधीपर्यंत वापरावे (ऐच्छिक)
+Use before|कब तक चलेगा|कधीपर्यंत वापरावे
+Use before {x}|{x} से पहले इस्तेमाल करें|{x} आधी वापरा
+Paid now|अभी दिया|आत्ता दिले
+Where it is|कहाँ रखा है|कुठे आहे
+ml|मि.ली.|मि.ली.
+box|डिब्बा|डबा
+bottle|बोतल|बाटली
+pack|पैकेट|पाकीट
+Item code|चीज़ का कोड|वस्तूचा कोड
+Deliver before {n} am|सुबह {n} बजे से पहले दें|सकाळी {n} आधी द्या
+Needed by|कब तक चाहिए|कधीपर्यंत हवे
+Goods came|माल आया|माल आला
+Goods for {a}|{a} का माल|{a} चा माल
+{n} {a} to come|{n} {a} आना बाकी|{n} {a} यायचे आहे
+Came|आया|आले
+Close this order|यह ऑर्डर बंद करें|ही ऑर्डर बंद करा
+Save what came|जो आया वह सहेजें|जे आले ते जतन करा
+Part received|कुछ मिला|काही मिळाले
+Late|देर|उशीर
+Send back|लौटाएँ|परत पाठवा
+Bought {n} {a} at {m}|{m} में {n} {a} ख़रीदा|{m} दराने {n} {a} घेतले
+Send back goods from {a}|{a} का माल लौटाएँ|{a} चा माल परत पाठवा
+Damaged|टूटा-फूटा|खराब झालेले
+Poor quality|घटिया क्वालिटी|खराब दर्जा
+Wrong item|ग़लत चीज़|चुकीची वस्तू
+Expired|तारीख निकली|मुदत संपली
+Save return|वापसी सहेजें|परतावा जतन करा
+Return saved. The supplier balance is lower.|वापसी सहेजी गई। सप्लायर का बाकी कम हुआ।|परतावा जतन झाला. पुरवठादाराची बाकी कमी झाली.
+{n} sent back|{n} का लौटाया|{n} चे परत केले
+They owe {n}|उनसे {n} लेना है|त्यांच्याकडून {n} येणे
+{n} is owed on this bill|इस बिल पर {n} बाकी है|या बिलावर {n} बाकी आहे
+TDS held back|काटा गया TDS|कापलेला TDS
+TDS section|TDS की धारा|TDS चे कलम
+Leave at {n} if there is none|कुछ नहीं तो {n} रहने दें|नसल्यास {n} राहू द्या
+For the wedding trial lunch|शादी के ट्रायल लंच के लिए|लग्नाच्या ट्रायल जेवणासाठी
+Answer|जवाब दें|उत्तर द्या
+Asked for {n} {a}, {m} in the main store|{n} {a} माँगा, मुख्य स्टोर में {m}|{n} {a} मागितले, मुख्य स्टोअरमध्ये {m}
+Give|दें|द्या
+Refuse|मना करें|नकार द्या
+Refused|मना किया|नाकारले
+Given|दिया|दिले
+Give stock|स्टॉक दें|स्टॉक द्या
+Stock given|स्टॉक दिया गया|स्टॉक दिला
+Owed|बाकी|बाकी
+New supplier|नया सप्लायर|नवीन पुरवठादार
+Add supplier|सप्लायर जोड़ें|पुरवठादार जोडा
+Move stock|स्टॉक भेजें|स्टॉक हलवा
+Stock moved|स्टॉक भेजा गया|स्टॉक हलवला
+What was used|क्या लगा|काय वापरले
+What was made|क्या बना|काय बनवले
+How much|कितना|किती
+Quantity to add|कितना जोड़ें|किती जोडायचे
+Add and enter another|जोड़ें और अगला भरें|जोडा आणि पुढचे भरा
+Add it as a new item first if it is not here|यहाँ नहीं है तो पहले नई चीज़ जोड़ें|इथे नसल्यास आधी नवीन वस्तू जोडा
+No items here|यहाँ कोई चीज़ नहीं|इथे वस्तू नाहीत
+No orders yet|अभी कोई ऑर्डर नहीं|अजून ऑर्डर नाही
+Order from a supplier, then tick off what arrives.|सप्लायर को ऑर्डर दें, फिर जो आए उसे टिक करें।|पुरवठादाराला ऑर्डर द्या, मग आलेल्या मालावर खूण करा.
+No requests yet|अभी कोई माँग नहीं|अजून मागणी नाही
+The kitchen, bar and housekeeping can ask the main store for what they need.|रसोई, बार और हाउसकीपिंग मुख्य स्टोर से सामान माँग सकते हैं।|स्वयंपाकघर, बार आणि हाउसकीपिंग मुख्य स्टोअरकडे सामान मागू शकतात.
+There is only one store now. Add more in Settings under Lists.|अभी एक ही स्टोर है। सेटिंग्स की सूचियों में और जोड़ें।|सध्या एकच स्टोअर आहे. सेटिंग्जमधील याद्यांमध्ये आणखी जोडा.
+Add a store for the kitchen, bar or housekeeping first, in Settings under Lists.|पहले सेटिंग्स की सूचियों में रसोई, बार या हाउसकीपिंग का स्टोर जोड़ें।|आधी सेटिंग्जमधील याद्यांमध्ये स्वयंपाकघर, बार किंवा हाउसकीपिंगचे स्टोअर जोडा.
+Choose two different stores|दो अलग स्टोर चुनें|दोन वेगळी स्टोअर निवडा
+Only {n} {a} of {b} in {c}|{c} में {b} सिर्फ़ {n} {a} है|{c} मध्ये {b} फक्त {n} {a} आहे
+Only {n} left to receive of {a}|{a} सिर्फ़ {n} आना बाकी है|{a} फक्त {n} यायचे बाकी आहे
+Only {n} {a} of {b} can go back|{b} सिर्फ़ {n} {a} लौट सकता है|{b} फक्त {n} {a} परत जाऊ शकते
+Only {n} table bookings are allowed in one hour|एक घंटे में सिर्फ़ {n} टेबल बुकिंग हो सकती हैं|एका तासात फक्त {n} टेबल बुकिंग घेता येतात
+Choose who needs it|किसे चाहिए, चुनें|कोणाला हवे ते निवडा
+This request is already closed|यह माँग पहले ही बंद है|ही मागणी आधीच बंद आहे
+Enter how much was made|कितना बना, भरें|किती बनवले ते भरा
+Add what was used|क्या लगा, जोड़ें|काय वापरले ते जोडा
+An item cannot be made from itself|कोई चीज़ खुद से नहीं बन सकती|वस्तू स्वतःपासून बनू शकत नाही
+Enter what goes back|क्या लौटाना है, भरें|काय परत जाणार ते भरा
+Used to make|बनाने में लगा|बनवण्यासाठी वापरले
+Made here|यहीं बना|इथे बनवले
+Sent back|लौटाया|परत पाठवले
+Seated|बैठे|बसले
+Manager report|मैनेजर रिपोर्ट|मॅनेजर अहवाल
+In-house guests|ठहरे हुए मेहमान|राहणारे पाहुणे
+Arrivals|आने वाले|येणारे
+Departures|जाने वाले|जाणारे
+To settle before checkout|चेक-आउट से पहले चुकाना है|चेक-आउट आधी भरायचे
+GSTR-{n} summary|GSTR-{n} सारांश|GSTR-{n} सारांश
+{n} reports. Every one can be printed or opened in Excel.|{n} रिपोर्ट। हर एक को प्रिंट कर सकते हैं या Excel में खोल सकते हैं।|{n} अहवाल. प्रत्येक प्रिंट करता येतो किंवा Excel मध्ये उघडता येतो.
+Find a report|रिपोर्ट खोजें|अहवाल शोधा
+Find in this report|इस रिपोर्ट में खोजें|या अहवालात शोधा
+No report matches|कोई रिपोर्ट नहीं मिली|अहवाल सापडला नाही
+Try another word, such as GST, stock or guest.|कोई और शब्द आज़माएँ, जैसे GST, स्टॉक या मेहमान।|दुसरा शब्द वापरून पहा, जसे GST, स्टॉक किंवा पाहुणे.
+Show all|सब दिखाएँ|सर्व दाखवा
+Most used|सबसे ज़्यादा काम की|सर्वाधिक वापरलेले
+Control|निगरानी|नियंत्रण
+All reports|सभी रिपोर्ट|सर्व अहवाल
+{n} rows|{n} लाइनें|{n} ओळी
+{n} row|{n} लाइन|{n} ओळ
+Showing the first {n} rows. Download for Excel to see all {m}.|पहली {n} लाइनें दिख रही हैं। सभी {m} देखने के लिए Excel में डाउनलोड करें।|पहिल्या {n} ओळी दिसत आहेत. सर्व {m} पाहण्यासाठी Excel मध्ये डाउनलोड करा.
+Occupied rooms|भरे कमरे|भरलेल्या खोल्या
+Check-ins|चेक-इन|चेक-इन
+Checkouts|चेक-आउट|चेक-आउट
+Early check-in and late checkout|जल्दी चेक-इन और देर से चेक-आउट|लवकर चेक-इन आणि उशिरा चेक-आउट
+Early check-in|जल्दी चेक-इन|लवकर चेक-इन
+Day use|दिन भर के लिए|दिवसापुरते
+Bookings made|हुई बुकिंग|झालेली बुकिंग
+Bookings on hold|होल्ड पर बुकिंग|होल्डवरील बुकिंग
+Group bookings|ग्रुप बुकिंग|ग्रुप बुकिंग
+Rooms kept off sale|बिक्री से हटाए कमरे|विक्रीतून काढलेल्या खोल्या
+Booking changes|बुकिंग में बदलाव|बुकिंगमधील बदल
+Repairs and work orders|मरम्मत और काम|दुरुस्ती आणि कामे
+By type of guest|मेहमान के प्रकार से|पाहुण्यांच्या प्रकारानुसार
+Companies and travel agents|कंपनियाँ और ट्रैवल एजेंट|कंपन्या आणि ट्रॅव्हल एजंट
+By meal plan|मील प्लान से|मील प्लॅननुसार
+Meals to prepare|कितना खाना बनाना है|किती जेवण बनवायचे
+Guest history|मेहमानों का इतिहास|पाहुण्यांचा इतिहास
+Birthdays|जन्मदिन|वाढदिवस
+Foreign guests|विदेशी मेहमान|परदेशी पाहुणे
+Do-not-host list|न ठहराने की सूची|राहू न देण्याची यादी
+Night sales|रात की बिक्री|रात्रीची विक्री
+Sales summary|बिक्री का सारांश|विक्रीचा सारांश
+All payments|सभी पेमेंट|सर्व पेमेंट
+Advances for guests not arrived|न आए मेहमानों का एडवांस|न आलेल्या पाहुण्यांचे ॲडव्हान्स
+Guest bills and payments|मेहमानों के बिल और पेमेंट|पाहुण्यांची बिले आणि पेमेंट
+Restaurant bills added to rooms|कमरों में जोड़े रेस्टोरेंट बिल|खोल्यांना जोडलेली रेस्टॉरंट बिले
+Charges waiting to be added|जो चार्ज जुड़ने बाकी हैं|जोडायचे बाकी शुल्क
+Discounts given|दी गई छूट|दिलेली सूट
+Stay bills|ठहराव के बिल|मुक्कामाची बिले
+Counter sale bills|काउंटर बिक्री के बिल|काउंटर विक्रीची बिले
+Restaurant bills|रेस्टोरेंट के बिल|रेस्टॉरंटची बिले
+By outlet|आउटलेट से|आउटलेटनुसार
+By menu section|मेनू के हिस्से से|मेनू विभागानुसार
+Cost of dishes sold|बिकी डिश की लागत|विकलेल्या पदार्थांचा खर्च
+By steward|स्टीवर्ड से|स्टुअर्डनुसार
+Busy hours|भीड़ के घंटे|गर्दीचे तास
+Free orders|मुफ़्त ऑर्डर|मोफत ऑर्डर
+Dishes cancelled after sending|भेजने के बाद रद्द डिश|पाठवल्यानंतर रद्द पदार्थ
+Restaurant GST|रेस्टोरेंट GST|रेस्टॉरंट GST
+Restaurant collections|रेस्टोरेंट की वसूली|रेस्टॉरंटची वसुली
+Restaurant closing report|रेस्टोरेंट बंद होने की रिपोर्ट|रेस्टॉरंट बंद करतानाचा अहवाल
+Table reservations|टेबल बुकिंग|टेबल बुकिंग
+Event bookings|कार्यक्रमों की बुकिंग|कार्यक्रमांची बुकिंग
+Event payments|कार्यक्रमों के पेमेंट|कार्यक्रमांची पेमेंट
+Event balances|कार्यक्रमों का बाकी|कार्यक्रमांची बाकी
+Event GST|कार्यक्रमों का GST|कार्यक्रमांचा GST
+Hall use|हॉल का उपयोग|हॉलचा वापर
+Stock balance|स्टॉक बैलेंस|स्टॉक शिल्लक
+Low stock to reorder|कम स्टॉक, फिर मँगाएँ|कमी स्टॉक, पुन्हा मागवा
+Slow and unused items|कम या न चलने वाली चीज़ें|कमी किंवा न वापरलेल्या वस्तू
+Items about to expire|जल्द ख़राब होने वाली चीज़ें|लवकर खराब होणाऱ्या वस्तू
+Stock movement|स्टॉक का आना-जाना|स्टॉकची हालचाल
+Purchase orders|ख़रीद ऑर्डर|खरेदी ऑर्डर
+Purchase bills|ख़रीद के बिल|खरेदीची बिले
+Compare supplier prices|सप्लायरों के रेट की तुलना|पुरवठादारांच्या दरांची तुलना
+GST on purchases|ख़रीद पर GST|खरेदीवरील GST
+Stock requests|स्टॉक की माँगें|स्टॉकच्या मागण्या
+Transfers between stores|स्टोर से स्टोर में|स्टोअरमधील हस्तांतर
+Stock given out|दिया गया स्टॉक|दिलेला स्टॉक
+Wasted stock|बर्बाद स्टॉक|वाया गेलेला स्टॉक
+Items made here|यहाँ बनी चीज़ें|इथे बनवलेल्या वस्तू
+Count corrections|गिनती में सुधार|मोजणीतील दुरुस्ती
+Goods sent back|लौटाया माल|परत केलेला माल
+Cash book|नकद बही|रोख वही
+Bank book|बैंक बही|बँक वही
+UPI and card book|UPI और कार्ड बही|UPI आणि कार्ड वही
+Trial balance|ट्रायल बैलेंस|तेरीज
+Bills on company credit|कंपनी उधार के बिल|कंपनी उधारीची बिले
+Supplier payments|सप्लायरों को पेमेंट|पुरवठादारांना पेमेंट
+TDS register|TDS रजिस्टर|TDS नोंदवही
+Cash shifts|कैश शिफ़्ट|कॅश शिफ्ट
+Usual time|आम समय|नेहमीची वेळ
+Not confirmed yet. Each is released at night audit on its last date.|अभी पक्की नहीं। हर एक अपनी आख़िरी तारीख के नाइट ऑडिट में छूटती है।|अजून पक्की नाहीत. प्रत्येक आपल्या शेवटच्या तारखेच्या नाइट ऑडिटला सुटते.
+Until unblocked|ब्लॉक हटने तक|ब्लॉक काढेपर्यंत
+Guest nights|मेहमान रातें|पाहुणे रात्री
+Turns|उम्र होगी|वय होईल
+Pick coming dates to plan greetings.|बधाई के लिए आने वाली तारीखें चुनें।|शुभेच्छांसाठी पुढच्या तारखा निवडा.
+Pick coming dates to see what is ahead.|आगे क्या है, देखने के लिए आने वाली तारीखें चुनें।|पुढे काय आहे ते पाहण्यासाठी पुढच्या तारखा निवडा.
+What each night audit saved.|हर नाइट ऑडिट में क्या सहेजा गया।|प्रत्येक नाइट ऑडिटने काय जतन केले.
+Advance held|जमा एडवांस|जमा ॲडव्हान्स
+Full price|पूरा रेट|पूर्ण दर
+SAC|SAC|SAC
+Average order|औसत ऑर्डर|सरासरी ऑर्डर
+Average per person|प्रति व्यक्ति औसत|प्रति व्यक्ती सरासरी
+Ingredient cost|सामान की लागत|साहित्याचा खर्च
+Cost %|लागत %|खर्च %
+Left over|बचा|उरले
+Total quantity|कुल मात्रा|एकूण संख्या
+Days left|बचे दिन|उरलेले दिवस
+Next {n} days. Add an expiry date when you record a purchase.|अगले {n} दिन। ख़रीद लिखते समय आख़िरी तारीख भरें।|पुढचे {n} दिवस. खरेदी नोंदवताना मुदतीची तारीख भरा.
+Their bill|उनका बिल|त्यांचे बिल
+Average cost|औसत लागत|सरासरी खर्च
+Transfer|ट्रांसफ़र|हस्तांतर
+Number|नंबर|नंबर
+Actions|काम|कृती
+Need a check|जाँचना है|तपासणे गरजेचे
+Left at|कब गए|कधी गेले
+Guests who arrived and left on the same day.|जो मेहमान उसी दिन आए और गए।|त्याच दिवशी आलेले आणि गेलेले पाहुणे.
+Found by|किसे मिला|कोणाला सापडले
+Given on|कब दिया|कधी दिले
+Kept here|यहीं रखा है|इथेच ठेवले
+Share %|हिस्सा %|वाटा %
+Dinner|रात का खाना|रात्रीचे जेवण
+Lunch|दोपहर का खाना|दुपारचे जेवण
+People whose room rate includes the meal, for the next {n} days.|अगले {n} दिन, जिनके कमरे के रेट में खाना शामिल है।|पुढचे {n} दिवस, ज्यांच्या खोलीच्या दरात जेवण आहे.
+Total free|कुल ख़ाली|एकूण रिकाम्या
+Friendly staff.|मिलनसार स्टाफ़।|मनमिळाऊ कर्मचारी.
+Good breakfast.|अच्छा नाश्ता।|चांगला नाश्ता.
+Wi-Fi was slow in the evening.|शाम को Wi-Fi धीमा था।|संध्याकाळी Wi-Fi हळू होते.
+Question|सवाल|प्रश्न
+Answers|जवाब|उत्तरे
+Average of {n}|{n} में से औसत|{n} पैकी सरासरी
+Bills|बिल|बिले
+CGST|CGST|CGST
+SGST|SGST|SGST
+GSTIN|GSTIN|GSTIN
+Part|हिस्सा|भाग
+Documents|दस्तावेज़|कागदपत्रे
+Bills with GSTIN (B{n}B)|GSTIN वाले बिल (B{n}B)|GSTIN असलेली बिले (B{n}B)
+Bills without GSTIN (B{n}C)|बिना GSTIN के बिल (B{n}C)|GSTIN नसलेली बिले (B{n}C)
+Credit notes with GSTIN|GSTIN वाले क्रेडिट नोट|GSTIN असलेल्या क्रेडिट नोट
+Credit notes without GSTIN|बिना GSTIN के क्रेडिट नोट|GSTIN नसलेल्या क्रेडिट नोट
+A summary to check against. Your accountant files the return.|मिलान के लिए सारांश। रिटर्न आपका अकाउंटेंट भरता है।|तपासण्यासाठी सारांश. रिटर्न तुमचे अकाउंटंट भरतात.
+Value with GST|GST सहित रकम|GST सह रक्कम
+Value before GST|GST से पहले की रकम|GST आधीची रक्कम
+Still open|अभी खुला|अजून चालू
+Set menu A|तय मेनू A|ठरलेला मेनू A
+Reception|रिसेप्शन|रिसेप्शन
+Already ordered|पहले से मँगाया|आधीच मागवले
+Last supplier|पिछला सप्लायर|मागचा पुरवठादार
+Turned sour|खट्टा हो गया|आंबट झाले
+Lobby and corridors|लॉबी और गलियारे|लॉबी आणि कॉरिडॉर
+GST rate|GST दर|GST दर
+Department|विभाग|विभाग
+Used|इस्तेमाल|वापरले
+Total value|कुल रकम|एकूण रक्कम
+Up to the last date you picked. Both sides must be equal.|चुनी हुई आख़िरी तारीख तक। दोनों तरफ़ बराबर होनी चाहिए।|निवडलेल्या शेवटच्या तारखेपर्यंत. दोन्ही बाजू सारख्या हव्यात.
+Up to the last date you picked. The two totals must be equal.|चुनी हुई आख़िरी तारीख तक। दोनों जोड़ बराबर होने चाहिए।|निवडलेल्या शेवटच्या तारखेपर्यंत. दोन्ही बेरजा सारख्या हव्यात.
+TDS|TDS|TDS
+Country|देश|देश
+Name not added|नाम नहीं जोड़ा|नाव जोडलेले नाही
+Everyone in the hotel now, one line each. Open the booking to add names and IDs that are missing.|अभी होटल में ठहरे सभी लोग, हर एक की एक लाइन। छूटे नाम और आईडी जोड़ने के लिए बुकिंग खोलें।|सध्या हॉटेलमधील सर्वजण, प्रत्येकी एक ओळ. राहिलेली नावे आणि ओळखपत्रे जोडण्यासाठी बुकिंग उघडा.
+Booked on|कब बुक हुआ|कधी बुक झाले
+First booking|पहली बुकिंग|पहिले बुकिंग
+Days counted|गिने दिन|मोजलेले दिवस
+Form C must reach the FRRO within {n} hours of arrival.|आने के {n} घंटे के अंदर फ़ॉर्म C FRRO को पहुँचना चाहिए।|आल्यापासून {n} तासांत फॉर्म C FRRO कडे पोहोचला पाहिजे.
+This financial year|यह वित्तीय साल|हे आर्थिक वर्ष
+Food revenue|खाने की कमाई|जेवणाचे उत्पन्न
+Total revenue|कुल कमाई|एकूण उत्पन्न
+Money collected|वसूल पैसा|जमा पैसे
+No-shows|नहीं आए|न आलेले
+Revenue is before GST. Tonight’s room charges are added at night audit.|कमाई GST से पहले की है। आज रात का कमरा चार्ज नाइट ऑडिट में जुड़ता है।|उत्पन्न GST आधीचे आहे. आज रात्रीचे खोली शुल्क नाइट ऑडिटमध्ये जोडले जाते.
+Reference|रेफ़रेंस|संदर्भ
+Received|मिला|मिळाले
+Guests leaving today or tomorrow.|आज या कल जाने वाले मेहमान।|आज किंवा उद्या जाणारे पाहुणे.
+Tonight’s room charge|आज रात का कमरा चार्ज|आज रात्रीचे खोली शुल्क
+Open food order {a}|खुला खाने का ऑर्डर {a}|चालू जेवणाची ऑर्डर {a}
+Series|सीरीज़|मालिका
+Missing numbers|छूटे नंबर|राहिलेले नंबर
+GST needs an unbroken series.|GST के लिए नंबर बिना टूटे होने चाहिए।|GST साठी नंबर सलग हवेत.
+Hour|घंटा|तास
+{n} am|सुबह {n} बजे|सकाळी {n}
+{n} pm|शाम {n} बजे|संध्याकाळी {n}
+Food added to room bills is taxed there and is not in this list.|कमरे के बिल में जुड़े खाने पर टैक्स वहीं लगता है, यहाँ नहीं दिखता।|खोलीच्या बिलात जोडलेल्या जेवणावर कर तिथेच लागतो, तो इथे दिसत नाही.
+Hall charges|हॉल का किराया|हॉलचे भाडे
+Used in this period|इस दौरान इस्तेमाल|या काळात वापर
+Value held|रखे माल की कीमत|ठेवलेल्या मालाची किंमत
+Less than a tenth of the stock was used in this period.|इस दौरान स्टॉक का दसवाँ हिस्सा भी नहीं लगा।|या काळात स्टॉकचा दहावा भागही वापरला नाही.
+Last price|पिछला रेट|मागचा दर
+Last bought|पिछली ख़रीद|मागची खरेदी
+Lowest price paid|सबसे कम दिया रेट|सर्वात कमी दिलेला दर
+Above lowest %|सबसे कम से ज़्यादा %|सर्वात कमीपेक्षा जास्त %
+Request|माँग|मागणी
+Asked|माँगा|मागितले
+Entries|एंट्री|नोंदी
+Return|वापसी|परतावा
+Opening cash|शुरुआती नकद|सुरुवातीची रोख
+Record|रिकॉर्ड|नोंद
+Charge|चार्ज|शुल्क
+Not in the list|सूची में नहीं|यादीत नाही
+Account books changed|हिसाब बदला|हिशोब बदलला
+Move its stock out first. The main store always stays.|पहले इसका स्टॉक दूसरी जगह भेजें। मुख्य स्टोर हमेशा रहता है।|आधी यातील स्टॉक हलवा. मुख्य स्टोअर नेहमी राहते.
+Move its tables to another outlet first|पहले इसके टेबल दूसरे आउटलेट में डालें|आधी याचे टेबल दुसऱ्या आउटलेटमध्ये हलवा
+{n} ml|{n} मि.ली.|{n} मि.ली.
+{n} g|{n} ग्राम|{n} ग्रॅम
+{n} box|{n} डिब्बे|{n} डबे
+{n} bottle|{n} बोतल|{n} बाटल्या
+{n} pack|{n} पैकेट|{n} पाकिटे
+My language and theme|मेरी भाषा और रंग|माझी भाषा आणि रंग
+Language and display|भाषा और रूप|भाषा आणि रूप
+Changes every screen on this computer. Bills and messages to guests stay in English.|इस कंप्यूटर की हर स्क्रीन बदलती है। बिल और मेहमानों के संदेश अंग्रेज़ी में ही रहते हैं।|या संगणकावरील प्रत्येक स्क्रीन बदलते. बिले आणि पाहुण्यांचे संदेश इंग्रजीतच राहतात.
+Colours|रंग|रंग
+Light|हल्का|उजळ
+Dark|गहरा|गडद
+Keep a booked table for (minutes)|बुक की हुई टेबल कितने मिनट रखें|बुक केलेले टेबल किती मिनिटे ठेवायचे
+The same table cannot be booked again within this time.|इतने समय में वही टेबल दोबारा बुक नहीं हो सकती।|या वेळेत तेच टेबल पुन्हा बुक होऊ शकत नाही.
+Housekeeping ticks these off when a guest leaves.|मेहमान के जाने पर सफाई कर्मचारी इन पर निशान लगाते हैं।|पाहुणे गेल्यावर सफाई कर्मचारी यांवर खूण करतात.
+What to clean after checkout|चेकआउट के बाद क्या साफ करना है|चेकआउटनंतर काय साफ करायचे
+What to clean each day|रोज़ क्या साफ करना है|रोज काय साफ करायचे
+For rooms where the guest is staying on.|जिन कमरों में मेहमान रुके हुए हैं।|ज्या खोल्यांमध्ये पाहुणे राहत आहेत.
+Change bedsheets|चादरें बदलें|चादरी बदला
+Clean bathroom|बाथरूम साफ करें|बाथरूम साफ करा
+Fresh towels|नए तौलिए|स्वच्छ टॉवेल
+Refill soap and shampoo|साबुन और शैम्पू भरें|साबण आणि शॅम्पू भरा
+Sweep and mop|झाड़ू-पोंछा करें|झाडू-पोछा करा
+Empty dustbins|कूड़ेदान खाली करें|कचराकुंड्या रिकाम्या करा
+Refill drinking water|पीने का पानी भरें|पिण्याचे पाणी भरा
+Check minibar|मिनीबार देखें|मिनीबार तपासा
+Check for left items|छूटा सामान देखें|राहिलेले सामान तपासा
+Make the bed|बिस्तर लगाएँ|बिछाना आवरा
+Units for items|सामान की इकाइयाँ|वस्तूंची एकके
+Ask for items|सामान माँगें|वस्तू मागा
+{n} {e} in store|स्टोर में {n} {e}|स्टोअरमध्ये {n} {e}
+None in store|स्टोर में नहीं है|स्टोअरमध्ये नाही
+Choose a date|तारीख चुनें|तारीख निवडा
+Choose a time|समय चुनें|वेळ निवडा
+All types|सभी प्रकार|सर्व प्रकार
+Off sale|बिक्री बंद|विक्री बंद
+Off sale until {x}|{x} तक बिक्री बंद|{x} पर्यंत विक्री बंद
+{n} things to do|{n} काम बाकी|{n} कामे बाकी
+Guest reported a smell in the bathroom|मेहमान ने बाथरूम में बदबू बताई|पाहुण्यांनी बाथरूममध्ये वास येत असल्याचे सांगितले
+Full clean, {n} things|पूरी सफाई, {n} काम|पूर्ण सफाई, {n} कामे
+Daily clean, {n} things|रोज़ की सफाई, {n} काम|रोजची सफाई, {n} कामे
+Full clean|पूरी सफाई|पूर्ण सफाई
+Daily clean|रोज़ की सफाई|रोजची सफाई
+Clear all|सब हटाएँ|सर्व काढा
+Items we need|हमें चाहिए|आम्हाला हवे
+Items we need {n}|हमें चाहिए {n}|आम्हाला हवे {n}
+What to clean|क्या साफ करना है|काय साफ करायचे
+What to clean in room {n}|कमरा {n} में क्या साफ करना है|खोली {n} मध्ये काय साफ करायचे
+Send to housekeeping|सफाई विभाग को भेजें|सफाई विभागाला पाठवा
+Room {n}: sent to housekeeping|कमरा {n}: सफाई विभाग को भेजा|खोली {n}: सफाई विभागाला पाठवले
+Instructions|निर्देश|सूचना
+Such as: tea stain on the carpet near the window|जैसे: खिड़की के पास कालीन पर चाय का दाग|जसे: खिडकीजवळ गालिच्यावर चहाचा डाग
+Asked for|माँगा गया|मागितलेले
+Nothing asked for yet|अभी कुछ नहीं माँगा|अजून काही मागितले नाही
+Ask for anything you need, even if it is not in the item list.|जो चाहिए माँगें, भले ही वह सूची में न हो।|जे हवे ते मागा, यादीत नसले तरी.
+Dishes|व्यंजन|पदार्थ
+Mark a dish finished and nobody can order it today. It comes back after night audit.|व्यंजन खत्म बताएँ तो आज कोई उसे ऑर्डर नहीं कर सकेगा। नाइट ऑडिट के बाद वह वापस आ जाता है।|पदार्थ संपला म्हणून नोंदवा, मग आज कोणी तो मागवू शकणार नाही. नाइट ऑडिटनंतर तो परत येतो.
+Mark finished|खत्म बताएँ|संपला म्हणा
+Available again|फिर से उपलब्ध|पुन्हा उपलब्ध
+{a} is finished for today|{a} आज खत्म है|{a} आज संपले
+{a} is back on the menu|{a} फिर से मेन्यू में है|{a} पुन्हा मेनूत आहे
+In the {a}|{a} में|{a} मध्ये
+Your store|आपका स्टोर|तुमचे स्टोअर
+Nothing here yet|अभी यहाँ कुछ नहीं|अजून येथे काही नाही
+{n} stock request waiting|सामान की {n} माँग बाकी|वस्तूंची {n} मागणी बाकी
+{n} stock requests waiting|सामान की {n} माँगें बाकी|वस्तूंच्या {n} मागण्या बाकी
+Cleaning|सफाई|सफाई
+Use this for repairs or painting. Nobody can be booked or checked in while it is off sale.|मरम्मत या पेंटिंग के लिए। बिक्री बंद रहने तक न बुकिंग होगी, न चेक-इन।|दुरुस्ती किंवा रंगकामासाठी. विक्री बंद असताना बुकिंग किंवा चेक-इन होणार नाही.
+Change what to clean|सफाई के काम बदलें|सफाईची कामे बदला
+Take off sale|बिक्री बंद करें|विक्री बंद करा
+Take room {n} off sale|कमरा {n} की बिक्री बंद करें|खोली {n} ची विक्री बंद करा
+Put back on sale|फिर बिक्री शुरू करें|पुन्हा विक्री सुरू करा
+Put back on sale from {x}|{x} की रोक हटाएँ|{x} पासूनची बंदी काढा
+Back on sale for those dates|उन तारीखों पर बिक्री फिर शुरू|त्या तारखांना विक्री पुन्हा सुरू
+Room {n} is off sale|कमरा {n} की बिक्री बंद है|खोली {n} ची विक्री बंद आहे
+Room {n} is back on sale after cleaning|सफाई के बाद कमरा {n} फिर बिक्री पर|सफाईनंतर खोली {n} पुन्हा विक्रीसाठी
+{n} booking in this room will move|इस कमरे की {n} बुकिंग बदलेगी|या खोलीतील {n} बुकिंग हलवले जाईल
+{n} bookings in this room will move|इस कमरे की {n} बुकिंग बदलेंगी|या खोलीतील {n} बुकिंग हलवली जातील
+For some dates|कुछ तारीखों के लिए|काही तारखांसाठी
+Until I put it back|जब तक मैं शुरू न करूँ|मी सुरू करेपर्यंत
+Repair|मरम्मत|दुरुस्ती
+Deep cleaning|गहरी सफाई|सखोल सफाई
+Pest control|कीट नियंत्रण|कीटक नियंत्रण
+Owner’s use|मालिक के उपयोग के लिए|मालकाच्या वापरासाठी
+Move bookings and take off sale|बुकिंग बदलें और बिक्री बंद करें|बुकिंग हलवा आणि विक्री बंद करा
+No free room|कोई कमरा खाली नहीं|खोली रिकामी नाही
+Bookings with no free room stay on the Calendar under “No room yet”, so you can place them.|जिन बुकिंग के लिए कमरा खाली नहीं है, वे कैलेंडर में “अभी कमरा नहीं” में रहती हैं, ताकि आप उन्हें कमरा दे सकें।|ज्या बुकिंगसाठी खोली रिकामी नाही, त्या कॅलेंडरमध्ये “अजून खोली नाही” येथे राहतात, म्हणजे तुम्ही त्यांना खोली देऊ शकता.
+A guest is staying in this room. Move them to another room first.|इस कमरे में मेहमान रुके हैं। पहले उन्हें दूसरे कमरे में भेजें।|या खोलीत पाहुणे राहत आहेत. आधी त्यांना दुसऱ्या खोलीत हलवा.
+{a} is staying in this room until {x}. Move them to another room first, or start later.|{a} इस कमरे में {x} तक रुके हैं। पहले उन्हें दूसरे कमरे में भेजें, या बाद की तारीख चुनें।|{a} या खोलीत {x} पर्यंत राहत आहेत. आधी त्यांना दुसऱ्या खोलीत हलवा, किंवा नंतरची तारीख निवडा.
+Room {n} is kept off sale from {x} to {y}. {a}|कमरा {n} की बिक्री {x} से {y} तक बंद है। {a}|खोली {n} ची विक्री {x} ते {y} बंद आहे. {a}
+Room {n} is taken from {x} to {y} ({a})|कमरा {n} {x} से {y} तक भरा है ({a})|खोली {n} {x} ते {y} भरलेली आहे ({a})
+All {a} rooms are booked on {x}|{x} को सभी {a} कमरे बुक हैं|{x} रोजी सर्व {a} खोल्या बुक आहेत
+{a} is overbooked on {x}|{x} को {a} में कमरों से ज़्यादा बुकिंग है|{x} रोजी {a} मध्ये खोल्यांपेक्षा जास्त बुकिंग आहे
+There are more bookings than rooms. Move a booking to another room type.|कमरों से ज़्यादा बुकिंग हैं। एक बुकिंग दूसरे प्रकार के कमरे में ले जाएँ।|खोल्यांपेक्षा बुकिंग जास्त आहेत. एक बुकिंग दुसऱ्या प्रकारच्या खोलीत हलवा.
+{a} arrives today and has no room yet|{a} आज आ रहे हैं और अभी कमरा नहीं है|{a} आज येणार आहेत आणि अजून खोली नाही
+Booking {a}. Choose a room before they come.|बुकिंग {a}। उनके आने से पहले कमरा चुनें।|बुकिंग {a}. ते येण्यापूर्वी खोली निवडा.
+Find a room, guest or phone|कमरा, मेहमान या फ़ोन खोजें|खोली, पाहुणे किंवा फोन शोधा
+No room matches|कोई कमरा नहीं मिला|कोणतीही खोली सापडली नाही
+Show all rooms|सभी कमरे दिखाएँ|सर्व खोल्या दाखवा
+Arriving: {a}|आ रहे हैं: {a}|येणार: {a}
+No instructions yet.|अभी कोई निर्देश नहीं।|अजून सूचना नाहीत.
+Request sent to the store|माँग स्टोर को भेजी|मागणी स्टोअरला पाठवली
+All given|सब दे दिया|सर्व दिले
+Send 1 item|1 सामान की माँग भेजें|1 वस्तूची मागणी पाठवा
+Send {n} items|{n} सामान की माँग भेजें|{n} वस्तूंची मागणी पाठवा
+Add new item|नया सामान जोड़ें|नवीन वस्तू जोडा
+Find an item, or type a new one|सामान खोजें, या नया लिखें|वस्तू शोधा, किंवा नवीन लिहा
+It is not in the item list. The store will add it and buy it.|यह सूची में नहीं है। स्टोर इसे जोड़कर खरीदेगा।|हे यादीत नाही. स्टोअर ते जोडून खरेदी करेल.
+Such as: needed by evening|जैसे: शाम तक चाहिए|जसे: संध्याकाळपर्यंत हवे
+Has a new item. The store will add it.|इसमें नया सामान है। स्टोर इसे जोड़ेगा।|यात नवीन वस्तू आहे. स्टोअर ती जोडेल.
+Has a new item|नया सामान है|नवीन वस्तू आहे
+Part given|कुछ दिया|काही दिले
+Someone asked for an item that is not in the list yet. Add it first, then give or order it.|किसी ने ऐसा सामान माँगा है जो सूची में नहीं है। पहले उसे जोड़ें, फिर दें या मँगाएँ।|कोणीतरी यादीत नसलेली वस्तू मागितली आहे. आधी ती जोडा, मग द्या किंवा मागवा.
+Add to item list|सूची में जोड़ें|यादीत जोडा
+Add to the item list|सामान की सूची में जोड़ें|वस्तूंच्या यादीत जोडा
+Order what is short|जो कम है वह मँगाएँ|जे कमी आहे ते मागवा
+Keep the request open for the rest|बाकी के लिए माँग खुली रखें|उरलेल्यासाठी मागणी उघडी ठेवा
+Asked for {n} {e}, {m} in the main store|{n} {e} माँगा, मुख्य स्टोर में {m}|{n} {e} मागितले, मुख्य स्टोअरमध्ये {m}
+Asked for {n} {e}|{n} {e} माँगा|{n} {e} मागितले
+{a} is already in the item list|{a} पहले से सूची में है|{a} आधीच यादीत आहे
+Any free table|कोई भी खाली टेबल|कोणतेही रिकामे टेबल
+no table yet|अभी टेबल नहीं|अजून टेबल नाही
+{a} is already booked at {b} for {c}. Choose another table or time.|{a} {b} बजे {c} के लिए पहले से बुक है। दूसरी टेबल या समय चुनें।|{a} {b} वाजता {c} यांच्यासाठी आधीच बुक आहे. दुसरे टेबल किंवा वेळ निवडा.
+Table {a} is reserved for {b}|टेबल {a} {b} के लिए बुक हुई|टेबल {a} {b} यांच्यासाठी राखले
+No table for {n} is free at {a}. Try another time.|{a} बजे {n} लोगों के लिए कोई टेबल खाली नहीं है। दूसरा समय चुनें।|{a} वाजता {n} जणांसाठी टेबल रिकामे नाही. दुसरी वेळ निवडा.
+{a} has {n} seats only|{a} में सिर्फ़ {n} सीटें हैं|{a} मध्ये फक्त {n} जागा आहेत
+That time has already passed|वह समय बीत चुका है|ती वेळ होऊन गेली आहे
+Enter how many people are coming|कितने लोग आ रहे हैं, लिखें|किती जण येणार ते लिहा
+Morning or evening|सुबह या शाम|सकाळ किंवा संध्याकाळ
+Minute|मिनट|मिनिट
+Clear|हटाएँ|काढा
+Tomorrow|कल|उद्या
+January|जनवरी|जानेवारी
+February|फ़रवरी|फेब्रुवारी
+March|मार्च|मार्च
+April|अप्रैल|एप्रिल
+May|मई|मे
+June|जून|जून
+July|जुलाई|जुलै
+August|अगस्त|ऑगस्ट
+September|सितंबर|सप्टेंबर
+October|अक्टूबर|ऑक्टोबर
+November|नवंबर|नोव्हेंबर
+December|दिसंबर|डिसेंबर
+Month|महीना|महिना
+Year|साल|वर्ष
+Search the list|सूची में खोजें|यादीत शोधा
+Clear search|खोज हटाएँ|शोध काढा
+Nothing matches|कुछ नहीं मिला|काही सापडले नाही
+Options|विकल्प|पर्याय
+Suggestions|सुझाव|सूचना
+Good morning|सुप्रभात|सुप्रभात
+Good afternoon|नमस्ते|नमस्कार
+Good evening|शुभ संध्या|शुभ संध्याकाळ
+Who is signing in?|कौन साइन इन कर रहा है?|कोण साइन इन करत आहे?
+PIN for {a}|{a} का पिन|{a} यांचा पिन
+Too many wrong tries. Wait {n} seconds.|बहुत बार गलत पिन डाला। {n} सेकंड रुकें।|खूप वेळा चुकीचा पिन टाकला. {n} सेकंद थांबा.
+Demo hotel: the PIN is {n}.|डेमो होटल: पिन {n} है।|डेमो हॉटेल: पिन {n} आहे.
+New here? Ask the owner or manager to add you under Settings, Staff.|नए हैं? मालिक या मैनेजर से सेटिंग्स, स्टाफ़ में जोड़ने को कहें।|नवीन आहात? मालक किंवा व्यवस्थापकाला सेटिंग्ज, कर्मचारी येथे जोडायला सांगा.
+Delete last digit|आखिरी अंक मिटाएँ|शेवटचा अंक पुसा
+Put room {n} back on sale and send it for cleaning|कमरा {n} फिर बिक्री पर रखें और सफाई के लिए भेजें|खोली {n} पुन्हा विक्रीसाठी ठेवा आणि सफाईला पाठवा
+The room turns blue.|कमरा नीला हो जाता है।|खोली निळी होते.
+Tap Check in again to finish. The room turns blue.|पूरा करने के लिए फिर चेक-इन पर टैप करें। कमरा नीला हो जाता है।|पूर्ण करण्यासाठी पुन्हा चेक-इन वर टॅप करा. खोली निळी होते.
+Tap Check in, then enter the ID number.|चेक-इन पर टैप करें, फिर पहचान पत्र का नंबर लिखें।|चेक-इन वर टॅप करा, मग ओळखपत्राचा क्रमांक लिहा.
+The guest fills in ID details before arriving.|मेहमान आने से पहले पहचान पत्र की जानकारी भरते हैं।|पाहुणे येण्यापूर्वी ओळखपत्राची माहिती भरतात.
+The language could not be loaded. Check the connection and try again.|भाषा लोड नहीं हो सकी। इंटरनेट देखें और फिर कोशिश करें।|भाषा लोड होऊ शकली नाही. इंटरनेट तपासा आणि पुन्हा प्रयत्न करा.
+Ask for “{a}” as a new item|“{a}” नए सामान के रूप में माँगें|“{a}” नवीन वस्तू म्हणून मागा
+
+# Meal plans, editing bookings, item requests, buying stock and notifications
+Rooms and cleaning|कमरे और सफ़ाई|खोल्या आणि सफाई
+Restaurant and kitchen|रेस्टोरेंट और किचन|रेस्टॉरंट आणि किचन
+Events and enquiries|कार्यक्रम और पूछताछ|कार्यक्रम आणि चौकशी
+Settings and prices|सेटिंग और कीमतें|सेटिंग आणि दर
+Booking changed|बुकिंग बदली गई|बुकिंग बदलले
+Meal plan changed|मील प्लान बदला गया|जेवणाचा प्लॅन बदलला
+Dish finished for today|डिश आज के लिए खत्म|पदार्थ आजसाठी संपला
+Dish back on the menu|डिश फिर से मेनू में|पदार्थ पुन्हा मेनूमध्ये
+Dish added|डिश जोड़ी गई|पदार्थ जोडला
+Dish changed|डिश बदली गई|पदार्थ बदलला
+Purchase order made|खरीद ऑर्डर बनाया गया|खरेदी ऑर्डर केली
+Purchase order closed|खरीद ऑर्डर बंद किया गया|खरेदी ऑर्डर बंद केली
+Item added|सामान जोड़ा गया|वस्तू जोडली
+Item changed|सामान बदला गया|वस्तू बदलली
+Stock transferred|स्टॉक दूसरे स्टोर में भेजा गया|स्टॉक दुसऱ्या स्टोअरमध्ये पाठवला
+Stock made|स्टॉक बनाया गया|स्टॉक तयार केला
+Opening balances changed|शुरुआती बैलेंस बदले गए|सुरुवातीची शिल्लक बदलली
+Check the meal plan prices|मील प्लान की कीमतें जाँचें|जेवणाच्या प्लॅनचे दर तपासा
+Enter at least one adult|कम से कम एक वयस्क लिखें|किमान एक प्रौढ व्यक्ती लिहा
+Choose who uses this item|चुनें कि यह सामान कौन इस्तेमाल करता है|ही वस्तू कोण वापरते ते निवडा
+Check the reorder level and the cost|दोबारा मँगाने का स्तर और कीमत जाँचें|पुन्हा मागवण्याची पातळी आणि किंमत तपासा
+Check the cost and GST of each item|हर सामान की कीमत और GST जाँचें|प्रत्येक वस्तूची किंमत आणि GST तपासा
+Choose two stores|दो स्टोर चुनें|दोन स्टोअर निवडा
+Check the advance|एडवांस की रकम जाँचें|आगाऊ रक्कम तपासा
+New online booking|नई ऑनलाइन बुकिंग|नवीन ऑनलाइन बुकिंग
+Only bookings whose guest has not arrived can be edited|सिर्फ़ वही बुकिंग बदली जा सकती है जिसका मेहमान अभी नहीं आया|ज्यांचे पाहुणे अजून आले नाहीत तीच बुकिंग बदलता येतात
+Check the rate|रेट जाँचें|दर तपासा
+Part of this booking is billed to the company, so the company cannot change|इस बुकिंग का कुछ हिस्सा कंपनी के बिल में है, इसलिए कंपनी नहीं बदल सकते|या बुकिंगचा काही भाग कंपनीच्या बिलात आहे, म्हणून कंपनी बदलता येत नाही
+This booking is already closed|यह बुकिंग पहले ही बंद है|हे बुकिंग आधीच बंद आहे
+The guest has checked out|मेहमान चेक-आउट कर चुके हैं|पाहुण्यांनी चेक-आउट केले आहे
+Room {n} is ready|कमरा {n} तैयार है|खोली {n} तयार आहे
+Room {n} needs cleaning|कमरा {n} की सफ़ाई करनी है|खोली {n} साफ करायची आहे
+Room {n} is being cleaned|कमरा {n} की सफ़ाई हो रही है|खोली {n} ची सफाई सुरू आहे
+Room {n} is cleaned and needs a check|कमरा {n} साफ़ हो गया, जाँच बाकी है|खोली {n} साफ झाली, तपासणी बाकी आहे
+Room {n} is asking for something|कमरा {n} से कुछ माँगा गया है|खोली {n} मधून काही मागितले आहे
+The guest moved to room {n}|मेहमान कमरा {n} में चले गए|पाहुणे खोली {n} मध्ये गेले
+New order from a guest|मेहमान का नया ऑर्डर|पाहुण्यांची नवीन ऑर्डर
+Room {n}. Check it and send it to the kitchen.|कमरा {n}। जाँचकर किचन में भेजें।|खोली {n}. तपासून किचनला पाठवा.
+New order for the kitchen|किचन के लिए नया ऑर्डर|किचनसाठी नवीन ऑर्डर
+Enter the name of the dish|डिश का नाम लिखें|पदार्थाचे नाव लिहा
+Enter the menu section, such as Starters|मेनू का हिस्सा लिखें, जैसे स्टार्टर|मेनूचा विभाग लिहा, जसे स्टार्टर
+Enter a price above zero|शून्य से ज़्यादा कीमत लिखें|शून्यापेक्षा जास्त किंमत लिहा
+Keep at least one meal plan on offer|कम से कम एक मील प्लान चालू रखें|किमान एक जेवणाचा प्लॅन सुरू ठेवा
+Meal plan saved|मील प्लान सेव हो गया|जेवणाचा प्लॅन सेव्ह झाला
+Only the store can answer a request|माँग का जवाब सिर्फ़ स्टोर दे सकता है|मागणीला फक्त स्टोअरच उत्तर देऊ शकते
+Check the quantities|मात्रा जाँचें|प्रमाण तपासा
+Stock request closed|सामान की माँग बंद की गई|वस्तूंची मागणी बंद केली
+Stock request taken back|सामान की माँग वापस ली गई|वस्तूंची मागणी मागे घेतली
+Repair started|मरम्मत शुरू हुई|दुरुस्ती सुरू झाली
+Guest request finished|मेहमान का काम पूरा हुआ|पाहुण्यांचे काम पूर्ण झाले
+Enquiry changed|पूछताछ बदली गई|चौकशी बदलली
+Keep at least one team that uses stock|स्टॉक इस्तेमाल करने वाली कम से कम एक टीम रखें|स्टॉक वापरणारी किमान एक टीम ठेवा
+Hotel setup changed|होटल की सेटिंग बदली गई|हॉटेलची सेटिंग बदलली
+Removed from the hotel setup|होटल की सेटिंग से हटाया गया|हॉटेलच्या सेटिंगमधून काढले
+A request for this store is waiting. Answer it first.|इस स्टोर की एक माँग बाकी है। पहले उसका जवाब दें।|या स्टोअरची एक मागणी बाकी आहे. आधी तिला उत्तर द्या.
+Some bookings use this plan. You can stop offering it instead.|कुछ बुकिंग में यह प्लान है। आप इसे देना बंद कर सकते हैं।|काही बुकिंगमध्ये हा प्लॅन आहे. तुम्ही तो देणे बंद करू शकता.
+{n} guests are named in this room. Remove one first.|इस कमरे में {n} मेहमानों के नाम हैं। पहले एक हटाएँ।|या खोलीत {n} पाहुण्यांची नावे आहेत. आधी एक काढा.
+{a}: {n} {b} left|{a}: {n} {b} बचा है|{a}: {n} {b} शिल्लक
+{a} is not set up for {b}. Change who uses it first.|{a} अभी {b} के लिए नहीं है। पहले बदलें कि इसे कौन इस्तेमाल करता है।|{a} अजून {b} साठी नाही. आधी ते कोण वापरते ते बदला.
+{a}, {x} to {y}, {b}|{a}, {x} से {y}, {b}|{a}, {x} ते {y}, {b}
+{a} is closed for sale on {x}|{x} को {a} की बिक्री बंद है|{x} रोजी {a} ची विक्री बंद आहे
+{a}: food is ready|{a}: खाना तैयार है|{a}: जेवण तयार आहे
+{a}: take the bill|{a}: बिल ले जाएँ|{a}: बिल न्या
+Everything is served. {n} to collect.|सब परोस दिया गया है। {n} लेने हैं।|सर्व वाढले आहे. {n} घ्यायचे आहेत.
+{a} is already on the menu|{a} पहले से मेनू में है|{a} आधीच मेनूमध्ये आहे
+{a} is already a meal plan|{a} नाम का मील प्लान पहले से है|{a} नावाचा प्लॅन आधीच आहे
+{a}: {n} an adult, {m} a child|{a}: वयस्क {n}, बच्चा {m}|{a}: प्रौढ {n}, मूल {m}
+You cannot ask for items for {a}|आप {a} के लिए सामान नहीं माँग सकते|तुम्ही {a} साठी वस्तू मागू शकत नाही
+Enter how much {a} you need|लिखें कि {a} कितना चाहिए|{a} किती हवे ते लिहा
+{a} is only for {b}. Ask the store to add it for {c}.|{a} सिर्फ़ {b} के लिए है। स्टोर से कहें कि इसे {c} के लिए भी जोड़ें।|{a} फक्त {b} साठी आहे. स्टोअरला ते {c} साठीही जोडायला सांगा.
+{a} needs items|{a} को सामान चाहिए|{a} ला वस्तू हव्या आहेत
+{a} is {b}, now also for {c}|{a} यानी {b}, अब {c} के लिए भी|{a} म्हणजे {b}, आता {c} साठीही
+Only {n} of {a} was asked for|{a} सिर्फ़ {n} माँगा गया था|{a} फक्त {n} मागितले होते
+Part of {a} is given|{a} का कुछ सामान दिया गया|{a} मधील काही वस्तू दिल्या
+{a} is given|{a} का सामान दिया गया|{a} मधील वस्तू दिल्या
+The rest of {a} will not come|{a} का बाकी सामान नहीं आएगा|{a} मधील उरलेल्या वस्तू येणार नाहीत
+{a} was refused|{a} मना कर दिया गया|{a} नाकारले
+You cannot change requests from {a}|आप {a} की माँग नहीं बदल सकते|तुम्ही {a} ची मागणी बदलू शकत नाही
+{a} is no longer needed|{a} की अब ज़रूरत नहीं|{a} ची आता गरज नाही
+{n} stock items still belong to {a}. Change them first.|{n} सामान अभी भी {a} के हैं। पहले उन्हें बदलें।|{n} वस्तू अजून {a} च्या आहेत. आधी त्या बदला.
+{a} has a request waiting. Answer it first.|{a} की एक माँग बाकी है। पहले उसका जवाब दें।|{a} ची एक मागणी बाकी आहे. आधी तिला उत्तर द्या.
+{a} already belongs to {b}|{a} पहले से {b} का है|{a} आधीच {b} चे आहे
+{a} gave {n} of 5|{a} ने 5 में से {n} दिए|{a} यांनी 5 पैकी {n} दिले
+Taken back|वापस लिया गया|मागे घेतले
+Request taken back|माँग वापस ली गई|मागणी मागे घेतली
+{n} of {m} {a} given|{m} में से {n} {a} दिए|{m} पैकी {n} {a} दिले
+For {a}|{a} के लिए|{a} साठी
+Quantity of {a}|{a} की मात्रा|{a} चे प्रमाण
+You have {n} {a}|आपके पास {n} {a} है|तुमच्याकडे {n} {a} आहे
+The store says: {a}|स्टोर का संदेश: {a}|स्टोअरचा संदेश: {a}
+Who needs it?|किसे चाहिए?|कोणाला हवे आहे?
+No items are set up for this team yet. Type a name to ask for one.|इस टीम के लिए अभी कोई सामान नहीं है। माँगने के लिए नाम लिखें।|या टीमसाठी अजून वस्तू नाहीत. मागण्यासाठी नाव लिहा.
+It is not in your item list. The store will add it.|यह आपकी सूची में नहीं है। स्टोर इसे जोड़ देगा।|हे तुमच्या यादीत नाही. स्टोअर ते जोडेल.
+Not needed now|अब ज़रूरत नहीं|आता गरज नाही
+What the store gives you shows up here.|स्टोर जो देगा वह यहाँ दिखेगा।|स्टोअर जे देईल ते येथे दिसेल.
+Someone asked for an item that is not in the list yet. Add it first, or pick it if you keep it under another name.|किसी ने ऐसा सामान माँगा है जो सूची में नहीं है। पहले उसे जोड़ें, या वह दूसरे नाम से है तो उसे चुनें।|कोणीतरी यादीत नसलेली वस्तू मागितली आहे. आधी ती जोडा, किंवा ती दुसऱ्या नावाने असेल तर निवडा.
+In your store|आपके स्टोर में|तुमच्या स्टोअरमध्ये
+Booking updated|बुकिंग अपडेट हो गई|बुकिंग अपडेट झाले
+{n} already paid|{n} पहले ही दिए जा चुके हैं|{n} आधीच दिले आहेत
+This booking is part of a group. The other {n} rooms will not change.|यह बुकिंग एक ग्रुप का हिस्सा है। बाकी {n} कमरे नहीं बदलेंगे।|हे बुकिंग ग्रुपचा भाग आहे. इतर {n} खोल्या बदलणार नाहीत.
+This booking is part of a group. The other {n} room will not change.|यह बुकिंग एक ग्रुप का हिस्सा है। बाकी {n} कमरा नहीं बदलेगा।|हे बुकिंग ग्रुपचा भाग आहे. इतर {n} खोली बदलणार नाही.
+{a} rooms are for up to {n} adults. Plan an extra bed or a second room.|{a} कमरे ज़्यादा से ज़्यादा {n} वयस्कों के लिए हैं। अतिरिक्त बेड या दूसरा कमरा रखें।|{a} खोल्या जास्तीत जास्त {n} प्रौढांसाठी आहेत. जादा बेड किंवा दुसरी खोली ठेवा.
+Usual price for these dates: {n}.|इन तारीखों की सामान्य कीमत: {n}।|या तारखांची नेहमीची किंमत: {n}.
+{n} contract discount applied to the usual price|सामान्य कीमत पर {n} कॉन्ट्रैक्ट छूट लगी है|नेहमीच्या किमतीवर {n} करार सवलत लागू
+This guest has already arrived. Open the booking to change the stay.|यह मेहमान आ चुके हैं। बदलाव के लिए बुकिंग खोलें।|हे पाहुणे आले आहेत. बदल करण्यासाठी बुकिंग उघडा.
+This booking was made at a room rate that already includes the meals.|इस बुकिंग के कमरे के रेट में खाना पहले से शामिल है।|या बुकिंगच्या खोलीच्या दरात जेवण आधीच धरले आहे.
+Give to someone else|किसी और को दें|दुसऱ्याला द्या
+Meals, each adult a night|खाना, हर वयस्क प्रति रात|जेवण, प्रत्येक प्रौढ प्रति रात्र
+Meals, each child a night|खाना, हर बच्चा प्रति रात|जेवण, प्रत्येक मूल प्रति रात्र
+Upcoming|आने वाली|येणारी
+Staying now|अभी ठहरे हैं|सध्या राहत आहेत
+Leaving today|आज जा रहे हैं|आज जाणार
+Show bookings|बुकिंग दिखाएँ|बुकिंग दाखवा
+Nothing recorded|कुछ दर्ज नहीं|काही नोंद नाही
+Not sold|नहीं बिका|विकली नाही
+Collected on {x}|{x} को मिली रकम|{x} रोजी जमा
+Other income on {x}|{x} की दूसरी कमाई|{x} चे इतर उत्पन्न
+Rooms sold on {x}|{x} को बिके कमरे|{x} रोजी विकलेल्या खोल्या
+Every room on {x}|{x} को हर कमरा|{x} रोजी प्रत्येक खोली
+{n} shared over all {m} rooms is {k} each, before GST.|{n} को सभी {m} कमरों में बाँटने पर हर कमरे का {k}, GST से पहले।|{n} सर्व {m} खोल्यांत वाटल्यास प्रत्येकी {k}, GST आधी.
+Before GST.|GST से पहले।|GST आधी.
+No rooms were sold|कोई कमरा नहीं बिका|एकही खोली विकली नाही
+Menu item saved|मेनू आइटम सेव हो गया|मेनू आयटम सेव्ह झाला
+No dishes yet|अभी कोई डिश नहीं|अजून पदार्थ नाहीत
+Not sent to kitchen|किचन में नहीं भेजा|किचनला पाठवले नाही
+Being cooked|बन रहा है|तयार होत आहे
+Take bill|बिल दें|बिल द्या
+Show|दिखाएँ|दाखवा
+Tables and orders|टेबल और ऑर्डर|टेबल आणि ऑर्डर
+All tables|सभी टेबल|सर्व टेबल
+Being served|परोसा जा रहा है|वाढले जात आहे
+Reserved|रिज़र्व|राखीव
+Everything is served. Add it to the room bill.|सब परोस दिया गया है। इसे कमरे के बिल में जोड़ें।|सर्व वाढले आहे. ते खोलीच्या बिलात जोडा.
+Everything is served. Take the bill to the guest.|सब परोस दिया गया है। मेहमान को बिल दें।|सर्व वाढले आहे. पाहुण्यांना बिल द्या.
+{a} is served|{a} परोस दिया गया|{a} वाढले
+Show all tables|सभी टेबल दिखाएँ|सर्व टेबल दाखवा
+All served|सब परोस दिया|सर्व वाढले
+Show bill|बिल दिखाएँ|बिल दाखवा
+Show tables|टेबल दिखाएँ|टेबल दाखवा
+Nothing here right now|अभी यहाँ कुछ नहीं|सध्या येथे काही नाही
+No dish matches|कोई डिश नहीं मिली|पदार्थ सापडला नाही
+Notifications|सूचनाएँ|सूचना
+No meals|खाना नहीं|जेवण नाही
+Nobody|कोई नहीं|कोणी नाही
+Charged for each person, each night, on its own line of the bill with {n} GST. A price change here applies to new bookings only.|हर व्यक्ति, हर रात का चार्ज, बिल में अलग लाइन पर {n} GST के साथ। यहाँ बदली कीमत सिर्फ़ नई बुकिंग पर लगेगी।|प्रत्येक व्यक्ती, प्रत्येक रात्रीचे शुल्क, बिलात वेगळ्या ओळीवर {n} GST सह. येथे बदललेला दर फक्त नवीन बुकिंगला लागू होईल.
+Not offered|नहीं दिया जाता|दिला जात नाही
+Meals included|कौन सा खाना शामिल है|कोणते जेवण समाविष्ट आहे
+Meal plans|मील प्लान|जेवणाचे प्लॅन
+Teams that use stock|स्टॉक इस्तेमाल करने वाली टीमें|स्टॉक वापरणाऱ्या टीम
+Each stock item belongs to one or more of these. A team sees and asks for only its own items.|हर सामान इनमें से एक या ज़्यादा टीमों का है। टीम सिर्फ़ अपना सामान देखती और माँगती है।|प्रत्येक वस्तू यांपैकी एक किंवा जास्त टीमची आहे. टीम फक्त स्वतःच्या वस्तू पाहते आणि मागते.
+Each adult, per night|हर वयस्क, प्रति रात|प्रत्येक प्रौढ, प्रति रात्र
+Each child, per night|हर बच्चा, प्रति रात|प्रत्येक मूल, प्रति रात्र
+Offer this plan on new bookings|नई बुकिंग में यह प्लान दें|नवीन बुकिंगमध्ये हा प्लॅन द्या
+Belongs to|किसका है|कोणाचे आहे
+What this team asks for is moved here.|यह टीम जो माँगती है वह यहाँ आता है।|ही टीम जे मागते ते येथे येते.
+Room rate {n} a night, meals {m} a night. Charges start after check-in.|कमरे का रेट {n} प्रति रात, खाना {m} प्रति रात। चार्ज चेक-इन के बाद शुरू होते हैं।|खोलीचा दर {n} प्रति रात्र, जेवण {m} प्रति रात्र. शुल्क चेक-इन नंतर सुरू होते.
+Included in the room rate|कमरे के रेट में शामिल|खोलीच्या दरात समाविष्ट
+Showing items that are running low|कम बचे सामान दिख रहे हैं|कमी उरलेल्या वस्तू दिसत आहेत
+Showing items in stock, most valuable first|स्टॉक का सामान, सबसे कीमती पहले|स्टॉकमधील वस्तू, सर्वात मौल्यवान आधी
+Showing items about to expire|जल्दी खराब होने वाले सामान दिख रहे हैं|लवकर मुदत संपणाऱ्या वस्तू दिसत आहेत
+Showing bills you still owe on|वे बिल जिनका पैसा देना बाकी है|ज्यांचे पैसे द्यायचे बाकी आहेत ती बिले
+Showing only what was wasted|सिर्फ़ बर्बाद हुआ सामान दिख रहा है|फक्त वाया गेलेले दिसत आहे
+On order|ऑर्डर पर|ऑर्डरवर
+On order {n}|ऑर्डर पर {n}|ऑर्डरवर {n}
+Bought|खरीदा गया|खरेदी केलेले
+All teams|सभी टीमें|सर्व टीम
+Goods are here now|सामान आ गया है|माल आला आहे
+Order for later|बाद के लिए ऑर्डर|नंतरसाठी ऑर्डर
+Stock goes up as soon as you save, and the bill is recorded.|सेव करते ही स्टॉक बढ़ेगा और बिल दर्ज होगा।|सेव्ह करताच स्टॉक वाढेल आणि बिल नोंदवले जाईल.
+Stock goes up when the goods come. Mark that under On order.|सामान आने पर स्टॉक बढ़ेगा। उसे “ऑर्डर पर” में दर्ज करें।|माल आल्यावर स्टॉक वाढेल. त्याची नोंद “ऑर्डरवर” मध्ये करा.
+Item matched|सामान मिला दिया|वस्तू जुळवली
+Request closed|माँग बंद हुई|मागणी बंद झाली
+Close it|बंद करें|बंद करा
+Already in the list|सूची में पहले से है|यादीत आधीच आहे
+Buy stock|स्टॉक खरीदें|स्टॉक खरेदी करा
+Add to stock|स्टॉक में जोड़ें|स्टॉकमध्ये जोडा
+Tap Buy stock and choose Order for later. Tick off here what arrives.|“स्टॉक खरीदें” पर टैप करके “बाद के लिए ऑर्डर” चुनें। जो आए उसे यहाँ दर्ज करें।|“स्टॉक खरेदी करा” वर टॅप करून “नंतरसाठी ऑर्डर” निवडा. जे येईल त्याची नोंद येथे करा.
+It is not in the list|यह सूची में नहीं है|हे यादीत नाही
+Who uses it? Pick one or more|कौन इस्तेमाल करता है? एक या ज़्यादा चुनें|कोण वापरते? एक किंवा जास्त निवडा
+Who uses it?|कौन इस्तेमाल करता है?|कोण वापरते?
+Requests waiting|बाकी माँगें|बाकी मागण्या
+Message to the team (optional)|टीम को संदेश (ज़रूरी नहीं)|टीमला संदेश (ऐच्छिक)
+Every room is taken tonight|आज रात सभी कमरे भरे हैं|आज रात्री सर्व खोल्या भरल्या आहेत
+Change a booking|बुकिंग बदलें|बुकिंग बदला
+Open Bookings and tap Edit next to the guest.|बुकिंग खोलें और मेहमान के पास “बदलें” पर टैप करें।|बुकिंग उघडा आणि पाहुण्यांशेजारी “बदला” वर टॅप करा.
+Change the dates, room, people, meal plan or price. The new total shows at the bottom.|तारीख, कमरा, लोग, मील प्लान या कीमत बदलें। नया कुल नीचे दिखता है।|तारखा, खोली, लोक, जेवणाचा प्लॅन किंवा दर बदला. नवीन एकूण खाली दिसते.
+Tap Save changes. After check-in, use Change inside the booking instead.|“बदलाव सेव करें” पर टैप करें। चेक-इन के बाद बुकिंग के अंदर से बदलें।|“बदल सेव्ह करा” वर टॅप करा. चेक-इन नंतर बुकिंगच्या आतून बदला.
+Tap Served as dishes reach the table. When the table says Take bill, tap Take payment or Add to room.|डिश टेबल पर पहुँचे तो “परोसा” पर टैप करें। टेबल पर “बिल दें” दिखे तो पेमेंट लें या कमरे में जोड़ें।|पदार्थ टेबलावर पोहोचल्यावर “वाढले” वर टॅप करा. टेबलावर “बिल द्या” दिसल्यावर पेमेंट घ्या किंवा खोलीत जोडा.
+Ask the store for items|स्टोर से सामान माँगें|स्टोअरकडे वस्तू मागा
+Open Items we need on your screen and tap Ask for items.|अपनी स्क्रीन पर “हमें चाहिए सामान” खोलें और “सामान माँगें” पर टैप करें।|तुमच्या स्क्रीनवर “हव्या असलेल्या वस्तू” उघडा आणि “वस्तू मागा” वर टॅप करा.
+Pick your items and how many, or type the name of something new.|सामान और मात्रा चुनें, या नई चीज़ का नाम लिखें।|वस्तू आणि प्रमाण निवडा, किंवा नवीन वस्तूचे नाव लिहा.
+Tap Send request. You are told as soon as the store answers.|“माँग भेजें” पर टैप करें। स्टोर के जवाब देते ही आपको पता चलेगा।|“मागणी पाठवा” वर टॅप करा. स्टोअरने उत्तर देताच तुम्हाला कळेल.
+Open Stock and tap Buy stock.|स्टॉक खोलें और “स्टॉक खरीदें” पर टैप करें।|स्टॉक उघडा आणि “स्टॉक खरेदी करा” वर टॅप करा.
+Choose Goods are here now, or Order for later if they still have to come.|“सामान आ गया है” चुनें, या अभी आना बाकी है तो “बाद के लिए ऑर्डर”।|“माल आला आहे” निवडा, किंवा अजून यायचा असेल तर “नंतरसाठी ऑर्डर”.
+Enter the supplier, items and cost, then save.|सप्लायर, सामान और कीमत लिखें, फिर सेव करें।|पुरवठादार, वस्तू आणि किंमत लिहा, मग सेव्ह करा.
+Unread|नई|न वाचलेल्या
+Unread {n}|नई {n}|न वाचलेल्या {n}
+Everything|सब कुछ|सर्व काही
+You have read everything|आपने सब पढ़ लिया है|तुम्ही सर्व वाचले आहे
+New activity by others shows up here.|दूसरों का नया काम यहाँ दिखेगा।|इतरांचे नवीन काम येथे दिसेल.
+No notifications yet|अभी कोई सूचना नहीं|अजून सूचना नाहीत
+Bookings, orders, cleaning, stock and payments show up here as they happen.|बुकिंग, ऑर्डर, सफ़ाई, स्टॉक और पेमेंट होते ही यहाँ दिखेंगे।|बुकिंग, ऑर्डर, सफाई, स्टॉक आणि पेमेंट होताच येथे दिसतील.
+This browser cannot show messages outside the page|यह ब्राउज़र पेज के बाहर संदेश नहीं दिखा सकता|हा ब्राउझर पेजच्या बाहेर संदेश दाखवू शकत नाही
+Your browser is blocking messages from this page. Allow them in the browser settings first.|ब्राउज़र इस पेज के संदेश रोक रहा है। पहले ब्राउज़र की सेटिंग में अनुमति दें।|ब्राउझर या पेजचे संदेश अडवत आहे. आधी ब्राउझरच्या सेटिंगमध्ये परवानगी द्या.
+{n} new notifications|{n} नई सूचनाएँ|{n} नवीन सूचना
+Notifications, {n} unread|सूचनाएँ, {n} नई|सूचना, {n} न वाचलेल्या
+Tell me about|मुझे इनके बारे में बताएँ|मला याबद्दल सांगा
+You only get what belongs to the screens you can open. What you do yourself is listed but never counted as unread.|आपको सिर्फ़ उन्हीं स्क्रीन की सूचना मिलती है जो आप खोल सकते हैं। आपका अपना काम सूची में दिखता है पर नया नहीं गिना जाता।|तुम्हाला फक्त तुम्ही उघडू शकता त्या स्क्रीनच्या सूचना मिळतात. तुमचे स्वतःचे काम यादीत दिसते पण न वाचलेले धरले जात नाही.
+Mark all as read|सब पढ़ा हुआ मानें|सर्व वाचले म्हणून खूण करा
+Notification settings|सूचना की सेटिंग|सूचनांची सेटिंग
+Show a message when something new happens|कुछ नया होने पर संदेश दिखाएँ|काही नवीन घडल्यावर संदेश दाखवा
+Play a sound|आवाज़ बजाएँ|आवाज वाजवा
+Also show it when this page is in the background|पेज पीछे खुला हो तब भी दिखाएँ|पेज मागे उघडे असतानाही दाखवा
+Meal revenue|खाने की कमाई|जेवणाचे उत्पन्न
+People whose meal plan includes the meal, for the next 7 days.|अगले 7 दिनों में जिन लोगों के मील प्लान में यह खाना शामिल है।|पुढील 7 दिवसांत ज्यांच्या प्लॅनमध्ये हे जेवण आहे ते लोक.
+Tonight’s meals, {a}|आज रात का खाना, {a}|आज रात्रीचे जेवण, {a}
+{a}, adults|{a}, वयस्क|{a}, प्रौढ
+{a}, children|{a}, बच्चे|{a}, मुले
+{n} an adult|{n} प्रति वयस्क|{n} प्रति प्रौढ
+{n} a child|{n} प्रति बच्चा|{n} प्रति मूल
+{n} payments|{n} पेमेंट|{n} पेमेंट
+{n} payment|{n} पेमेंट|{n} पेमेंट
+Check-in, checkout and bills|चेक-इन, चेक-आउट और बिल|चेक-इन, चेक-आउट आणि बिले
+Edit booking|बुकिंग बदलें|बुकिंग बदला
+Edit booking {a}|बुकिंग {a} बदलें|बुकिंग {a} बदला
+Add menu item|मेनू आइटम जोड़ें|मेनू आयटम जोडा
+Add meal plan|मील प्लान जोड़ें|जेवणाचा प्लॅन जोडा
+guest {a} to {b}|मेहमान {a} से {b}|पाहुणे {a} ऐवजी {b}
+dates {a} to {b}|तारीखें {a} से {b}|तारखा {a} ऐवजी {b}
+type {a} to {b}|कमरे का प्रकार {a} से {b}|खोलीचा प्रकार {a} ऐवजी {b}
+room {a} to {b}|कमरा {a} से {b}|खोली {a} ऐवजी {b}
+rate {a} to {b}|रेट {a} से {b}|दर {a} ऐवजी {b}
+adults {n} to {m}|वयस्क {n} से {m}|प्रौढ {n} ऐवजी {m}
+children {n} to {m}|बच्चे {n} से {m}|मुले {n} ऐवजी {m}
+meal plan {a} to {b}|मील प्लान {a} से {b}|जेवणाचा प्लॅन {a} ऐवजी {b}
+meals {a} to {b}|खाना {a} से {b}|जेवण {a} ऐवजी {b}
+source {a} to {b}|कहाँ से बुक {a} से {b}|कुठून बुक {a} ऐवजी {b}
